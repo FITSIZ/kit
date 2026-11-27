@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>FITSIZ Design System 2027</title>
+<meta name="description" content="Живая галерея FITSIZ Design System 2027: цвет, градиенты, стекло, движение, шрифт, компоненты и референсные экраны.">
+<link rel="icon" href="../../brand/logos/favicon/favicon-32.png" type="image/png">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../tokens/tokens.css">
+<link rel="stylesheet" href="../css/fitsiz.css">
+<link rel="stylesheet" href="gallery.css">
+<link rel="stylesheet" href="../reference/reference.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></symbol>
+  <symbol id="home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9H4z"/><path d="M10 20v-5h4v5"/></symbol>
+  <symbol id="box" viewBox="0 0 24 24"><path d="M4 7.5 12 4l8 3.5v9L12 20l-8-3.5z"/><path d="M4 7.5 12 11l8-3.5M12 11v9"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M21 20c0-2.6-1.6-4.8-4-5.6"/></symbol>
+  <symbol id="chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
+  <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol>
+  <symbol id="gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></symbol>
+  <symbol id="mask" viewBox="0 0 24 24"><path d="M5 9c0-3.3 3.1-6 7-6s7 2.7 7 6v6c0 3.3-3.1 6-7 6s-7-2.7-7-6z"/><rect x="8" y="9" width="8" height="4" rx="1"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4 3 7 7 9 4-2 7-5 7-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="sliders" viewBox="0 0 24 24"><path d="M4 8h10M18 8h2M4 16h2M10 16h10"/><circle cx="16" cy="8" r="2"/><circle cx="8" cy="16" r="2"/></symbol>
+  <symbol id="sync" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14-4M4 13a8 8 0 0 0 14 4"/><path d="M6 3v4h4M18 21v-4h-4"/></symbol>
+  <symbol id="bolt" viewBox="0 0 24 24"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></symbol>
+  <symbol id="dl" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+  <symbol id="filter" viewBox="0 0 24 24"><path d="M4 5h16M7 12h10M10 19h4"/></symbol>
+  <symbol id="more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></symbol>
+</svg>
+
+<div class="wrap">
+<div class="bar"><div class="pane glass">
+  <img class="logo-d" src="../../brand/logos/primary/fitsiz-logo-color-on-dark@1x.png" alt="FITSIZ"><img class="logo-l" src="../../brand/logos/primary/fitsiz-logo-color-on-light@1x.png" alt="FITSIZ">
+  <span class="t">Design System 2027</span>
+  <nav aria-label="Разделы"><a href="#brand">Бренд</a><a href="#color">Цвет</a><a href="#gradients">Градиенты</a><a href="#glass">Стекло</a><a href="#motion">Движение</a><a href="#type">Шрифт</a><a href="#components">Компоненты</a><a href="#app">Приложение</a><a href="#crm">CRM</a><a href="#dash">Дашборд</a><a href="#kp">КП</a><a href="#package">Пакет</a></nav>
+  <div class="seg" role="group" aria-label="Тема"><button type="button" id="t-dark" aria-pressed="true">Тёмная</button><button type="button" id="t-light" aria-pressed="false">Светлая</button></div>
+  <div class="seg" role="group" aria-label="Материал"><button type="button" id="m-glass" aria-pressed="true">Стекло</button><button type="button" id="m-solid" aria-pressed="false">Плотно</button></div>
+  <button class="btn btn-line btn-sm" type="button" id="motion" aria-pressed="false">Пауза</button>
+</div></div>
+
+<header class="hero">
+  <div class="aurora"></div><div class="grain"></div>
+  <div class="in">
+    <div>
+      <p class="eyebrow">FITSIZ Design System · версия 2027 · Ультрафиолет · 27.11.2026</p>
+      <h1 style="margin-top:14px">Защита, которую<br><span class="flow-text">видно</span>.</h1>
+      <p class="lede">Единая система бренда FITSIZ для приложения, сайта, CRM, дашбордов и коммерческих предложений. Зелёный — цвет защиты, ультрафиолет — то, от чего защищаем. Тонкие линии, спокойный шрифт, живое стекло и медленные переливы.</p>
+      <div class="cta"><a class="btn btn-green btn-lg shimmer" href="#components"><span>Компоненты</span></a><a class="btn glass btn-lg" href="#package"><span>Что в пакете</span></a></div>
+    </div>
+    <div class="card glass">
+      <div class="row" style="justify-content:space-between"><span class="tag solid-uv">Выпуск 2027</span><span class="small muted">принята 27.11.2026</span></div>
+      <div class="facts"><div><b>5</b><span class="small muted">фирменных цветов</span></div><div><b>6</b><span class="small muted">градиентов</span></div><div><b>3</b><span class="small muted">вида стекла</span></div></div>
+      <div class="prog"><i style="width:72%"></i></div>
+      <span class="small muted">Брендбук: зелёный, лайм, чёрный, белый. Новый: ультрафиолет #7B5CFF.</span>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== BRAND ===================== -->
+<section class="ch" id="brand">
+  <div class="head"><p class="eyebrow">01 · Бренд</p><h2>Знак без изменений, новые поверхности</h2><p class="lede">Логотип остаётся плоским и неизменным. Меняется то, на чём он стоит: аврора, стекло, ультрафиолет. Все файлы ниже лежат в пакете готовыми к скачиванию.</p></div>
+  <div class="grid g4">
+    <div><div class="logo-tile" style="background:#121212"><img src="../../brand/logos/primary/fitsiz-logo-color-on-dark@1x.png" alt="Логотип на чёрном"></div><div class="logo-cap"><b class="small">Основной · тёмный фон</b><a class="mono faint" href="../../brand/logos/README.md">primary/fitsiz-logo-color-on-dark</a></div></div>
+    <div><div class="logo-tile" style="background:#fff;box-shadow:0 0 0 1px var(--fz-line)"><img src="../../brand/logos/primary/fitsiz-logo-color-on-light@1x.png" alt="Логотип на белом"></div><div class="logo-cap"><b class="small">Основной · светлый фон</b><a class="mono faint" href="../../brand/logos/README.md">primary/fitsiz-logo-color-on-light</a></div></div>
+    <div><div class="logo-tile aurora" style="background:var(--fz-grad-aurora-dark);background-size:140% 140%,140% 140%,140% 140%,auto"><img src="../../brand/logos/primary/fitsiz-logo-color-on-dark@1x.png" alt="Логотип на авроре"></div><div class="logo-cap"><b class="small">На авроре</b><span class="mono faint">Обложки, OG, баннеры</span></div></div>
+    <div><div class="logo-tile" style="background:var(--fz-grad-uv)"><img src="../../brand/logos/primary/fitsiz-logo-color-on-dark@1x.png" alt="Логотип на ультрафиолете"></div><div class="logo-cap"><b class="small">На ультрафиолете</b><span class="mono faint">Акции, соцсети</span></div></div>
+  </div>
+  <div class="grid g2">
+    <div class="panel"><h3>Фавиконы и иконка приложения</h3>
+      <div class="fav">
+        <div class="it"><span class="ic" style="width:16px;height:16px;border-radius:3px"><img src="../../brand/logos/monogram/fs-monogram-color-on-dark-512.png" alt=""></span>16</div>
+        <div class="it"><span class="ic" style="width:32px;height:32px;border-radius:7px"><img src="../../brand/logos/monogram/fs-monogram-color-on-dark-512.png" alt=""></span>32</div>
+        <div class="it"><span class="ic" style="width:48px;height:48px;border-radius:10px"><img src="../../brand/logos/monogram/fs-monogram-color-on-dark-512.png" alt=""></span>48</div>
+        <div class="it"><span class="ic au" style="width:90px;height:90px;border-radius:20px"><img src="../../brand/logos/monogram/fs-monogram-color-on-dark-512.png" alt=""></span>180 · Apple</div>
+        <div class="it"><span class="ic au" style="width:120px;height:120px;border-radius:27px"><img src="../../brand/logos/monogram/fs-monogram-color-on-dark-512.png" alt=""></span>512 · Android, PWA</div>
+      </div>
+      <p class="small muted">Мелкие размеры на чистом чёрном: аврора на 16–48 px превращается в пятно. Крупные иконки на авроре.</p>
+    </div>
+    <div class="panel"><h3>Аватары для соцсетей</h3>
+      <div class="social">
+        <span class="av" style="background:#121212"><img src="../../brand/logos/monogram/fs-monogram-color-on-dark-512.png" alt=""></span>
+        <span class="av" style="background:radial-gradient(70% 70% at 20% 20%,#42BA1A,transparent 70%),radial-gradient(70% 70% at 90% 90%,#7B5CFF,transparent 70%),#121212"><img src="../../brand/logos/monogram/fs-monogram-color-on-dark-512.png" alt=""></span>
+        <span class="av" style="background:var(--fz-grad-uv)"><img src="../../brand/logos/monogram/fs-monogram-color-on-dark-512.png" alt=""></span>
+        <span class="av" style="background:#fff;box-shadow:0 0 0 1px var(--fz-line)"><img src="../../brand/logos/monogram/fs-monogram-color-on-light-512.png" alt=""></span>
+      </div>
+      <p class="small muted">Telegram, VK, YouTube, WhatsApp, Instagram. Знак внутри круга с полем 15%. Основной аватар на авроре.</p>
+    </div>
+  </div>
+  <div class="grid g3">
+    <div><div class="og"><div class="bg aurora" style="background:var(--fz-grad-aurora-dark);background-size:140% 140%,140% 140%,140% 140%,auto"></div><div class="in" style="color:#fff"><img class="lg" src="../../brand/logos/primary/fitsiz-logo-color-on-dark@1x.png" alt=""><span class="h">Видишь лучше. Варишь точнее.</span><span class="s">fitsiz.ru</span></div><img class="mask" src="../../media/products/FSC-U810/photos/helmet-side.png" alt=""></div><div class="logo-cap"><b class="small">OG · основной, тёмный</b><span class="mono faint">og/og-dark-aurora-1200x630</span></div></div>
+    <div><div class="og"><div class="bg" style="background:var(--fz-grad-aurora-light)"></div><div class="in" style="color:#121212"><img class="lg" src="../../brand/logos/primary/fitsiz-logo-color-on-light@1x.png" alt=""><span class="h">Маски-хамелеоны FITSIZ</span><span class="s">Каталог для дилеров</span></div><img class="mask" src="../../media/products/FSC-C777/photos/helmet-three-quarter.png" alt=""></div><div class="logo-cap"><b class="small">OG · светлый, каталог</b><span class="mono faint">og/og-light-aurora-1200x630</span></div></div>
+    <div><div class="og"><div class="bg" style="background:var(--fz-grad-uv)"></div><div class="in" style="color:#fff"><img class="lg" src="../../brand/logos/primary/fitsiz-logo-color-on-dark@1x.png" alt=""><span class="h">FITSIZ.APP</span><span class="s">Настрой маску с телефона</span></div><span class="pill" style="background:rgba(255,255,255,.2);color:#fff">Android · RuStore</span></div><div class="logo-cap"><b class="small">OG · приложение</b><span class="mono faint">og/og-app-uv-1200x630</span></div></div>
+  </div>
+</section>
+
+<!-- ===================== COLOR ===================== -->
+<section class="ch" id="color">
+  <div class="head"><p class="eyebrow">02 · Цвет</p><h2>Зелёный защищает, ультрафиолет предупреждает</h2><p class="lede">Пять цветов бренда и две шкалы по 11 оттенков. Интерфейс в основном графитовый, цвет появляется точечно и в градиентах.</p></div>
+  <div class="grid g4" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))">
+    <div class="chip-c"><div class="c" style="background:#42BA1A"></div><div class="t"><b>FITSIZ Green</b><span class="mono muted">#42BA1A</span><span class="muted">Защита, главное действие</span></div></div>
+    <div class="chip-c"><div class="c" style="background:#7B5CFF"></div><div class="t"><b>Ultraviolet</b><span class="mono muted">#7B5CFF</span><span class="muted">Характер, акцент, выделение</span></div></div>
+    <div class="chip-c"><div class="c" style="background:#121212;box-shadow:inset 0 0 0 1px var(--fz-line)"></div><div class="t"><b>FITSIZ Black</b><span class="mono muted">#121212</span><span class="muted">Основа тёмной темы</span></div></div>
+    <div class="chip-c"><div class="c" style="background:#fff;box-shadow:inset 0 0 0 1px var(--fz-line)"></div><div class="t"><b>FITSIZ White</b><span class="mono muted">#FFFFFF</span><span class="muted">Основа светлой темы</span></div></div>
+    <div class="chip-c"><div class="c" style="background:#C2D918"></div><div class="t"><b>FITSIZ Lime</b><span class="mono muted">#C2D918</span><span class="muted">Фокус клавиатуры, редкие метки</span></div></div>
+  </div>
+  <div class="panel"><h3>Пропорция на экране</h3>
+    <div class="ratio"><div style="background:var(--fz-s3);color:var(--fz-fg-2)">Графит 60%</div><div style="background:var(--fz-s1);color:var(--fz-fg);box-shadow:inset 0 0 0 1px var(--fz-line)">Поверхности 25%</div><div style="background:#42BA1A;color:#121212">10%</div><div style="background:#7B5CFF;color:#fff">5%</div></div>
+    <p class="small muted">Ультрафиолета всегда меньше зелёного. Иначе бренд читается как фиолетовый, а не как FITSIZ.</p>
+  </div>
+  <h3>Ultraviolet 50–950</h3>
+  <div class="ramp"><div style="background:#F3F0FF;color:#121212">50<br>F3F0FF</div><div style="background:#E6E0FF;color:#121212">100<br>E6E0FF</div><div style="background:#CEC2FF;color:#121212">200<br>CEC2FF</div><div style="background:#B3A1FF;color:#121212">300<br>B3A1FF</div><div style="background:#9A82FF;color:#121212">400<br>9A82FF</div><div class="k" style="background:#7B5CFF;color:#fff"><b>500</b>7B5CFF</div><div style="background:#6A4AF5;color:#fff">600<br>6A4AF5</div><div style="background:#5236C2;color:#fff">700<br>5236C2</div><div style="background:#3F2A96;color:#fff">800<br>3F2A96</div><div style="background:#2C1F69;color:#fff">900<br>2C1F69</div><div style="background:#1A1530;color:#fff">950<br>1A1530</div></div>
+  <h3>Green 50–950</h3>
+  <div class="ramp"><div style="background:#EEFAEB;color:#121212">50<br>EEFAEB</div><div style="background:#DEF5D6;color:#121212">100<br>DEF5D6</div><div style="background:#C0ECB1;color:#121212">200<br>C0ECB1</div><div style="background:#8FEB70;color:#121212">300<br>8FEB70</div><div style="background:#64E33A;color:#121212">400<br>64E33A</div><div class="k" style="background:#42BA1A;color:#121212"><b>500</b>42BA1A</div><div style="background:#369815;color:#fff">600<br>369815</div><div style="background:#2B7911;color:#fff">700<br>2B7911</div><div style="background:#215E0D;color:#fff">800<br>215E0D</div><div style="background:#184309;color:#fff">900<br>184309</div><div style="background:#0E2806;color:#fff">950<br>0E2806</div></div>
+  <div class="grid g2">
+    <div class="panel"><h3>Статусы</h3>
+      <div class="row"><span class="tag ok">Отгружен</span><span class="tag info">В пути</span><span class="tag warn">Ждёт оплаты</span><span class="tag bad">Отменён</span><span class="tag uv">Новый</span></div>
+      <p class="small muted">Успех — фирменный зелёный. Инфо — «Дуга» #22B8CF. Внимание — «Искра» #F5A524. Ошибка — #F04438. Ультрафиолет — новое и выделенное. Статус всегда подписан словом, не только цветом.</p>
+    </div>
+    <div class="note"><b>Контраст, проверено по WCAG 2.1</b><span>Белый текст на #7B5CFF даёт 4,36:1, это чуть ниже нормы 4,5:1. Поэтому заливка кнопки идёт от 500 к 600 (#6A4AF5, 5,37:1). Ультрафиолетовый текст: на тёмном 300 (8,4:1), на светлом 600 (4,9:1). Зелёный текст: на тёмном 400, на светлом 700.</span></div>
+  </div>
+</section>
+
+<!-- ===================== GRADIENTS ===================== -->
+<section class="ch" id="gradients">
+  <div class="head"><p class="eyebrow">03 · Градиенты</p><h2>Шесть градиентов как токены</h2><p class="lede">Каждый градиент — именованный токен, его можно взять в CSS, React Native или Figma. Правило одно: градиент лежит под контентом. Текст на градиенте всегда сплошной.</p></div>
+  <div class="grid g3">
+    <div class="gcard"><div class="g aurora" style="background:var(--fz-grad-aurora-dark);background-size:140% 140%,140% 140%,140% 140%,auto"></div><div class="t"><b>Aurora · тёмная</b><span class="muted">Обложки, герои, фон приложения, OG</span><code>--fz-grad-aurora-dark</code></div></div>
+    <div class="gcard"><div class="g aurora" style="background:var(--fz-grad-aurora-light);background-size:140% 140%,140% 140%,140% 140%,auto"></div><div class="t"><b>Aurora · светлая</b><span class="muted">Светлые обложки, каталоги, КП</span><code>--fz-grad-aurora-light</code></div></div>
+    <div class="gcard"><div class="g" style="background:var(--fz-grad-protect)"></div><div class="t"><b>Protect</b><span class="muted">Зелёный → ультрафиолет. Прогресс, аватары, акценты</span><code>linear-gradient(120deg, #42BA1A, #7B5CFF)</code></div></div>
+    <div class="gcard"><div class="g" style="background:var(--fz-grad-uv)"></div><div class="t"><b>Ultraviolet</b><span class="muted">Промо-карточки, баннеры, выделенные блоки</span><code>--fz-grad-uv</code></div></div>
+    <div class="gcard"><div class="g" style="background:var(--fz-grad-weld)"></div><div class="t"><b>Weld</b><span class="muted">Карточки защиты, гарантия, успех</span><code>--fz-grad-weld</code></div></div>
+    <div class="gcard"><div class="g" style="background:var(--fz-grad-spectrum)"></div><div class="t"><b>Spectrum</b><span class="muted">Только тонкие линии и переливы: рамки, текст-акцент</span><code>--fz-grad-spectrum</code></div></div>
+  </div>
+</section>
+
+<!-- ===================== GLASS ===================== -->
+<section class="ch" id="glass">
+  <div class="head"><p class="eyebrow">04 · Liquid Glass</p><h2>Три толщины стекла</h2><p class="lede">Стекло FITSIZ — это размытие и насыщенность фона, светлая кромка с переливом и блик сверху, как на стекле светофильтра. Чем важнее текст на стекле, тем оно толще. Переключатель «Плотно» наверху заменяет стекло непрозрачной поверхностью: для слабых устройств и настройки «Уменьшить прозрачность».</p></div>
+  <div class="gstage">
+    <div class="aurora"></div>
+    <span class="lensbg" style="width:240px;height:240px;left:24%;top:-60px;background:radial-gradient(60% 55% at 35% 30%,rgba(255,255,255,.9),rgba(143,235,112,.95) 45%,#42BA1A 100%)"></span>
+    <span class="lensbg" style="width:220px;height:280px;right:10%;bottom:-90px;transform:rotate(-24deg);background:radial-gradient(60% 55% at 35% 30%,rgba(255,255,255,.9),rgba(179,161,255,.95) 45%,#6A4AF5 100%)"></span>
+    <div class="gcard2 glass-thin" style="color:#fff"><span class="small" style="opacity:.8">Тонкое · blur 12</span><span class="v">DIN 11</span><span class="small" style="opacity:.8">Чипы и подписи поверх фото</span></div>
+    <div class="gcard2 glass" style="color:var(--fz-fg)"><span class="small muted">Обычное · blur 24</span><span class="v">248 ч</span><span class="small muted">Панели, таб-бар, плавающие инструменты</span></div>
+    <div class="gcard2 glass-thick" style="color:var(--fz-fg)"><span class="small muted">Толстое · blur 40</span><span class="v">1 340</span><span class="small muted">Диалоги, нижние панели, меню</span></div>
+  </div>
+  <div class="rule">
+    <div class="do"><b>Стекло</b><span>Навигация и таб-бар, плавающие панели действий, карточки поверх авроры и фото, уведомления, диалоги, вторичные кнопки на обложках.</span></div>
+    <div class="dont"><b>Без стекла</b><span>Таблицы, длинный текст, формы ввода данных, графики, печатные КП. Логотип всегда плоский.</span></div>
+  </div>
+</section>
+
+<!-- ===================== MOTION ===================== -->
+<section class="ch" id="motion">
+  <div class="head"><p class="eyebrow">05 · Движение</p><h2>Медленные переливы кодом</h2><p class="lede">Четыре эффекта, все на чистом CSS, без видео и картинок. Двигаются медленно и только там, где нужно внимание. Если в системе включено «Уменьшить движение», всё останавливается. Кнопка «Пауза» наверху делает то же самое.</p></div>
+  <div class="grid g4">
+    <div class="mdemo"><div class="stage"><button class="btn btn-green shimmer" type="button"><span>Подобрать маску</span></button></div><h3>Блик на кнопке</h3><p class="small muted">Полоса света проходит раз в 3,6 с. Только главная кнопка экрана или промо.</p><span class="mono faint">.shimmer</span></div>
+    <div class="mdemo"><div class="stage"><div class="ringcard ring">Новинка сезона</div></div><h3>Переливающаяся рамка</h3><p class="small muted">Спектр по контуру, один оборот за 8 с. Выделенная карточка, новинка.</p><span class="mono faint">.ring</span></div>
+    <div class="mdemo"><div class="stage aurora"></div><h3>Дышащая аврора</h3><p class="small muted">Пятна света смещаются за 24 с. Фоны обложек и экрана приветствия.</p><span class="mono faint">.aurora</span></div>
+    <div class="mdemo"><div class="stage" style="padding:22px;display:grid;gap:10px;place-items:stretch"><span class="skel" style="height:16px;width:70%"></span><span class="skel" style="height:16px"></span><span class="skel" style="height:16px;width:45%"></span><span style="font-size:28px;font-weight:300" class="flow-text">Загружаю</span></div><h3>Загрузка и текст</h3><p class="small muted">Скелетон вместо спиннера. Переливающийся текст — одно слово на обложке.</p><span class="mono faint">.skel · .flow-text</span></div>
+  </div>
+  <div class="panel"><h3>Темп</h3><div class="row small"><span class="tag">fast 140 мс · нажатие</span><span class="tag">base 220 мс · смена состояния</span><span class="tag">slow 600 мс · появление панели</span><span class="tag">ambient 3,6–24 с · переливы</span><span class="tag">кривая cubic-bezier(.2,.7,.2,1)</span></div></div>
+</section>
+
+<!-- ===================== TYPE ===================== -->
+<section class="ch" id="type">
+  <div class="head"><p class="eyebrow">06 · Шрифт</p><h2>Голос бренда и спокойный интерфейс</h2><p class="lede">Шрифты брендбука. Russo One — голос: логотип, обложки, упаковка, заголовки КП. Inter — интерфейс: обычный регистр, крупные цифры тонким начертанием. JetBrains Mono — артикулы и коды.</p></div>
+  <div class="panel">
+    <div class="tspec"><span class="k">Display · Inter 300<br>72–96</span><div style="font-weight:300;font-size:clamp(52px,7vw,96px);line-height:1;letter-spacing:-.05em">1 340</div></div>
+    <div class="tspec"><span class="k">H1 · Inter 400 · 56</span><div style="font-size:clamp(34px,4.6vw,56px);line-height:1.02;letter-spacing:-.03em">Видишь лучше. Варишь точнее.</div></div>
+    <div class="tspec"><span class="k">H2 · Inter 400 · 36</span><div style="font-size:clamp(26px,3vw,36px);line-height:1.1;letter-spacing:-.02em">Сварочная маска-хамелеон</div></div>
+    <div class="tspec"><span class="k">H3 · Inter 600 · 18</span><div style="font-weight:600;font-size:18px">Панорамное окно 110×60 мм</div></div>
+    <div class="tspec"><span class="k">Body · Inter 400 · 16</span><div>Универсальная модель для MMA и MIG-MAG сварки. Плавная регулировка DIN 9–13, 2 сенсора, индикатор заряда.</div></div>
+    <div class="tspec"><span class="k">Caption · Inter 400 · 13</span><div class="small muted">Гарантия 12 месяцев. Производство — Россия.</div></div>
+    <div class="tspec"><span class="k">Mono · JetBrains · 13</span><div class="mono" style="font-size:13px">FSC-C777 · FSC-C610</div></div>
+    <div class="tspec"><span class="k">Voice · Russo One<br>только обложки и КП</span><div style="font-family:var(--fz-font-display);text-transform:uppercase;font-size:clamp(26px,3.4vw,40px);line-height:1">Способность защищать</div></div>
+  </div>
+</section>
+
+<!-- ===================== SHAPE ===================== -->
+<section class="ch" id="shape">
+  <div class="head"><p class="eyebrow">07 · Форма</p><h2>Радиусы, линии, глубина</h2></div>
+  <div class="grid g2">
+    <div class="panel"><h3>Радиусы</h3>
+      <div class="rgrid">
+        <div><div class="b" style="border-radius:6px"></div><span class="small">6 · чекбокс</span></div>
+        <div><div class="b" style="border-radius:12px"></div><span class="small">12 · подсказка, превью</span></div>
+        <div><div class="b" style="border-radius:16px"></div><span class="small">16 · поле текста</span></div>
+        <div><div class="b" style="border-radius:24px"></div><span class="small">24 · карточка</span></div>
+        <div><div class="b" style="border-radius:32px"></div><span class="small">32 · панель, диалог</span></div>
+        <div><div class="b" style="border-radius:44px"></div><span class="small">44 · экран, обложка</span></div>
+        <div><div class="b" style="border-radius:999px"></div><span class="small">круг · всё нажимаемое</span></div>
+      </div>
+    </div>
+    <div class="panel"><h3>Линии и глубина</h3>
+      <div class="rule">
+        <div><b>Линии 1 px</b><span class="small muted">Разделители, контуры карточек, таблицы. Иконки со штрихом 1,5. Активная вкладка 2 px.</span></div>
+        <div><b>Тень по необходимости</b><span class="small muted">Только у того, что парит: стекло, меню, диалог. Карточки на фоне держатся контуром, без тени.</span></div>
+      </div>
+      <div class="row"><span class="panel" style="padding:16px;box-shadow:0 0 0 1px var(--fz-line)">Карточка · контур</span><span class="panel glass" style="padding:16px">Стекло · тень</span><span class="panel" style="padding:16px;box-shadow:var(--fz-shadow-3),0 0 0 1px var(--fz-line)">Диалог · глубокая</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COMPONENTS ===================== -->
+<section class="ch" id="components">
+  <div class="head"><p class="eyebrow">08 · Компоненты</p><h2>Набор для всех продуктов</h2><p class="lede">Всё ниже работает: наведите, нажмите, подвигайте.</p></div>
+  <div class="grid g2">
+    <div class="panel"><h3>Кнопки</h3>
+      <div class="row"><button class="btn btn-green shimmer" type="button"><span>Купить</span></button><button class="btn btn-uv" type="button"><span>Подобрать</span></button><button class="btn btn-ink" type="button"><span>Новый заказ</span></button><button class="btn btn-line" type="button"><span>Сравнить</span></button></div>
+      <div class="row"><button class="btn btn-ghost" type="button"><span>Отмена</span></button><button class="btn btn-danger" type="button"><span>Удалить</span></button><button class="btn btn-green btn-icon" type="button" aria-label="Добавить"><svg class="i"><use href="#plus"/></svg></button><button class="btn btn-line btn-icon" type="button" aria-label="Фильтр"><svg class="i"><use href="#filter"/></svg></button><button class="btn btn-uv" type="button" aria-busy="true"><span class="spin"></span><span>Сохраняю</span></button><button class="btn btn-green" type="button" disabled><span>Недоступно</span></button></div>
+      <div class="row"><button class="btn btn-green btn-lg" type="button"><span>Большая</span><svg class="i"><use href="#arrow"/></svg></button><button class="btn btn-line btn-sm" type="button"><span>Малая</span></button><button class="btn btn-uv btn-sm" type="button"><svg class="i"><use href="#dl"/></svg><span>КП в DOCX</span></button></div>
+      <p class="small muted">Зелёная — главное действие, одна на экран. Ультрафиолетовая — выбор и подбор. Чёрная — создание в CRM. Контур — второстепенное.</p>
+    </div>
+    <div class="panel"><h3>Поля</h3>
+      <div class="field"><label for="f1">Поиск</label><div class="inp"><svg class="i"><use href="#search"/></svg><input id="f1" placeholder="Модель или артикул"></div></div>
+      <div class="field"><label for="f2">Артикул</label><div class="inp err"><input id="f2" value="FSC-С777" style="font-family:var(--fz-font-mono)"></div><span class="hint err">Кириллическая «С» в артикуле. Правильно: FSC-C777</span></div>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px"><div class="field"><label for="f3">Модель</label><div class="inp"><select id="f3"><option>Element Classic</option><option>Expan HD Ultra</option><option>Program Mask 7000</option></select><svg class="i"><use href="#chev"/></svg></div></div><div class="field"><label for="f4">Количество</label><div class="inp"><input id="f4" value="120" inputmode="numeric"><span class="small faint">шт.</span></div></div></div>
+      <div class="field"><label for="f5">Комментарий</label><textarea id="f5" class="ta" placeholder="Условия поставки, пожелания дилера"></textarea></div>
+    </div>
+  </div>
+  <div class="grid g3">
+    <div class="panel"><h3>Выбор</h3>
+      <div class="mrow"><div>Автозатемнение<span>Датчики активны</span></div><button class="sw" type="button" role="switch" aria-checked="true" aria-label="Автозатемнение"></button></div>
+      <div class="mrow"><div>Режим шлифовки<span>Фильтр не темнеет</span></div><button class="sw uv" type="button" role="switch" aria-checked="false" aria-label="Режим шлифовки"></button></div>
+      <div class="row small"><span class="cb"><svg class="i"><use href="#check"/></svg></span>MMA <span class="cb"><svg class="i"><use href="#check"/></svg></span>MIG-MAG <span class="cb off"></span>TIG</div>
+      <div class="row small"><span class="rd on"></span>Розница <span class="rd"></span>Опт <span class="rd"></span>Дилер</div>
+    </div>
+    <div class="panel"><h3>Ползунок</h3>
+      <div class="slider"><div class="top"><span class="small muted">Затемнение</span><span class="val num" id="dv1">11 DIN</span></div><input class="rng" id="d1" type="range" min="9" max="13" step="1" value="11" aria-label="Затемнение DIN"><div class="ticks"><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span></div></div>
+      <div class="seg" role="group" aria-label="Период"><button type="button" aria-pressed="false">День</button><button type="button" aria-pressed="true">Неделя</button><button type="button" aria-pressed="false">Месяц</button></div>
+    </div>
+    <div class="panel"><h3>Навигация и метки</h3>
+      <div class="tabs" role="tablist"><button role="tab" type="button" aria-selected="true">Характеристики</button><button role="tab" type="button" aria-selected="false">Расходники<sup>4</sup></button><button role="tab" type="button" aria-selected="false">Документы</button></div>
+      <div class="row"><span class="tag solid-uv">Новинка</span><span class="tag solid-green">В наличии</span><span class="tag">DIN 9–13</span></div>
+      <div class="row"><div class="avs"><span class="avatar">КЗ</span><span class="avatar" style="background:var(--fz-grad-uv)">ЕК</span><span class="avatar" style="background:var(--fz-grad-weld);color:#121212">НС</span></div><span class="tip">Дилеры за неделю</span></div>
+    </div>
+  </div>
+  <div class="grid g2">
+    <div class="panel" style="background:transparent;box-shadow:none;padding:0"><div class="gstage" style="min-height:220px;grid-template-columns:1fr;padding:24px"><div class="aurora"></div><div class="toast glass"><span class="ic"><svg class="i"><use href="#check"/></svg></span><div><b class="small">КП сформировано</b><p class="small muted">Element Classic · 120 шт. Файл DOCX готов к отправке.</p></div></div></div></div>
+    <div class="panel"><h3>Прогресс</h3>
+      <div class="mrow"><span style="font-size:14.5px;color:var(--fz-fg)">Отгрузка О-1041</span><span class="num">68%</span></div><div class="prog"><i style="width:68%"></i></div>
+      <div class="mrow"><span style="font-size:14.5px;color:var(--fz-fg)">Заряд маски</span><span class="num">82%</span></div><div class="prog"><i style="width:82%;background:var(--fz-grad-weld)"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== APP ===================== -->
+<section class="ch" id="app">
+  <div class="head"><p class="eyebrow">09 · Референс · FITSIZ.APP</p><h2>Приложение для сварщика</h2><p class="lede">Приветствие на авроре со стеклом, главный экран в тёмной теме, настройка маски в светлой. Данные условные.</p></div>
+  <div class="phones">
+    <div class="aurora" style="opacity:.55"></div>
+    <div class="ph au wl">
+      <div class="aurora"></div>
+      <div class="sb"><span>9:41</span><i></i><span>5G</span></div>
+      <div class="tb"><img src="../../brand/logos/primary/fitsiz-logo-color-on-dark@1x.png" alt="FITSIZ"><span class="ib glass-thin"><svg class="i" style="position:relative;z-index:2"><use href="#sun"/></svg></span></div>
+      <div class="cont"><p class="hl">Видишь лучше.<br>Варишь <span class="flow-text">точнее</span>.</p><p style="color:rgba(255,255,255,.75);max-width:22ch">Подключи маску и настрой затемнение с телефона.</p></div>
+      <img class="mask" src="../../media/products/FSC-U810/photos/helmet-side.png" alt="Маска FITSIZ">
+      <div class="cta"><button class="btn btn-green btn-lg shimmer" type="button"><span>Подключить маску</span></button><button class="btn glass-thin btn-lg" type="button" style="color:#fff"><span>Войти</span></button></div>
+    </div>
+    <div class="ph dk">
+      <div class="sb"><span>9:41</span><i></i><span>5G</span></div>
+      <div class="tb"><img src="../../brand/logos/primary/fitsiz-logo-color-on-dark@1x.png" alt="FITSIZ"><span class="ib"><svg class="i"><use href="#bell"/></svg></span><span class="ib uv"><svg class="i"><use href="#plus"/></svg></span></div>
+      <div class="cont">
+        <p style="font-size:30px;letter-spacing:-.02em">Добрый день!</p>
+        <div class="tabs" style="--fz-line:var(--ph-line);margin:0 -18px;padding:0 18px"><button type="button" aria-selected="true" style="color:#fff">Маска</button><button type="button" aria-selected="false" style="color:#9DA39C">Активность<sup>6</sup></button><button type="button" aria-selected="false" style="color:#9DA39C">Настройки</button></div>
+        <div class="metric" style="margin-top:14px"><div><div class="lab">Затемнение сейчас</div><div class="val">11<small>DIN</small></div><div class="sub">Expan HD Ultra · <b style="color:#B3A1FF;font-weight:500">4 сенсора</b></div></div><span class="go"><svg class="i"><use href="#chev"/></svg></span></div>
+      </div>
+      <div class="stack"><span class="lens v"></span>
+        <div class="st s1"><span class="ic"><svg class="i"><use href="#shield"/></svg></span>Защита от УФ</div>
+        <div class="st s2"><span class="ic"><svg class="i"><use href="#sliders"/></svg></span>Режимы</div>
+        <div class="st s3"><div style="display:flex;gap:12px;align-items:center"><span class="ic" style="background:rgba(18,18,18,.06);box-shadow:inset 0 0 0 1px rgba(18,18,18,.1)"><svg class="i"><use href="#sync"/></svg></span>Часы сварки</div><div class="big">248<small>за месяц</small></div></div>
+      </div>
+    </div>
+    <div class="ph lt">
+      <div class="sb"><span>9:41</span><i></i><span>5G</span></div>
+      <div class="tb"><img src="../../brand/logos/primary/fitsiz-logo-color-on-light@1x.png" alt="FITSIZ"><span class="ib"><svg class="i"><use href="#gear"/></svg></span></div>
+      <div class="cont">
+        <div class="hero-m"><div class="aurora"></div><img src="../../media/products/FSC-U810/photos/helmet-side.png" alt="Expan HD Ultra"><div class="over glass"><div style="display:grid;line-height:1.25"><b style="font-weight:500">Expan HD Ultra</b><span style="font-size:12px;opacity:.7">Подключена · заряд 82%</span></div><span class="tag solid-green" style="background:rgba(66,186,26,.2)">Онлайн</span></div></div>
+        <div class="mcard"><div class="slider"><div class="top"><span style="font-size:13px;color:#6B706A">Затемнение</span><span class="val num" id="dv2" style="font-size:34px">11 DIN</span></div><input class="rng" id="d2" type="range" min="5" max="13" step="1" value="11" aria-label="Затемнение DIN" style="--fz-s4:#E1E5DF"><div class="ticks" style="color:#8A8F89"><span>5</span><span>7</span><span>9</span><span>11</span><span>13</span></div></div></div>
+        <div class="mcard"><div class="seg" role="group" aria-label="Режим" style="width:100%;--fz-s3:#E1E5DF;--fz-s1:#fff;--fz-fg:#121212;--fz-fg-2:#6B706A"><button type="button" aria-pressed="true" style="flex:1;text-align:center">Сварка</button><button type="button" aria-pressed="false" style="flex:1;text-align:center">Резка</button><button type="button" aria-pressed="false" style="flex:1;text-align:center">Шлифовка</button></div>
+          <div class="mrow"><div>Чувствительность<span>4 датчика</span></div><button class="sw" type="button" role="switch" aria-checked="true" aria-label="Чувствительность"></button></div></div>
+      </div>
+      <nav class="tabbar glass" aria-label="Приложение"><a href="#app"><svg class="i"><use href="#home"/></svg>Главная</a><a href="#app" class="on"><svg class="i"><use href="#mask"/></svg>Маска</a><a href="#app"><svg class="i"><use href="#chat"/></svg>Чаты</a><a href="#app"><svg class="i"><use href="#user"/></svg>Профиль</a></nav>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CRM ===================== -->
+<section class="ch" id="crm">
+  <div class="head"><p class="eyebrow">10 · Референс · CRM</p><h2>Внутренняя система: реестр заказов</h2><p class="lede">Таблица плотная и спокойная, стекло только у плавающих панелей. Переключите тему наверху. Данные условные.</p></div>
+  <div class="crm">
+    <aside>
+      <div class="lg"><img class="logo-d" src="../../brand/logos/primary/fitsiz-logo-color-on-dark@1x.png" alt="FITSIZ"><img class="logo-l" src="../../brand/logos/primary/fitsiz-logo-color-on-light@1x.png" alt="FITSIZ"></div>
+      <a href="#crm"><svg class="i"><use href="#chart"/></svg>Сводка</a>
+      <a href="#crm" class="on"><svg class="i"><use href="#doc"/></svg>Заказы<span class="n">24</span></a>
+      <a href="#crm"><svg class="i"><use href="#box"/></svg>Склад</a>
+      <a href="#crm"><svg class="i"><use href="#users"/></svg>Дилеры</a>
+      <a href="#crm"><svg class="i"><use href="#gear"/></svg>Настройки</a>
+      <div class="up"><b style="font-weight:500">Новый каталог 2026</b><span style="opacity:.85">Разошлите дилерам одной ссылкой</span><button class="btn btn-sm glass-thin" type="button" style="color:#fff;justify-self:start"><span>Открыть</span></button></div>
+    </aside>
+    <main>
+      <div class="top glass"><div class="inp"><svg class="i"><use href="#search"/></svg><input id="crmq" placeholder="Дилер, артикул, номер заказа"></div><button class="btn btn-ghost btn-icon btn-sm" type="button" aria-label="Уведомления"><svg class="i"><use href="#bell"/></svg></button><span class="avatar" style="width:36px;height:36px">М</span></div>
+      <div class="body">
+        <div class="h"><h4>Заказы</h4><div class="row"><div class="seg" role="group" aria-label="Период"><button type="button" aria-pressed="true">Неделя</button><button type="button" aria-pressed="false">Месяц</button><button type="button" aria-pressed="false">Квартал</button></div><button class="btn btn-ink btn-sm" type="button"><svg class="i"><use href="#plus"/></svg><span>Новый заказ</span></button></div></div>
+        <div class="kpis"><div><span class="small muted">Заказов</span><span class="v num">24</span><span class="d"><b style="color:var(--fz-green-text)">+6</b> к прошлой неделе</span></div><div><span class="small muted">Масок в отгрузке</span><span class="v num">1 340</span><span class="d">по 9 заказам</span></div><div><span class="small muted">Ждут оплаты</span><span class="v num">5</span><span class="d"><b style="color:var(--fz-warn-text)">2</b> дольше 3 дней</span></div><div><span class="small muted">Новых дилеров</span><span class="v num">3</span><span class="d"><b style="color:var(--fz-uv-text)">Казань, Пермь, Тула</b></span></div></div>
+        <div class="tcard">
+          <div class="th"><div class="seg" role="group" aria-label="Фильтр"><button type="button" aria-pressed="true">Все</button><button type="button" aria-pressed="false">В работе</button><button type="button" aria-pressed="false">Отгружены</button></div><button class="btn btn-line btn-sm" type="button"><svg class="i"><use href="#filter"/></svg><span>Фильтры</span></button></div>
+          <div class="tw"><table><thead><tr><th>Заказ</th><th>Дилер</th><th>Модель</th><th class="r">Кол-во</th><th>Статус</th><th></th></tr></thead><tbody>
+            <tr class="sel"><td class="mono">О-1042</td><td>Дилер · Казань</td><td><div class="pc"><img src="../../media/products/FSC-C777/photos/helmet-three-quarter.png" alt="">Element Classic <span class="mono faint">FSC-C777</span></div></td><td class="r">300</td><td><span class="tag warn">Ждёт оплаты</span></td><td><button class="btn btn-ghost btn-icon btn-sm" type="button" aria-label="Ещё"><svg class="i"><use href="#more"/></svg></button></td></tr>
+            <tr><td class="mono">О-1041</td><td>Дилер · Екатеринбург</td><td><div class="pc"><img src="../../media/products/FSC-U810/photos/helmet-side.png" alt="">Expan HD Ultra</div></td><td class="r">120</td><td><span class="tag info">В пути</span></td><td><button class="btn btn-ghost btn-icon btn-sm" type="button" aria-label="Ещё"><svg class="i"><use href="#more"/></svg></button></td></tr>
+            <tr><td class="mono">О-1040</td><td>Дилер · Новосибирск</td><td><div class="pc"><img src="../../media/products/FSC-M7000/photos/headgear-front.png" alt="">Program Mask 7000</div></td><td class="r">80</td><td><span class="tag ok">Отгружен</span></td><td><button class="btn btn-ghost btn-icon btn-sm" type="button" aria-label="Ещё"><svg class="i"><use href="#more"/></svg></button></td></tr>
+            <tr><td class="mono">О-1039</td><td>Дилер · Пермь</td><td><div class="pc"><img src="../../media/products/FSC-C777/photos/helmet-three-quarter.png" alt="">Element Classic <span class="mono faint">FSC-C777</span></div></td><td class="r">500</td><td><span class="tag uv">Новый</span></td><td><button class="btn btn-ghost btn-icon btn-sm" type="button" aria-label="Ещё"><svg class="i"><use href="#more"/></svg></button></td></tr>
+            <tr><td class="mono">О-1038</td><td>Дилер · Краснодар</td><td><div class="pc"><img src="../../media/products/FSC-U810/photos/helmet-side.png" alt="">Expan HD Ultra</div></td><td class="r">60</td><td><span class="tag bad">Отменён</span></td><td><button class="btn btn-ghost btn-icon btn-sm" type="button" aria-label="Ещё"><svg class="i"><use href="#more"/></svg></button></td></tr>
+          </tbody></table></div>
+        </div>
+      </div>
+      <div class="fab glass-thick"><span class="small">Выбран 1 заказ</span><button class="btn btn-line btn-sm" type="button"><svg class="i"><use href="#doc"/></svg><span>Счёт</span></button><button class="btn btn-green btn-sm" type="button"><span>Отгрузить</span></button></div>
+    </main>
+  </div>
+</section>
+
+<!-- ===================== DASHBOARD ===================== -->
+<section class="ch" id="dash">
+  <div class="head"><p class="eyebrow">11 · Референс · Дашборд</p><h2>Продажи по каналам</h2><p class="lede">Виджеты из стекла на авроре: подходит для экрана руководителя и презентаций. Цифры условные.</p></div>
+  <div class="dash">
+    <div class="aurora"></div>
+    <div class="w w-hero glass" style="color:var(--fz-fg)"><span class="small muted">Выручка за ноябрь, ₽</span><span class="v num">18,4<span style="font-size:24px;letter-spacing:0;margin-left:6px">млн</span></span><div class="row"><span class="tag ok">+14,5% к октябрю</span></div><div class="prog"><i style="width:76%"></i></div><span class="small muted">76% плана месяца</span></div>
+    <div class="w w-chart glass" style="color:var(--fz-fg)"><div class="row" style="justify-content:space-between"><b style="font-weight:500">Заказы по неделям</b><div class="row small"><span style="display:inline-flex;gap:6px;align-items:center"><i style="width:10px;height:10px;border-radius:3px;background:#42BA1A"></i>Маркетплейсы</span><span style="display:inline-flex;gap:6px;align-items:center"><i style="width:10px;height:10px;border-radius:3px;background:#7B5CFF"></i>Опт</span></div></div>
+      <div class="chart"><svg viewBox="0 0 600 190" role="img" aria-label="Линейный график заказов">
+        <defs><linearGradient id="ga" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#42BA1A" stop-opacity=".45"/><stop offset="1" stop-color="#42BA1A" stop-opacity="0"/></linearGradient><linearGradient id="gb" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#7B5CFF" stop-opacity=".45"/><stop offset="1" stop-color="#7B5CFF" stop-opacity="0"/></linearGradient></defs>
+        <g stroke="currentColor" stroke-opacity=".12"><line x1="30" x2="590" y1="30" y2="30"/><line x1="30" x2="590" y1="80" y2="80"/><line x1="30" x2="590" y1="130" y2="130"/><line x1="30" x2="590" y1="170" y2="170"/></g>
+        <g fill="currentColor" fill-opacity=".5" font-size="11" font-family="Inter, sans-serif"><text x="0" y="34">300</text><text x="0" y="84">200</text><text x="0" y="134">100</text><text x="12" y="174">0</text><text x="40" y="188">Н1</text><text x="180" y="188">Н2</text><text x="320" y="188">Н3</text><text x="460" y="188">Н4</text><text x="566" y="188">Н5</text></g>
+        <path d="M40 120 L180 96 L320 104 L460 66 L580 44 L580 170 L40 170 Z" fill="url(#ga)"/><path d="M40 120 L180 96 L320 104 L460 66 L580 44" fill="none" stroke="#42BA1A" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M40 150 L180 140 L320 122 L460 128 L580 100 L580 170 L40 170 Z" fill="url(#gb)"/><path d="M40 150 L180 140 L320 122 L460 128 L580 100" fill="none" stroke="#9A82FF" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="580" cy="44" r="5" fill="#42BA1A" stroke="#fff" stroke-width="2"/><circle cx="580" cy="100" r="5" fill="#7B5CFF" stroke="#fff" stroke-width="2"/>
+      </svg></div></div>
+    <div class="w w-a glass" style="color:var(--fz-fg)"><b style="font-weight:500">Доля каналов</b><div class="row" style="gap:18px;flex-wrap:nowrap"><span class="donut"></span><div class="legend" style="flex:1"><div><i style="background:#42BA1A"></i>Wildberries<b>46%</b></div><div><i style="background:#7B5CFF"></i>Ozon<b>28%</b></div><div><i style="background:#22B8CF"></i>Я.Маркет<b>14%</b></div><div><i style="background:#F5A524"></i>Опт<b>12%</b></div></div></div></div>
+    <div class="w w-b glass" style="color:var(--fz-fg)"><b style="font-weight:500">Топ моделей</b><div class="bars"><div style="height:92%;background:var(--fz-grad-weld)"></div><div style="height:70%;background:var(--fz-grad-uv)"></div><div style="height:54%;background:#22B8CF"></div><div style="height:38%;background:var(--fz-s4)"></div></div><div class="row small muted" style="justify-content:space-between"><span>Classic</span><span>Expan</span><span>Program</span><span>Другие</span></div></div>
+    <div class="w w-c glass ring" style="color:var(--fz-fg)"><span class="tag solid-uv" style="justify-self:start">Внимание</span><b style="font-weight:500;font-size:18px">5 заказов ждут оплаты</b><span class="small muted">Два из них дольше трёх дней. Напомнить дилерам?</span><button class="btn btn-uv btn-sm shimmer" type="button" style="justify-self:start"><span>Напомнить</span></button></div>
+  </div>
+</section>
+
+<!-- ===================== KP ===================== -->
+<section class="ch" id="kp">
+  <div class="head"><p class="eyebrow">12 · Референс · КП и каталог</p><h2>Коммерческое предложение и карточки каталога</h2><p class="lede">КП всегда светлое и непрозрачное, печатается без потерь. Шапка с авророй и Russo One — голос бренда. Коммерческие поля пустые, их заполняет менеджер.</p></div>
+  <div class="kpgrid">
+    <article class="paper">
+      <div class="ph-head"><div class="r"><img src="../../brand/logos/primary/fitsiz-logo-color-on-dark@1x.png" alt="FITSIZ"><span class="mono" style="opacity:.8">КП № <span class="blank" style="color:rgba(255,255,255,.7);border-color:rgba(255,255,255,.5)">заполняется</span></span></div><h4>Коммерческое предложение</h4><span style="opacity:.8;font-size:14px">Сварочные маски-хамелеоны FITSIZ для дилеров</span></div>
+      <div class="bd"><div class="pic"><img src="../../media/products/FSC-C777/photos/helmet-three-quarter.png" alt="FITSIZ Element Classic"></div>
+        <div style="display:grid;gap:12px;align-content:start;min-width:0"><span class="tag solid-uv" style="justify-self:start;background:#F3F0FF;color:#5236C2">FSC-C777</span><b style="font-size:24px;font-weight:400;letter-spacing:-.02em">FITSIZ Element Classic</b><p style="font-size:14px;color:#5E635D">Универсальная модель для MMA и MIG-MAG сварки.</p>
+          <table class="spec"><tbody><tr><td>Затемнение</td><td>DIN 9–13</td></tr><tr><td>Датчики</td><td>2</td></tr><tr><td>Питание</td><td>Солнечная батарея + CR2032</td></tr><tr><td>Гарантия</td><td>12 месяцев</td></tr></tbody></table></div></div>
+      <div class="ft"><div style="display:grid;gap:2px"><span style="font-size:13px;color:#5E635D">Цена для партнёра</span><span class="blank" style="font-size:15px">заполняется менеджером</span></div><button class="btn btn-green btn-sm" type="button"><svg class="i"><use href="#dl"/></svg><span>Скачать DOCX</span></button></div>
+    </article>
+    <div class="catalog">
+      <div class="ccard ring"><div class="im"><img src="../../media/products/FSC-U810/photos/helmet-side.png" alt=""></div><div><span class="tag solid-uv" style="height:24px;font-size:12px">Новинка</span><b style="margin-top:6px">Expan HD Ultra</b><span class="small muted">Окно 110×60 мм · DIN 5–13 · 4 сенсора</span></div><button class="btn btn-uv btn-sm" type="button"><span>Подробнее</span></button></div>
+      <div class="ccard"><div class="im"><img src="../../media/products/FSC-C777/photos/helmet-three-quarter.png" alt=""></div><div><b>Element Classic</b><span class="small muted">FSC-C777 · DIN 9–13 · 2 сенсора</span></div><button class="btn btn-line btn-sm" type="button"><span>Подробнее</span></button></div>
+      <div class="ccard"><div class="im"><img src="../../media/products/FSC-M7000/photos/headgear-front.png" alt=""></div><div><b>Program Mask 7000</b><span class="small muted">Характеристики в каталоге</span></div><button class="btn btn-line btn-sm" type="button"><span>Подробнее</span></button></div>
+      <div class="panel" style="background:var(--fz-grad-uv);color:#fff;box-shadow:none"><b style="font-weight:500;font-size:18px">Каталог для дилеров</b><span style="opacity:.85;font-size:14px">39 моделей, фото, характеристики и выгрузки JSON, CSV, Excel по одной ссылке.</span><button class="btn btn-sm glass-thin" type="button" style="color:#fff;justify-self:start"><svg class="i" style="position:relative;z-index:2"><use href="#dl"/></svg><span>Скачать PDF</span></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PACKAGE ===================== -->
+<section class="ch" id="package">
+  <div class="head"><p class="eyebrow">13 · Пакет</p><h2>Что попадёт в Fitsiz/kit</h2><p class="lede">Витрина собрана из файлов репозитория: токены, классы, шрифты, логотипы и фото товаров. ИИ-агенту — <a href="../AGENT.md">AGENT.md</a>, разработчику — <a href="../README.md">README</a>.</p></div>
+  <div class="tree"><b>design-system/</b>
+├── <b>AGENT.md</b>              полное описание для ИИ-агентов: когда что применять, do / don't
+├── README.md             для людей: состав, подключение, версии
+├── <b>tokens/tokens.json</b>    W3C Design Tokens: цвета, шкалы, градиенты, стекло, движение, радиусы
+├── tokens/tokens.css     CSS-переменные --fz-*, тёмная и светлая тема, плотный режим
+├── tokens/tokens.ts      React Native / Expo
+├── <b>css/fitsiz.css</b>        готовые классы: .btn, .glass, .aurora, .shimmer, .ring, .tag …
+├── fonts/                Russo One, Inter, JetBrains Mono + OFL 1.1
+├── <b>gallery/index.html</b>    эта витрина как живая галерея
+├── reference/            экраны: app, crm, dashboard, kp (+ PNG)
+└── v1/                   предыдущая версия, история
+<b>brand/logos/</b>
+├── primary/ company/ monogram/   все варианты знака
+├── favicon/              ico, png 16–512, apple-touch, maskable, manifest
+├── social/               круглые аватары: чёрный, аврора, ультрафиолет, белый
+└── <b>og/</b>                   Open Graph 1200×630: тёмный, светлый, приложение</div>
+</section>
+
+<footer><span>FITSIZ Design System 2027 · Ультрафиолет · принята 27.11.2026.</span><span>Цвета брендбука, логотип и шрифты не изменены. Контрасты посчитаны по формуле WCAG 2.1. Данные на экранах условные, модели и характеристики из каталога.</span></footer>
+</div>
+
+<script>
+(function(){
+  var root = document.documentElement;
+  function sel(a, b, on){ document.getElementById(a).setAttribute('aria-pressed', on); document.getElementById(b).setAttribute('aria-pressed', !on); }
+  function isLight(){ var t = root.getAttribute('data-theme'); if (t) return t === 'light'; return !!(window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches); }
+  sel('t-light', 't-dark', isLight());
+  document.getElementById('t-dark').onclick = function(){ root.setAttribute('data-theme','dark'); sel('t-dark','t-light',true); };
+  document.getElementById('t-light').onclick = function(){ root.setAttribute('data-theme','light'); sel('t-light','t-dark',true); };
+  document.getElementById('m-glass').onclick = function(){ root.classList.remove('solid'); sel('m-glass','m-solid',true); };
+  document.getElementById('m-solid').onclick = function(){ root.classList.add('solid'); sel('m-solid','m-glass',true); };
+  var mb = document.getElementById('motion');
+  mb.onclick = function(){ var on = root.classList.toggle('still'); mb.setAttribute('aria-pressed', on); mb.textContent = on ? 'Движение' : 'Пауза'; };
+  document.querySelectorAll('.sw').forEach(function(b){ b.addEventListener('click', function(){ b.setAttribute('aria-checked', b.getAttribute('aria-checked') !== 'true'); }); });
+  document.querySelectorAll('.seg').forEach(function(g){ if (g.closest('.bar')) return; g.querySelectorAll('button').forEach(function(b){ b.addEventListener('click', function(){ g.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-pressed', x === b); }); }); }); });
+  document.querySelectorAll('.tabs').forEach(function(g){ g.querySelectorAll('button').forEach(function(b){ b.addEventListener('click', function(){ g.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-selected', x === b); }); }); }); });
+  [['d1','dv1'],['d2','dv2']].forEach(function(p){ var r = document.getElementById(p[0]), o = document.getElementById(p[1]); function u(){ r.style.setProperty('--p', ((r.value - r.min) / (r.max - r.min) * 100) + '%'); o.textContent = r.value + ' DIN'; } r.addEventListener('input', u); u(); });
+})();
+</body>
+</html>

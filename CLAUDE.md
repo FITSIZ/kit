@@ -2,4 +2,4 @@
 
 @AGENTS.md
 
-В рабочем проекте прочитай `FIRST-PROMPT.md` и документы в `brief/`. Активный первый этап — FITSIZ Design System 2.0, задание `brief/04-DESIGN-SYSTEM-2.md`. Материалы для аудита лежат в `inbox/design-system-v1/`, исходные значения бренда — в `design-system/reference/baseline.json`. Разрабатываем одну систему для публичных продуктов, внутренних интерфейсов и мобильных приложений. К пилоту CLASSIC и регулярному наполнению каталога переходим после приёмки дизайн-системы. В опубликованной копии ориентируйся на общий README и AGENTS.md. Язык общения и документации — русский.
+Язык общения и документации — русский. Начинай с [README.md](README.md) и [llms.txt](llms.txt). Перед работой с оформлением прочитай [design-system/AGENT.md](design-system/AGENT.md) — описание FITSIZ Design System 2027. Факты о товаре бери из `products/<артикул>/product.json`.

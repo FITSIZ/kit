@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Сборка производных логотипов FITSIZ из растровых мастеров.
+"""FITSIZ Design System 2027: сборка производных логотипов из растровых мастеров.
 
 Мастера — PNG из дизайн-системы v1 (файлы *-original.png в brand/logos/*).
 Знак не перерисовывается и не перекрашивается: только уменьшение (LANCZOS)
 и размещение на холсте. Увеличение больше 2× запрещено.
 
-    python3 tools/build_brand_assets.py           # собрать
+    python3 tools/build_brand_assets.py           # собрать (Pillow)
     python3 tools/build_brand_assets.py --check   # проверить файлы и размеры
+
+Обложки и аватары на авроре и ультрафиолете рисует tools/render_brand_assets.mjs
+(браузер), этот скрипт только вносит их в manifest.json и проверяет.
 
 Нужен Pillow.
 """
@@ -35,6 +38,23 @@ MASTERS = {
 
 # (файл, задача, фон) — порядок = порядок в README
 OUTPUTS = []
+
+# Файлы из tools/render_brand_assets.mjs: (файл, задача, фон)
+RENDERED = [
+    ("og/og-dark-aurora-1200x630.png", "Превью ссылки сайта (Open Graph), основное", "аврора тёмная"),
+    ("og/og-light-aurora-1200x630.png", "Превью ссылки каталога (Open Graph)", "аврора светлая"),
+    ("og/og-app-uv-1200x630.png", "Превью ссылки FITSIZ.APP (Open Graph)", "ультрафиолет"),
+    ("social/avatar-aurora-400.png", "Аватар, основной: Telegram, VK, YouTube, WhatsApp, Instagram", "аврора"),
+    ("social/avatar-aurora-800.png", "Аватар, основной: Telegram, VK, YouTube, WhatsApp, Instagram", "аврора"),
+    ("social/avatar-aurora-1080.png", "Аватар, основной: Telegram, VK, YouTube, WhatsApp, Instagram", "аврора"),
+    ("social/avatar-uv-400.png", "Аватар для акций и промо", "ультрафиолет"),
+    ("social/avatar-uv-800.png", "Аватар для акций и промо", "ультрафиолет"),
+    ("social/avatar-uv-1080.png", "Аватар для акций и промо", "ультрафиолет"),
+    ("favicon/apple-touch-icon-aurora.png", "Иконка на экране iPhone и iPad, основная", "аврора"),
+    ("favicon/android-chrome-192-aurora.png", "Иконка Android и PWA, основная", "аврора"),
+    ("favicon/android-chrome-512-aurora.png", "Иконка Android и PWA, основная", "аврора"),
+    ("favicon/maskable-512-aurora.png", "Адаптивная иконка Android (maskable), основная", "аврора"),
+]
 
 
 def master(key):
@@ -118,9 +138,9 @@ def build():
         "name": "FITSIZ",
         "short_name": "FITSIZ",
         "icons": [
-            {"src": "android-chrome-192.png", "sizes": "192x192", "type": "image/png"},
-            {"src": "android-chrome-512.png", "sizes": "512x512", "type": "image/png"},
-            {"src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
+            {"src": "android-chrome-192-aurora.png", "sizes": "192x192", "type": "image/png"},
+            {"src": "android-chrome-512-aurora.png", "sizes": "512x512", "type": "image/png"},
+            {"src": "maskable-512-aurora.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
         ],
         "theme_color": "#121212",
         "background_color": "#121212",
@@ -144,6 +164,13 @@ def build():
          "Превью ссылки (Open Graph)", "#F3F5F2")
     og_app = Image.open(os.path.join(L, "og", "fitsiz-og-image-app.png"))
     OUTPUTS.append({"file": "og/fitsiz-og-image-app.png", "task": "Превью ссылки FITSIZ.APP", "size": f"{og_app.size[0]}×{og_app.size[1]}", "bg": "#121212"})
+
+    for rel, task, bg in RENDERED:
+        p = os.path.join(L, rel)
+        if not os.path.exists(p):
+            raise SystemExit(f"Нет {rel}: запустите node tools/render_brand_assets.mjs")
+        im = Image.open(p)
+        OUTPUTS.append({"file": rel, "task": task, "size": f"{im.size[0]}×{im.size[1]}", "bg": bg, "rendered": True})
 
     for key, rel in MASTERS.items():
         im = Image.open(os.path.join(L, rel))
@@ -176,6 +203,8 @@ def check():
         if it["bg"].startswith("прозрачный"):
             if "A" not in im.getbands() or im.getchannel("A").getextrema()[0] != 0:
                 errors.append(f"{it['file']}: нет прозрачности")
+        elif it.get("rendered"):
+            pass  # фон-градиент и фото у края — замысел обложки
         else:
             # знак не касается края холста: крайние пиксели — цвет фона
             rgb = im.convert("RGB")

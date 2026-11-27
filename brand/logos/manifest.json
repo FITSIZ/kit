@@ -240,6 +240,97 @@
     "bg": "#121212"
   },
   {
+    "file": "og/og-dark-aurora-1200x630.png",
+    "task": "Превью ссылки сайта (Open Graph), основное",
+    "size": "1200×630",
+    "bg": "аврора тёмная",
+    "rendered": true
+  },
+  {
+    "file": "og/og-light-aurora-1200x630.png",
+    "task": "Превью ссылки каталога (Open Graph)",
+    "size": "1200×630",
+    "bg": "аврора светлая",
+    "rendered": true
+  },
+  {
+    "file": "og/og-app-uv-1200x630.png",
+    "task": "Превью ссылки FITSIZ.APP (Open Graph)",
+    "size": "1200×630",
+    "bg": "ультрафиолет",
+    "rendered": true
+  },
+  {
+    "file": "social/avatar-aurora-400.png",
+    "task": "Аватар, основной: Telegram, VK, YouTube, WhatsApp, Instagram",
+    "size": "400×400",
+    "bg": "аврора",
+    "rendered": true
+  },
+  {
+    "file": "social/avatar-aurora-800.png",
+    "task": "Аватар, основной: Telegram, VK, YouTube, WhatsApp, Instagram",
+    "size": "800×800",
+    "bg": "аврора",
+    "rendered": true
+  },
+  {
+    "file": "social/avatar-aurora-1080.png",
+    "task": "Аватар, основной: Telegram, VK, YouTube, WhatsApp, Instagram",
+    "size": "1080×1080",
+    "bg": "аврора",
+    "rendered": true
+  },
+  {
+    "file": "social/avatar-uv-400.png",
+    "task": "Аватар для акций и промо",
+    "size": "400×400",
+    "bg": "ультрафиолет",
+    "rendered": true
+  },
+  {
+    "file": "social/avatar-uv-800.png",
+    "task": "Аватар для акций и промо",
+    "size": "800×800",
+    "bg": "ультрафиолет",
+    "rendered": true
+  },
+  {
+    "file": "social/avatar-uv-1080.png",
+    "task": "Аватар для акций и промо",
+    "size": "1080×1080",
+    "bg": "ультрафиолет",
+    "rendered": true
+  },
+  {
+    "file": "favicon/apple-touch-icon-aurora.png",
+    "task": "Иконка на экране iPhone и iPad, основная",
+    "size": "180×180",
+    "bg": "аврора",
+    "rendered": true
+  },
+  {
+    "file": "favicon/android-chrome-192-aurora.png",
+    "task": "Иконка Android и PWA, основная",
+    "size": "192×192",
+    "bg": "аврора",
+    "rendered": true
+  },
+  {
+    "file": "favicon/android-chrome-512-aurora.png",
+    "task": "Иконка Android и PWA, основная",
+    "size": "512×512",
+    "bg": "аврора",
+    "rendered": true
+  },
+  {
+    "file": "favicon/maskable-512-aurora.png",
+    "task": "Адаптивная иконка Android (maskable), основная",
+    "size": "512×512",
+    "bg": "аврора",
+    "rendered": true
+  },
+  {
     "file": "primary/fitsiz-logo-color-on-dark-original.png",
     "task": "Мастер-растр (исходник для печати и сборки)",
     "size": "6005×1947",

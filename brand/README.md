@@ -14,11 +14,12 @@
 | Белый | `#FFFFFF` | 255 255 255 | 0 0 0 0 | основной |
 | Зелёный | `#42BA1A` | 66 186 26 | 74 0 100 0 | основной |
 | Лайм | `#C2D918` | 194 217 24 | 37 0 100 0 | дополнительный |
+| Ультрафиолет | `#7B5CFF` | 123 92 255 | — | акцент FITSIZ Design System 2027 |
 
-Источник — брендбук FITSIZ, раздел 04, с. 19. Машиночитаемо — [baseline.json](../design-system/reference/baseline.json).
+Четыре первых цвета — брендбук FITSIZ, раздел 04, с. 19 ([baseline.json](../design-system/reference/baseline.json)). Ультрафиолет добавлен в FITSIZ Design System 2027; на экране его всегда меньше, чем зелёного. Шкалы, градиенты и правила применения — в [design-system/AGENT.md](../design-system/AGENT.md).
 
 ## Шрифты
 
-Заголовки — Russo One, подзаголовки — Inter Bold, основной текст — Inter Regular. Источник — брендбук FITSIZ, раздел 03, с. 16. Файлы Russo One, Inter и JetBrains Mono с лицензиями SIL OFL 1.1 и инструкцией по подключению — в [design-system/fonts](../design-system/fonts/README.md).
+По брендбуку (раздел 03, с. 16): Russo One, Inter, Inter Bold. В FITSIZ Design System 2027 Russo One — голос бренда (логотип, обложки, упаковка, заголовки КП), Inter — интерфейс и текст в обычном регистре, JetBrains Mono — артикулы и коды. Файлы Russo One, Inter и JetBrains Mono с лицензиями SIL OFL 1.1 и инструкцией по подключению — в [design-system/fonts](../design-system/fonts/README.md).
 
 Голос бренда, правила написания имён и примеры визуального стиля — в подготовке. Условия использования — в [USAGE.md](../USAGE.md).

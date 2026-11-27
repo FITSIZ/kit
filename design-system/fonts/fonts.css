@@ -1,8 +1,15 @@
-/* Шрифты FITSIZ. Подключение: <link rel="stylesheet" href=".../design-system/fonts/fonts.css"> */
+/* Шрифты FITSIZ Design System 2027. Подключайте этот файл перед tokens.css и css/fitsiz.css. */
 @font-face {
   font-family: "Russo One";
   src: url("russo-one/RussoOne-Regular.woff2") format("woff2"), url("russo-one/RussoOne-Regular.ttf") format("truetype");
   font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("inter/Inter-Light.woff2") format("woff2"), url("inter/Inter-Light.ttf") format("truetype");
+  font-weight: 300;
   font-style: normal;
   font-display: swap;
 }

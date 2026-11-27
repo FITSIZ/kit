@@ -23,3 +23,6 @@
 *.xlsx
 !/exports/catalog.xlsx
 /produkt/automatic-filter/housing-references/
+
+# Node tooling
+node_modules/

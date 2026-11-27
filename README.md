@@ -1,10 +1,12 @@
+<p><img src="brand/logos/og/og-dark-aurora-1200x630.png" alt="FITSIZ — видишь лучше, варишь точнее" width="100%"></p>
+
 # FITSIZ Kit
 
-Официальные материалы FITSIZ для партнёров, авторов и разработчиков. FITSIZ — бренд сварочных масок, защитных стёкол и креплений. Здесь собраны характеристики по артикулу, фотографии, каталог, бренд и дизайн-система.
+Официальные материалы FITSIZ для партнёров, авторов и разработчиков. FITSIZ — бренд сварочных масок-хамелеонов, защитных стёкол и креплений. Здесь характеристики по артикулу, фотографии, каталог, логотипы и дизайн-система **FITSIZ Design System 2027**.
 
-**[Найти товар](products/README.md)** · **[Скачать каталог (PDF)](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf)** · **[Скачать фото](media/README.md)** · **[Взять логотип](brand/logos/README.md)** · **[Подключить дизайн-систему](design-system/README.md)** · **[Собрать КП](templates/README.md)**
+**[Найти товар](products/README.md)** · **[Скачать каталог (PDF)](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf)** · **[Взять логотип](brand/logos/README.md)** · **[Подключить дизайн-систему](design-system/README.md)** · **[Собрать КП](templates/README.md)** · **[FITSIZ.APP](apps/fitsiz-app/README.md)**
 
-Выпуск 1.0.0 от 27 ноября 2026 г. · [История изменений](CHANGELOG.md) · [Правила использования](USAGE.md) · Сайт [fitsiz.ru](https://fitsiz.ru)
+Сайт [fitsiz.ru](https://fitsiz.ru) · [История изменений](CHANGELOG.md) · [Правила использования](USAGE.md) · Для ИИ-агентов: [llms.txt](llms.txt), [AGENTS.md](AGENTS.md), [design-system/AGENT.md](design-system/AGENT.md)
 
 ## Что можно взять
 
@@ -14,15 +16,27 @@
 | Скачать каталог одним файлом | [PDF в Timeweb](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf), [копия в репозитории](exports/FITSIZ-visual-catalog.pdf) | Готово |
 | Скачать фото товара | [Фотографии по артикулу](media/README.md) | Готово, оригиналы PNG |
 | Импортировать данные в сайт | [JSON](exports/catalog.json), [CSV](exports/catalog.csv), [Excel](exports/catalog.xlsx), [индекс по артикулу](products/index.json) | Готово, [описание выгрузок](exports/README.md) |
-| Взять логотип | [Логотипы под задачи](brand/logos/README.md): сайт, иконка, соцсети, превью ссылок | Готово, растр; векторные мастера в подготовке |
-| Подключить дизайн-систему | [Дизайн-система](design-system/README.md), [описание для ИИ-агентов](design-system/AGENT.md) | v1 доступна, 2.0 — черновик на согласовании |
-| Собрать КП, презентацию, пост | [Шаблоны](templates/README.md) | В подготовке |
+| Взять логотип, иконку сайта, аватар, обложку ссылки | [Логотипы под задачи](brand/logos/README.md) | Готово, растр; векторные мастера в подготовке |
+| Оформить сайт, приложение, CRM, дашборд | [FITSIZ Design System 2027](design-system/README.md), [галерея](design-system/gallery/index.html), [референсные экраны](design-system/reference/README.md) | Принята 27.11.2026 |
+| Собрать КП, презентацию, пост | [Шаблоны](templates/README.md), [референс КП](design-system/reference/kp.html) | Шаблоны в подготовке |
 | Паспорта, инструкции, сертификаты | [Документы](documents/README.md) | В подготовке |
 | О компании, описания и контакты | [Компания](company/README.md) | В подготовке |
 
+## FITSIZ Design System 2027
+
+Зелёный — цвет защиты, ультрафиолет `#7B5CFF` — то, от чего защищаем. Графитовый спокойный интерфейс, тонкие линии, Inter обычного регистра, живое стекло на плавающих элементах, медленные переливы только в точках внимания.
+
+<p><img src="design-system/reference/screenshots/app-dark.png" alt="FITSIZ.APP в FITSIZ Design System 2027" width="100%"></p>
+
+- [Галерея](design-system/gallery/index.html) — вся система на одной странице: бренд, цвет, градиенты, стекло, движение, шрифт, форма, компоненты.
+- [Токены](design-system/tokens/tokens.json) в формате W3C Design Tokens → [CSS](design-system/tokens/tokens.css) и [React Native](design-system/tokens/tokens.ts).
+- [Классы](design-system/css/fitsiz.css): кнопки, поля, переключатели, метки, стекло, аврора, переливы.
+- [Описание для ИИ-агентов](design-system/AGENT.md): когда что применять, правильно и неправильно, чек-лист приёмки экрана.
+- [Шрифты](design-system/fonts/README.md): Russo One, Inter, JetBrains Mono, SIL OFL 1.1.
+
 ## FITSIZ.APP
 
-Приложение FITSIZ для сварщиков. [Раздел приложения](apps/fitsiz-app/README.md): иконка и скриншоты интерфейса. Описание функций и сведения о выпущенной версии в подготовке. Сайт приложения [fitsiz.app](https://fitsiz.app).
+Приложение FITSIZ для сварщиков: подключение маски и настройка затемнения с телефона. [Раздел приложения](apps/fitsiz-app/README.md): иконка и скриншоты; [референс экранов](design-system/reference/app.html) в новой дизайн-системе. Описание функций и сведения о выпущенной версии в подготовке. Сайт приложения [fitsiz.app](https://fitsiz.app).
 
 ## Как найти позицию по артикулу
 
@@ -33,19 +47,19 @@
 
 Все изображения и PDF доступны по HTTPS без авторизации.
 
-## Структура
+## Карта репозитория
 
 | Папка | Содержимое |
 | --- | --- |
 | [products/](products/README.md) | Карточка и `product.json` по артикулу, индекс, визуальный каталог |
 | [media/](media/README.md) | Фотографии и иллюстрации по артикулу, макеты светофильтров |
 | [exports/](exports/README.md) | Сводные JSON, CSV, Excel и PDF-каталог с версией и датой |
-| [brand/](brand/README.md) | Логотипы, цвета, шрифты |
-| [design-system/](design-system/README.md) | Токены, стили и компоненты |
+| [brand/](brand/README.md) | Цвета, шрифты и [логотипы под задачи](brand/logos/README.md) |
+| [design-system/](design-system/README.md) | FITSIZ Design System 2027: токены, классы, шрифты, галерея, референсы, описание для агентов |
 | [apps/fitsiz-app/](apps/fitsiz-app/README.md) | FITSIZ.APP |
 | [company/](company/README.md) | О компании |
 | [documents/](documents/README.md) | Паспорта, инструкции, сертификаты |
 | [templates/](templates/README.md) | КП, презентации, посты |
-| [tools/](tools/) | Скрипты сборки выгрузок и проверки ссылок |
+| [tools/](tools/) | Сборка выгрузок, токенов, логотипов и проверка ссылок |
 
-Правила для ИИ-агентов — в [AGENTS.md](AGENTS.md), описание дизайн-системы для агентов — в [design-system/AGENT.md](design-system/AGENT.md). Исправления и вопросы по данным — через [Issues](https://github.com/Fitsiz/kit/issues).
+Исправления и вопросы по данным — через [Issues](https://github.com/Fitsiz/kit/issues).

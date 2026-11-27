@@ -1,16 +1,19 @@
 # Логотипы FITSIZ
 
-Готовые файлы под типовые задачи. Все файлы собраны из растровых мастеров дизайн-системы v1 скриптом [tools/build_brand_assets.py](../../tools/build_brand_assets.py): знак только уменьшен и размещён на холсте, форма и цвета не менялись.
+Готовые файлы под типовые задачи, в палитре **FITSIZ Design System 2027**. Знак не перерисован и не перекрашен: файлы собраны из растровых мастеров уменьшением и размещением на фоне.
 
-**Все логотипы — временный растр, ждёт вектор.** Векторных мастеров (SVG, EPS, AI) пока нет. Исходные растры крупные (до 6005 px по ширине), поэтому увеличение не понадобилось: все файлы получены уменьшением. Для печати крупного формата нужен вектор.
+- [tools/build_brand_assets.py](../../tools/build_brand_assets.py) — логотипы, монограммы, иконки на чёрном и белом (Pillow).
+- [tools/render_brand_assets.mjs](../../tools/render_brand_assets.mjs) — обложки, аватары и крупные иконки на авроре и ультрафиолете (браузер, токены 2027).
+
+**Все логотипы — временный растр, ждёт вектор.** Векторных мастеров (SVG, EPS, AI) пока нет. Исходные растры крупные (до 6005 px по ширине), поэтому увеличение не понадобилось. Для печати крупного формата нужен вектор.
 
 ## Правила
 
-- **Охранное поле** вокруг знака — не меньше высоты буквы «f». В файлах `primary/`, `company/` и `monogram/` логотип обрезан по контуру, поле добавляйте при вёрстке.
+- **Охранное поле** вокруг знака — не меньше высоты буквы «f». В `primary/`, `company/` и `monogram/` логотип обрезан по контуру, поле добавляйте при вёрстке.
 - **Минимальный размер:** логотип — 80 px по высоте на экране, монограмма — 24 px.
-- **Не перекрашивать.** Зелёный лепесток всегда зелёный. Для тёмного фона — версия `color-on-dark`, для светлого — `color-on-light`, для одноцветного применения на тёмном — `mono-white`.
-- **Не растягивать** и не менять пропорции, не поворачивать, не добавлять тени, обводки и эффекты.
-- **Не класть на пёстрый фон или фото без плашки.** Под логотип на фотографии подложите сплошную плашку `#121212` или `#FFFFFF`.
+- **Не перекрашивать.** Зелёный лепесток всегда зелёный. Тёмный фон и аврора — `color-on-dark`, светлый — `color-on-light`, одноцветное применение на тёмном — `mono-white`.
+- **Не растягивать**, не поворачивать, не добавлять тени, обводки, стекло и эффекты. Логотип всегда плоский.
+- **Фон:** чёрный `#121212`, белый, аврора или ультрафиолетовый градиент из токенов. На пёстрый фон или фото — только на сплошной плашке.
 
 ## Основной логотип — primary/
 
@@ -56,7 +59,9 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 | Монограмма в квадрате | [fs-monogram-square-dark-1024.png](monogram/fs-monogram-square-dark-1024.png) | 1024×1024 | #121212 |
 | Монограмма в квадрате | [fs-monogram-square-light-1024.png](monogram/fs-monogram-square-light-1024.png) | 1024×1024 | #FFFFFF |
 
-## Иконка сайта — favicon/
+## Иконка сайта и приложения — favicon/
+
+Мелкие размеры 16–48 px — на чистом чёрном: аврора в них превращается в пятно. Крупные иконки 180–512 px — на авроре (основные); версии на чёрном сохранены.
 
 | Задача | Файл | Размер, px | Фон |
 | --- | --- | --- | --- |
@@ -68,6 +73,10 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 | Иконка Android и PWA | [android-chrome-192.png](favicon/android-chrome-192.png) | 192×192 | #121212 |
 | Иконка Android и PWA | [android-chrome-512.png](favicon/android-chrome-512.png) | 512×512 | #121212 |
 | Адаптивная иконка Android (maskable) | [maskable-512.png](favicon/maskable-512.png) | 512×512 | #121212 |
+| Иконка на экране iPhone и iPad, основная | [apple-touch-icon-aurora.png](favicon/apple-touch-icon-aurora.png) | 180×180 | аврора |
+| Иконка Android и PWA, основная | [android-chrome-192-aurora.png](favicon/android-chrome-192-aurora.png) | 192×192 | аврора |
+| Иконка Android и PWA, основная | [android-chrome-512-aurora.png](favicon/android-chrome-512-aurora.png) | 512×512 | аврора |
+| Адаптивная иконка Android (maskable), основная | [maskable-512-aurora.png](favicon/maskable-512-aurora.png) | 512×512 | аврора |
 
 Подключение: скопируйте файлы папки в корень сайта и добавьте в `<head>`:
 
@@ -75,16 +84,16 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon-aurora.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#121212">
 ```
 
-[site.webmanifest](favicon/site.webmanifest) ссылается на `android-chrome-192.png`, `android-chrome-512.png` и `maskable-512.png`. В `maskable-512.png` знак целиком лежит внутри безопасной зоны — круга диаметром 80 % стороны.
+[site.webmanifest](favicon/site.webmanifest) ссылается на иконки на авроре. В `maskable-512*.png` знак целиком лежит внутри безопасной зоны — круга диаметром 80 % стороны.
 
 ## Аватары соцсетей — social/
 
-Квадратные файлы. Площадки обрезают аватар в круг; знак лежит внутри круга с полем не меньше 15 % стороны.
+Квадратные файлы. Площадки обрезают аватар в круг; знак лежит внутри круга с полем не меньше 15 % стороны. Основной аватар — на авроре, ультрафиолетовый — для акций, чёрный и белый — нейтральные.
 
 | Задача | Файл | Размер, px | Фон |
 | --- | --- | --- | --- |
@@ -92,22 +101,33 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 | Аватар: Telegram, VK, YouTube, WhatsApp, Instagram | [avatar-dark-800.png](social/avatar-dark-800.png) | 800×800 | #121212 |
 | Аватар: Telegram, VK, YouTube, WhatsApp, Instagram | [avatar-dark-1080.png](social/avatar-dark-1080.png) | 1080×1080 | #121212 |
 | Аватар на белом | [avatar-light-1080.png](social/avatar-light-1080.png) | 1080×1080 | #FFFFFF |
+| Аватар, основной: Telegram, VK, YouTube, WhatsApp, Instagram | [avatar-aurora-400.png](social/avatar-aurora-400.png) | 400×400 | аврора |
+| Аватар, основной: Telegram, VK, YouTube, WhatsApp, Instagram | [avatar-aurora-800.png](social/avatar-aurora-800.png) | 800×800 | аврора |
+| Аватар, основной: Telegram, VK, YouTube, WhatsApp, Instagram | [avatar-aurora-1080.png](social/avatar-aurora-1080.png) | 1080×1080 | аврора |
+| Аватар для акций и промо | [avatar-uv-400.png](social/avatar-uv-400.png) | 400×400 | ультрафиолет |
+| Аватар для акций и промо | [avatar-uv-800.png](social/avatar-uv-800.png) | 800×800 | ультрафиолет |
+| Аватар для акций и промо | [avatar-uv-1080.png](social/avatar-uv-1080.png) | 1080×1080 | ультрафиолет |
 
-Рекомендуемый размер: Telegram, VK, WhatsApp — 800; YouTube, Instagram — 1080; 400 — для мест, где ограничен вес файла.
+Рекомендуемый размер: Telegram, VK, WhatsApp — 800; YouTube, Instagram — 1080; 400 — где ограничен вес файла.
 
 ## Превью ссылки — og/
+
+Основные — на авроре и ультрафиолете, как в [галерее дизайн-системы](../../design-system/gallery/index.html). Версии на сплошном фоне сохранены.
 
 | Задача | Файл | Размер, px | Фон |
 | --- | --- | --- | --- |
 | Превью ссылки (Open Graph) | [og-dark-1200x630.png](og/og-dark-1200x630.png) | 1200×630 | #121212 |
 | Превью ссылки (Open Graph) | [og-light-1200x630.png](og/og-light-1200x630.png) | 1200×630 | #F3F5F2 |
 | Превью ссылки FITSIZ.APP | [fitsiz-og-image-app.png](og/fitsiz-og-image-app.png) | 1200×630 | #121212 |
+| Превью ссылки сайта (Open Graph), основное | [og-dark-aurora-1200x630.png](og/og-dark-aurora-1200x630.png) | 1200×630 | аврора тёмная |
+| Превью ссылки каталога (Open Graph) | [og-light-aurora-1200x630.png](og/og-light-aurora-1200x630.png) | 1200×630 | аврора светлая |
+| Превью ссылки FITSIZ.APP (Open Graph) | [og-app-uv-1200x630.png](og/og-app-uv-1200x630.png) | 1200×630 | ультрафиолет |
 
-Подключение: `<meta property="og:image" content="https://…/og-dark-1200x630.png">`.
+Подключение: `<meta property="og:image" content="https://…/og-dark-aurora-1200x630.png">`.
 
 ## Мастер-растры
 
-Исходники, из которых собраны все файлы выше. Используйте их для печати до появления вектора.
+Исходники, из которых собраны все файлы выше. До появления вектора используйте их для печати.
 
 | Файл | Размер, px |
 | --- | --- |
@@ -119,6 +139,6 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 | [fs-monogram-color-on-light-original.png](monogram/fs-monogram-color-on-light-original.png) | 2705×1834 |
 | [fs-monogram-mono-white-original.png](monogram/fs-monogram-mono-white-original.png) | 2705×1833 |
 
-Наблюдения по мастерам: чёрный цвет знака в файлах — `#000000`, в брендбуке основной чёрный — `#121212`. Зелёный лепесток в основном логотипе — `#42BA1A`, в монограмме и «fitsiz company» — `#32BD1C`. Файлы оставлены как есть; расхождение нужно устранить при подготовке вектора.
+Наблюдения по мастерам: чёрный цвет знака в файлах — `#000000`, в брендбуке основной чёрный — `#121212`. Зелёный лепесток в основном логотипе — `#42BA1A`, в монограмме и «fitsiz company» — `#32BD1C`. Файлы оставлены как есть; расхождение устраняется при подготовке вектора.
 
 Полный перечень с размерами — [manifest.json](manifest.json). Проверка: `python3 tools/build_brand_assets.py --check`.

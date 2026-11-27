@@ -1,0 +1,43 @@
+# FITSIZ Kit
+
+> Официальный публичный репозиторий FITSIZ (github.com/Fitsiz/kit): каталог сварочных масок, защитных стёкол и креплений с характеристиками по артикулу, фотографии, выгрузки для сайтов, логотипы и FITSIZ Design System 2027. Язык — русский. Факты о товаре берутся только из products/<артикул>/product.json; оформление — только по design-system/AGENT.md и tokens.json.
+
+Порядок чтения: README.md → AGENTS.md → нужный раздел ниже. Пути — от корня репозитория. Артикулы пишутся латиницей (FSC-C777, FSC-C610); кириллические варианты — в sku_aliases.
+
+## Правила
+
+- [AGENTS.md](AGENTS.md): правила работы агентов с данными, оформлением и GitHub
+- [USAGE.md](USAGE.md): условия использования; бренд-ассеты — по согласованию с FITSIZ, шрифты — SIL OFL 1.1
+- [CHANGELOG.md](CHANGELOG.md): история выпусков
+
+## Каталог продукции
+
+- [products/index.json](products/index.json): индекс 39 позиций: sku, sku_aliases, model, category, product_json, readme, media
+- [products/README.md](products/README.md): список моделей и артикулов, как пользоваться изображениями
+- [products/FSC-C777/product.json](products/FSC-C777/product.json): пример записи по артикулу: specifications, gallery (url), filter_inside, compatible_masks, review
+- [exports/catalog.json](exports/catalog.json): все позиции одним файлом с версией и датой выпуска
+- [exports/catalog.csv](exports/catalog.csv): то же таблицей (UTF-8 с BOM, разделитель «;»)
+- [products/REVIEW.md](products/REVIEW.md): неподтверждённые значения и расхождения источников
+
+## Дизайн-система FITSIZ Design System 2027
+
+- [design-system/AGENT.md](design-system/AGENT.md): полное описание для агентов: цвета и пропорция 60/25/10/5, градиенты, стекло, движение, шрифты, компоненты, применение по продуктам, чек-лист приёмки
+- [design-system/tokens/tokens.json](design-system/tokens/tokens.json): все значения, W3C Design Tokens
+- [design-system/tokens/tokens.css](design-system/tokens/tokens.css): CSS-переменные --fz-*
+- [design-system/tokens/tokens.ts](design-system/tokens/tokens.ts): токены для React Native / Expo
+- [design-system/css/fitsiz.css](design-system/css/fitsiz.css): классы компонентов, стекла и движения
+- [design-system/reference/README.md](design-system/reference/README.md): эталонные экраны: приложение, CRM, дашборд, КП
+- [design-system/fonts/README.md](design-system/fonts/README.md): шрифты и подключение
+
+## Бренд
+
+- [brand/logos/README.md](brand/logos/README.md): готовые логотипы, иконки, аватары и обложки ссылок с размерами и правилами
+- [brand/logos/manifest.json](brand/logos/manifest.json): перечень файлов логотипов с размерами и назначением
+- [brand/README.md](brand/README.md): цвета и шрифты бренда
+
+## Дополнительно
+
+- [apps/fitsiz-app/README.md](apps/fitsiz-app/README.md): FITSIZ.APP
+- [media/README.md](media/README.md): фотографии по артикулу
+- [exports/README.md](exports/README.md): описание выгрузок и пересборка
+- [company/README.md](company/README.md): о компании (в подготовке)

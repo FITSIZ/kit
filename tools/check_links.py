@@ -17,7 +17,7 @@ import urllib.parse
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LINK_RE = re.compile(r"\]\(([^)\s]+)\)|(?:src|href)=\"([^\"]+)\"")
+LINK_RE = re.compile(r"\]\(([^)\s]+)\)|(?:src|href)=\"([^\"]+)\"|url\(\"?([^\")]+)\"?\)")
 PATH_KEYS = {"product_json", "readme", "media", "file", "image", "source", "side_window_drawing"}
 
 
@@ -46,15 +46,15 @@ def main():
 
     broken, urls, checked = [], set(), 0
     for f in tracked:
-        if f.endswith(".md"):
+        if f.endswith(".md") or (f.endswith((".html", ".css")) and f.startswith(("design-system/", "brand/"))):
             text = open(os.path.join(ROOT, f), encoding="utf-8").read()
             text = re.sub(r"```.*?```", "", text, flags=re.S)  # примеры кода не проверяются
-            for a, b in LINK_RE.findall(text):
-                link = a or b
+            for a, b, c in LINK_RE.findall(text):
+                link = a or b or c
                 if link.startswith(("http://", "https://")):
                     urls.add(link)
                     continue
-                if link.startswith(("#", "mailto:", "data:")):
+                if link.startswith(("#", "mailto:", "data:", "'")) or "+" in link or link == "https://…/og-dark-aurora-1200x630.png":
                     continue
                 path = nfc(os.path.normpath(os.path.join(os.path.dirname(f), urllib.parse.unquote(link.split("#")[0]))))
                 checked += 1

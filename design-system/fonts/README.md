@@ -1,9 +1,9 @@
-# Шрифты FITSIZ
+# Шрифты FITSIZ Design System 2027
 
 | Шрифт | Роль | Начертания | Версия | Источник | Лицензия |
 | --- | --- | --- | --- | --- | --- |
-| Russo One | Заголовки, только верхний регистр | 400 | 1.001 | [google/fonts, ofl/russoone](https://github.com/google/fonts/tree/main/ofl/russoone) | [SIL OFL 1.1](russo-one/OFL.txt), зарезервированное имя «Russo» |
-| Inter | Интерфейс и текст | 400, 500, 600, 700 | 4.1 | [rsms/inter, выпуск v4.1](https://github.com/rsms/inter/releases/tag/v4.1) | [SIL OFL 1.1](inter/OFL.txt) |
+| Russo One | Голос бренда: логотип, обложки, упаковка, заголовки КП. Только верхний регистр, не для интерфейса | 400 | 1.001 | [google/fonts, ofl/russoone](https://github.com/google/fonts/tree/main/ofl/russoone) | [SIL OFL 1.1](russo-one/OFL.txt), зарезервированное имя «Russo» |
+| Inter | Интерфейс и текст. 300 — крупные цифры | 300, 400, 500, 600, 700 | 4.1 | [rsms/inter, выпуск v4.1](https://github.com/rsms/inter/releases/tag/v4.1) | [SIL OFL 1.1](inter/OFL.txt) |
 | JetBrains Mono | Артикулы, штрихкоды, технические поля | 400, 500 | 2.304 | [JetBrains/JetBrainsMono, выпуск v2.304](https://github.com/JetBrains/JetBrainsMono/releases/tag/v2.304) | [SIL OFL 1.1](jetbrains-mono/OFL.txt) |
 
 Каждое начертание лежит в двух форматах: `woff2` для веба и `ttf` для приложений, документов и печати. Файлы Inter и JetBrains Mono взяты из официальных выпусков без изменений. `RussoOne-Regular.woff2` получен из официального `ttf` упаковкой в WOFF2 без подмножеств и правок глифов.
@@ -37,6 +37,7 @@ import { useFonts } from "expo-font";
 export function useFitsizFonts() {
   const [loaded] = useFonts({
     "RussoOne-Regular": require("./assets/fonts/RussoOne-Regular.ttf"),
+    "Inter-Light": require("./assets/fonts/Inter-Light.ttf"),
     "Inter-Regular": require("./assets/fonts/Inter-Regular.ttf"),
     "Inter-Medium": require("./assets/fonts/Inter-Medium.ttf"),
     "Inter-SemiBold": require("./assets/fonts/Inter-SemiBold.ttf"),
