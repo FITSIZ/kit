@@ -1,0 +1,108 @@
+{
+  "sku": "FSC-ELOUT",
+  "sku_aliases": [],
+  "model": "Комплект внешних защитных стекол серии Element",
+  "category": "accessory",
+  "slug": "fsc-elout",
+  "description": "Комплект внешних защитных стекол серии Element. Размер 115,2×104 мм. В комплекте 10 шт.",
+  "specifications": {
+    "Артикул": "FSC-ELOUT",
+    "Размер, мм": "115,2х104",
+    "Количество, шт.": "10",
+    "Штрихкод EAN-13": "4610220302851"
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "dimensional_illustration",
+      "label": "Размер 115,2 × 104 мм",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-elout/plate.png",
+      "content_type": "image/png",
+      "bytes": 722512,
+      "sha256": "f1e4ca1d3db3adef34418bea070675846c0ec9dfb3ff3b7ebffdd323917957ec",
+      "dimensions_mm": [
+        115.2,
+        104
+      ],
+      "quantity": 10
+    }
+  ],
+  "review": [
+    "В листе масок указан FSC-EXOUT. В листе расходников HD ULTRA и HD HYPER также перечислены у FSC-ELOUT. Совместимость этих двух масок с FSC-ELOUT требует подтверждения."
+  ],
+  "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "3"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-D009",
+      "model": "ELEMENT DIN 9",
+      "slug": "element-din9"
+    },
+    {
+      "sku": "FSC-D010",
+      "model": "ELEMENT DIN 10",
+      "slug": "element-din10"
+    },
+    {
+      "sku": "FSC-D011",
+      "model": "ELEMENT DIN 11",
+      "slug": "element-din11"
+    },
+    {
+      "sku": "FSC-B101",
+      "model": "STARTER BASE",
+      "slug": "starter-base"
+    },
+    {
+      "sku": "FSC-S100",
+      "model": "ELEMENT STATIC",
+      "slug": "element-static"
+    },
+    {
+      "sku": "FSC-S400",
+      "model": "ELEMENT STATIC MAX",
+      "slug": "element-static-max"
+    },
+    {
+      "sku": "FSC-С777",
+      "model": "ELEMENT CLASSIC",
+      "slug": "element-classic"
+    },
+    {
+      "sku": "FSC-С610",
+      "model": "ELEMENT HD COLOR",
+      "slug": "element-hd-color"
+    },
+    {
+      "sku": "FSC-A710",
+      "model": "ELEMENT HD ARGON",
+      "slug": "element-hd-argon"
+    },
+    {
+      "sku": "FSC-S505",
+      "model": "ELEMENT HD SOLAR",
+      "slug": "element-hd-solar"
+    },
+    {
+      "sku": "FSC-S605",
+      "model": "ELEMENT HD SPECTOR",
+      "slug": "element-hd-spector"
+    },
+    {
+      "sku": "FSC-L615",
+      "model": "ELEMENT HD LUMEN",
+      "slug": "element-hd-lumen"
+    },
+    {
+      "sku": "FSC-O705",
+      "model": "ELEMENT HD OPTIC",
+      "slug": "element-hd-optic"
+    }
+  ]
+}

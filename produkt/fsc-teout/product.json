@@ -1,0 +1,49 @@
+{
+  "sku": "FSC-TEOUT",
+  "sku_aliases": [],
+  "model": "Комплект внешних защитных стекол серии Tech",
+  "category": "accessory",
+  "slug": "fsc-teout",
+  "description": "Комплект внешних защитных стекол серии Tech. В комплекте 3 шт.",
+  "specifications": {
+    "Артикул": "FSC-TEOUT",
+    "Размер, мм": null,
+    "Количество, шт.": "3",
+    "Штрихкод EAN-13": null
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "studio_from_product_render",
+      "label": "Наружное стекло",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-teout/plate.png",
+      "content_type": "image/png",
+      "bytes": 276546,
+      "sha256": "19ef161502fe3c0844335a752eb4ea30e8e263d465a41e49af199802deb3e5c0"
+    },
+    {
+      "position": 2,
+      "view": "studio_from_product_render",
+      "label": "Изгиб в двух ракурсах",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-teout/profile.png",
+      "content_type": "image/png",
+      "bytes": 336156,
+      "sha256": "033e2c32eae37fc7fbaff51f9818280fd2bffecb0792147e5e5f4f6abc77466a"
+    }
+  ],
+  "gallery_note": "Форма воспроизведена по исходному изображению этой модели. Размер в таблице не указан.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "5"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-M7000",
+      "model": "PROGRAM MASK TECH 7000",
+      "slug": "program-mask-7000"
+    }
+  ]
+}

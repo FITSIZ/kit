@@ -1,0 +1,45 @@
+{
+  "sku": "FSC-10558IN",
+  "sku_aliases": [],
+  "model": "Комплект внутренних защитных стекол для АСФ HD OPTIC",
+  "category": "accessory",
+  "slug": "fsc-10558in",
+  "description": "Комплект внутренних защитных стекол для АСФ HD OPTIC. Размер 105,5×58,5 мм. В комплекте 10 шт.",
+  "specifications": {
+    "Артикул": "FSC-10558IN",
+    "Размер, мм": "105,5х58,5",
+    "Количество, шт.": "10",
+    "Штрихкод EAN-13": "4610220302813"
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "dimensional_illustration",
+      "label": "Размер 105,5 × 58,5 мм",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10558in/plate.png",
+      "content_type": "image/png",
+      "bytes": 928239,
+      "sha256": "3fcaaaf4eb1b1c8fb4bbffc95fd971b57a95c3792d6f6db1a1dc4bbea4cfd445",
+      "dimensions_mm": [
+        105.5,
+        58.5
+      ],
+      "quantity": 10
+    }
+  ],
+  "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "16"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-O705",
+      "model": "ELEMENT HD OPTIC",
+      "slug": "element-hd-optic"
+    }
+  ]
+}

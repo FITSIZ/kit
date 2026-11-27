@@ -1,0 +1,45 @@
+{
+  "sku": "FSC-10665IN",
+  "sku_aliases": [],
+  "model": "Комплект внутренних защитных стекол для АСФ HD ULTRA",
+  "category": "accessory",
+  "slug": "fsc-10665in",
+  "description": "Комплект внутренних защитных стекол для АСФ HD ULTRA. Размер 106×65 мм. В комплекте 10 шт.",
+  "specifications": {
+    "Артикул": "FSC-10665IN",
+    "Размер, мм": "106х65",
+    "Количество, шт.": "10",
+    "Штрихкод EAN-13": null
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "dimensional_illustration",
+      "label": "Размер 106 × 65 мм",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10665in/plate.png",
+      "content_type": "image/png",
+      "bytes": 887392,
+      "sha256": "188bdb18fafdb76e866ef9bdbdc63711b1ada228ba60784a304c80f4f5431d21",
+      "dimensions_mm": [
+        106,
+        65
+      ],
+      "quantity": 10
+    }
+  ],
+  "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "11"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-U810",
+      "model": "EXPAN HD ULTRA",
+      "slug": "expan-hd-ultra"
+    }
+  ]
+}

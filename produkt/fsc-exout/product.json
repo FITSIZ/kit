@@ -1,0 +1,58 @@
+{
+  "sku": "FSC-EXOUT",
+  "sku_aliases": [],
+  "model": "Комплект внешних защитных стекол серии EXPAN",
+  "category": "accessory",
+  "slug": "fsc-exout",
+  "description": "Комплект внешних защитных стекол серии EXPAN. Размер 133×113 мм. В комплекте 10 шт.",
+  "specifications": {
+    "Артикул": "FSC-EXOUT",
+    "Размер, мм": "133х113",
+    "Количество, шт.": "10",
+    "Штрихкод EAN-13": "4610220302868"
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "dimensional_illustration",
+      "label": "Размер 133 × 113 мм",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-exout/plate.png",
+      "content_type": "image/png",
+      "bytes": 747714,
+      "sha256": "24844f88a81a0af258ba9fff987fc86fde2fb80ab9e4d3e9cf30701d9b2e9741",
+      "dimensions_mm": [
+        133,
+        113
+      ],
+      "quantity": 10
+    }
+  ],
+  "review": [
+    "В листе масок указан FSC-EXOUT. В листе расходников HD ULTRA и HD HYPER также перечислены у FSC-ELOUT. Совместимость этих двух масок с FSC-ELOUT требует подтверждения."
+  ],
+  "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "4"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-U810",
+      "model": "EXPAN HD ULTRA",
+      "slug": "expan-hd-ultra"
+    },
+    {
+      "sku": "FSC-H910",
+      "model": "EXPAN HD HYPER",
+      "slug": "expan-hd-hyper"
+    },
+    {
+      "sku": "FSC-H905",
+      "model": "EXPAN HD HYPER PRO",
+      "slug": "expan-hd-hyper-pro"
+    }
+  ]
+}

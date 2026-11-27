@@ -1,0 +1,48 @@
+{
+  "sku": "FSC-H1",
+  "sku_aliases": [],
+  "model": "Наголовное крепление для каски UNIHEL",
+  "category": "accessory",
+  "slug": "fsc-h1",
+  "description": "Наголовное крепление для каски UNIHEL. В комплекте 1 шт.",
+  "specifications": {
+    "Артикул": "FSC-H1",
+    "Размер, мм": null,
+    "Количество, шт.": "1",
+    "Штрихкод EAN-13": null
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "studio_from_product_render",
+      "label": "Крепление на каске",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-h1/installed.png",
+      "content_type": "image/png",
+      "bytes": 768866,
+      "sha256": "d65ee681b39af379ecd3219423119c0eb9a7888534acbad6a99c46f0388f98ef"
+    }
+  ],
+  "review": [
+    "На фотографии крепление показано на каске. В таблице позиция называется наголовным креплением для каски UNIHEL."
+  ],
+  "gallery_note": "На изображении показано крепление, установленное на каске. Артикул FSC-H1 относится к креплению.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "22"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-M7000",
+      "model": "PROGRAM MASK TECH 7000",
+      "slug": "program-mask-7000"
+    },
+    {
+      "sku": "FSC-M8000",
+      "model": "PROGRAM MASK PANORAMIC 8000",
+      "slug": "program-mask-8000"
+    }
+  ]
+}

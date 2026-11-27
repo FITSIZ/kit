@@ -1,0 +1,45 @@
+{
+  "sku": "FSC-10242IN",
+  "sku_aliases": [],
+  "model": "Комплект внутренних защитных стекол для АСФ HD SPECTOR",
+  "category": "accessory",
+  "slug": "fsc-10242in",
+  "description": "Комплект внутренних защитных стекол для АСФ HD SPECTOR. Размер 102,5×42,3 мм. В комплекте 10 шт.",
+  "specifications": {
+    "Артикул": "FSC-10242IN",
+    "Размер, мм": "102,5х42,3",
+    "Количество, шт.": "10",
+    "Штрихкод EAN-13": "4610220302790"
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "dimensional_illustration",
+      "label": "Размер 102,5 × 42,3 мм",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10242in/plate.png",
+      "content_type": "image/png",
+      "bytes": 923818,
+      "sha256": "0a58ee6ea663a2acf41cb1bef9742432c306c498d992adfa7fca1785834c4722",
+      "dimensions_mm": [
+        102.5,
+        42.3
+      ],
+      "quantity": 10
+    }
+  ],
+  "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "14"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-S605",
+      "model": "ELEMENT HD SPECTOR",
+      "slug": "element-hd-spector"
+    }
+  ]
+}

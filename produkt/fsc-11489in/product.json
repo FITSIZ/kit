@@ -1,0 +1,45 @@
+{
+  "sku": "FSC-11489IN",
+  "sku_aliases": [],
+  "model": "Комплект внутренних защитных стекол для АСФ PROGRAM MASK 7000",
+  "category": "accessory",
+  "slug": "fsc-11489in",
+  "description": "Комплект внутренних защитных стекол для АСФ PROGRAM MASK 7000. Размер 114×89 мм. В комплекте 3 шт.",
+  "specifications": {
+    "Артикул": "FSC-11489IN",
+    "Размер, мм": "114х89",
+    "Количество, шт.": "3",
+    "Штрихкод EAN-13": "4610220302844"
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "dimensional_illustration",
+      "label": "Размер 114 × 89 мм",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-11489in/plate.png",
+      "content_type": "image/png",
+      "bytes": 783522,
+      "sha256": "c3fe83b695f95417231fc4a4bb305e3b187e0d4e4748c37da4f5381def348089",
+      "dimensions_mm": [
+        114,
+        89
+      ],
+      "quantity": 3
+    }
+  ],
+  "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "18"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-M7000",
+      "model": "PROGRAM MASK TECH 7000",
+      "slug": "program-mask-7000"
+    }
+  ]
+}

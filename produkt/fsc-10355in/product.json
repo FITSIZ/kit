@@ -1,0 +1,45 @@
+{
+  "sku": "FSC-10355IN",
+  "sku_aliases": [],
+  "model": "Комплект внутренних защитных стекол для АСФ HD ARGON",
+  "category": "accessory",
+  "slug": "fsc-10355in",
+  "description": "Комплект внутренних защитных стекол для АСФ HD ARGON. Размер 103×55 мм. В комплекте 10 шт.",
+  "specifications": {
+    "Артикул": "FSC-10355IN",
+    "Размер, мм": "103х55",
+    "Количество, шт.": "10",
+    "Штрихкод EAN-13": null
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "dimensional_illustration",
+      "label": "Размер 103 × 55 мм",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10355in/plate.png",
+      "content_type": "image/png",
+      "bytes": 941884,
+      "sha256": "af345c4244584e7e8a7475e7d634ab2c41160b1e0a5dbb4c264274bdc16a4372",
+      "dimensions_mm": [
+        103,
+        55
+      ],
+      "quantity": 10
+    }
+  ],
+  "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "10"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-A710",
+      "model": "ELEMENT HD ARGON",
+      "slug": "element-hd-argon"
+    }
+  ]
+}

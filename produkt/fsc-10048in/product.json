@@ -1,0 +1,45 @@
+{
+  "sku": "FSC-10048IN",
+  "sku_aliases": [],
+  "model": "Комплект внутренних защитных стекол для АСФ HD LUMEN",
+  "category": "accessory",
+  "slug": "fsc-10048in",
+  "description": "Комплект внутренних защитных стекол для АСФ HD LUMEN. Размер 100×48 мм. В комплекте 10 шт.",
+  "specifications": {
+    "Артикул": "FSC-10048IN",
+    "Размер, мм": "100х48",
+    "Количество, шт.": "10",
+    "Штрихкод EAN-13": "4610220302783"
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "dimensional_illustration",
+      "label": "Размер 100 × 48 мм",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10048in/plate.png",
+      "content_type": "image/png",
+      "bytes": 984701,
+      "sha256": "1eac78ba24711aee54aeb5c3a9e182b16822ce981a9ef1e75af66f30ef25d75e",
+      "dimensions_mm": [
+        100,
+        48
+      ],
+      "quantity": 10
+    }
+  ],
+  "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "15"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-L615",
+      "model": "ELEMENT HD LUMEN",
+      "slug": "element-hd-lumen"
+    }
+  ]
+}

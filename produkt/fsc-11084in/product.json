@@ -1,0 +1,45 @@
+{
+  "sku": "FSC-11084IN",
+  "sku_aliases": [],
+  "model": "Комплект внутренних защитных стекол для АСФ PROGRAM MASK 8000",
+  "category": "accessory",
+  "slug": "fsc-11084in",
+  "description": "Комплект внутренних защитных стекол для АСФ PROGRAM MASK 8000. Размер 110×84 мм. В комплекте 3 шт.",
+  "specifications": {
+    "Артикул": "FSC-11084IN",
+    "Размер, мм": "110x84",
+    "Количество, шт.": "3",
+    "Штрихкод EAN-13": "4610220302820"
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "dimensional_illustration",
+      "label": "Размер 110 × 84 мм",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-11084in/plate.png",
+      "content_type": "image/png",
+      "bytes": 793628,
+      "sha256": "49799762f309b635d9b310b77fd41a2157ee9b7ace381661067cdbae17676b4d",
+      "dimensions_mm": [
+        110,
+        84
+      ],
+      "quantity": 3
+    }
+  ],
+  "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "19"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-M8000",
+      "model": "PROGRAM MASK PANORAMIC 8000",
+      "slug": "program-mask-8000"
+    }
+  ]
+}

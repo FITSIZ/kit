@@ -1,0 +1,45 @@
+{
+  "sku": "FSC-9443IN",
+  "sku_aliases": [],
+  "model": "Комплект внутренних защитных стекол для АСФ HD SOLAR",
+  "category": "accessory",
+  "slug": "fsc-9443in",
+  "description": "Комплект внутренних защитных стекол для АСФ HD SOLAR. Размер 94×43 мм. В комплекте 10 шт.",
+  "specifications": {
+    "Артикул": "FSC-9443IN",
+    "Размер, мм": "94х43",
+    "Количество, шт.": "10",
+    "Штрихкод EAN-13": "4610220302875"
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "dimensional_illustration",
+      "label": "Размер 94 × 43 мм",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-9443in/plate.png",
+      "content_type": "image/png",
+      "bytes": 996372,
+      "sha256": "9ded8a860b30844fe50b89b84fec84a66702a3f7171d50bc095f70602cb6426b",
+      "dimensions_mm": [
+        94,
+        43
+      ],
+      "quantity": 10
+    }
+  ],
+  "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "13"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-S505",
+      "model": "ELEMENT HD SOLAR",
+      "slug": "element-hd-solar"
+    }
+  ]
+}

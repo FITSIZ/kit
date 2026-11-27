@@ -1,0 +1,3945 @@
+{
+  "brand": "FITSIZ",
+  "source_workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+  "products": [
+    {
+      "type": "mask",
+      "model": "ELEMENT DIN 9",
+      "sku": "FSC-D009",
+      "folder": "element-din9",
+      "description": "Маска с пассивным светофильтром DIN 9 и окном 110×90 мм. Корпус Element, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "B",
+      "specifications": {
+        "Модель сварочной маски": "DIN 9",
+        "Полное наименование": "Сварочная маска FITSIZ ELEMENT - DIN 9",
+        "Артикул": "FSC-D009",
+        "Штрихкод EAN-13": "4660059744971",
+        "Размер смотрового окна": "110x90 мм",
+        "Площадь видимой области": "9900 мм²",
+        "Количество сенсоров": "-",
+        "Степени затемнения": "-",
+        "Светлое состояние": "-",
+        "Подходящие виды сварки": "MMA, MIG/MAG",
+        "Время срабатывания": "-",
+        "Температура эксплуатации": "от -45°C до +80°C",
+        "Регулировка затемнения": "-",
+        "Индикатор низкого заряда батареи": "-",
+        "Тип питания АСФ": "-",
+        "Регулировка чувствительности": "-",
+        "Регулировка времени задержки": "-",
+        "Кнопка тест": "-",
+        "Технология естественной цветопередачи HD COLOR": "-",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "-",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Element",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.38",
+        "Наружное защитное стекло, артикул": "FSC-ELOUT",
+        "Внутреннее защитное стекло, артикул": "-",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "active 777 blue.2191.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "active 777 blue.2192.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "din half.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "din.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/mineral-din-9-10-11.png",
+          "window_width_mm": 110,
+          "window_height_mm": 90,
+          "asset_role": "illustration_from_shared_reference",
+          "source_archive": "Пассивные фильтры-20261127T121328Z-1-001.zip",
+          "source_member": "Пассивные фильтры/DIN 9, 10,11, flip din 10.png"
+        }
+      },
+      "review": [],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-din9/filter-inside.png"
+        }
+      ],
+      "gallery_note": ""
+    },
+    {
+      "type": "mask",
+      "model": "ELEMENT DIN 10",
+      "sku": "FSC-D010",
+      "folder": "element-din10",
+      "description": "Маска с пассивным светофильтром DIN 10 и окном 110×90 мм. Корпус Element, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "C",
+      "specifications": {
+        "Модель сварочной маски": "DIN 10",
+        "Полное наименование": "Сварочная маска FITSIZ ELEMENT -DIN 10",
+        "Артикул": "FSC-D010",
+        "Штрихкод EAN-13": "4660059745008",
+        "Размер смотрового окна": "110x90 мм",
+        "Площадь видимой области": "9900 мм²",
+        "Количество сенсоров": "-",
+        "Степени затемнения": "-",
+        "Светлое состояние": "-",
+        "Подходящие виды сварки": "MMA, MIG/MAG",
+        "Время срабатывания": "-",
+        "Температура эксплуатации": "от -45°C до +80°C",
+        "Регулировка затемнения": "-",
+        "Индикатор низкого заряда батареи": "-",
+        "Тип питания АСФ": "-",
+        "Регулировка чувствительности": "-",
+        "Регулировка времени задержки": "-",
+        "Кнопка тест": "-",
+        "Технология естественной цветопередачи HD COLOR": "-",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "-",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Element",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.38",
+        "Наружное защитное стекло, артикул": "FSC-ELOUT",
+        "Внутреннее защитное стекло, артикул": "-",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "active 777 blue.2191.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "active 777 blue.2192.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "din half.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "din.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/mineral-din-9-10-11.png",
+          "window_width_mm": 110,
+          "window_height_mm": 90,
+          "asset_role": "illustration_from_shared_reference",
+          "source_archive": "Пассивные фильтры-20261127T121328Z-1-001.zip",
+          "source_member": "Пассивные фильтры/DIN 9, 10,11, flip din 10.png"
+        }
+      },
+      "review": [],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/filter-inside-0322fafb462d.png"
+        }
+      ],
+      "gallery_note": ""
+    },
+    {
+      "type": "mask",
+      "model": "ELEMENT DIN 11",
+      "sku": "FSC-D011",
+      "folder": "element-din11",
+      "description": "Маска с пассивным светофильтром DIN 11 и окном 110×90 мм. Корпус Element, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "D",
+      "specifications": {
+        "Модель сварочной маски": "DIN 11",
+        "Полное наименование": "Сварочная маска FITSIZ ELEMENT - DIN 11",
+        "Артикул": "FSC-D011",
+        "Штрихкод EAN-13": "4660059745015",
+        "Размер смотрового окна": "110x90 мм",
+        "Площадь видимой области": "9900 мм²",
+        "Количество сенсоров": "-",
+        "Степени затемнения": "-",
+        "Светлое состояние": "-",
+        "Подходящие виды сварки": "MMA, MIG/MAG",
+        "Время срабатывания": "-",
+        "Температура эксплуатации": "от -45°C до +80°C",
+        "Регулировка затемнения": "-",
+        "Индикатор низкого заряда батареи": "-",
+        "Тип питания АСФ": "-",
+        "Регулировка чувствительности": "-",
+        "Регулировка времени задержки": "-",
+        "Кнопка тест": "-",
+        "Технология естественной цветопередачи HD COLOR": "-",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "-",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Element",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.38",
+        "Наружное защитное стекло, артикул": "FSC-ELOUT",
+        "Внутреннее защитное стекло, артикул": "-",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "active 777 blue.2191.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "active 777 blue.2192.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "din half.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "din.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/mineral-din-9-10-11.png",
+          "window_width_mm": 110,
+          "window_height_mm": 90,
+          "asset_role": "illustration_from_shared_reference",
+          "source_archive": "Пассивные фильтры-20261127T121328Z-1-001.zip",
+          "source_member": "Пассивные фильтры/DIN 9, 10,11, flip din 10.png"
+        }
+      },
+      "review": [],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-din11/filter-inside.png"
+        }
+      ],
+      "gallery_note": ""
+    },
+    {
+      "type": "mask",
+      "model": "FLIP DIN 10",
+      "sku": "FSC-FD010",
+      "folder": "flip-din10",
+      "description": "Маска с пассивным светофильтром DIN 10 и окном 110×90 мм. Корпус Flip, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "E",
+      "specifications": {
+        "Модель сварочной маски": "FLIP DIN 10",
+        "Полное наименование": "Сварочная маска FITSIZ FLIP DIN 10",
+        "Артикул": "FSC-FD010",
+        "Штрихкод EAN-13": null,
+        "Размер смотрового окна": "110x90 мм",
+        "Площадь видимой области": "9900 мм²",
+        "Количество сенсоров": "-",
+        "Степени затемнения": "-",
+        "Светлое состояние": "-",
+        "Подходящие виды сварки": "MMA, MIG/MAG",
+        "Время срабатывания": "-",
+        "Температура эксплуатации": "от -45°C до +80°C",
+        "Регулировка затемнения": "-",
+        "Индикатор низкого заряда батареи": "-",
+        "Тип питания АСФ": "-",
+        "Регулировка чувствительности": "-",
+        "Регулировка времени задержки": "-",
+        "Кнопка тест": "-",
+        "Технология естественной цветопередачи HD COLOR": "-",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "-",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Flip",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": null,
+        "Наружное защитное стекло, артикул": null,
+        "Внутреннее защитное стекло, артикул": "-",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/flip-open-angle.jpg",
+          "source_name": "1.jpg",
+          "label": "Поднятая рамка, вид сбоку",
+          "duplicate": false,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP 10 DIN/1.jpg",
+          "reference_file": "automatic-filter/housing-references/flip-din10/flip-open-angle.jpg"
+        },
+        {
+          "file": "photos/angle.png",
+          "source_name": "2.png",
+          "label": "Вид в три четверти",
+          "duplicate": false,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP 10 DIN/2.png",
+          "reference_file": "automatic-filter/housing-references/flip-din10/angle.png"
+        },
+        {
+          "file": "photos/front.png",
+          "source_name": "6.png",
+          "label": "Вид спереди",
+          "duplicate": false,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP 10 DIN/6.png",
+          "reference_file": "automatic-filter/housing-references/flip-din10/front.png"
+        },
+        {
+          "file": "photos/flip-detail.png",
+          "source_name": "3.png",
+          "label": "Поднятая рамка крупным планом",
+          "duplicate": false,
+          "asset_role": "supplied_unmarked_view",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP 10 DIN/3.png",
+          "reference_file": "automatic-filter/housing-references/flip-din10/flip-detail.png"
+        },
+        {
+          "file": "photos/inside.png",
+          "source_name": "5.png",
+          "label": "Вид изнутри",
+          "duplicate": false,
+          "asset_role": "supplied_unmarked_view",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP 10 DIN/5.png",
+          "reference_file": "automatic-filter/housing-references/flip-din10/inside.png"
+        },
+        {
+          "file": "photos/flip-open-front.png",
+          "source_name": "4.png",
+          "label": "Поднятая рамка, вид спереди",
+          "duplicate": false,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP 10 DIN/4.png",
+          "reference_file": "automatic-filter/housing-references/flip-din10/flip-open-front.png"
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/mineral-din-9-10-11.png",
+          "window_width_mm": 110,
+          "window_height_mm": 90,
+          "asset_role": "illustration_from_shared_reference",
+          "source_archive": "Пассивные фильтры-20261127T121328Z-1-001.zip",
+          "source_member": "Пассивные фильтры/DIN 9, 10,11, flip din 10.png"
+        }
+      },
+      "review": [
+        "Лист масок указывает оголовье E-1 для STARTER BASE и трёх FLIP. На листе расходников эти четыре модели отсутствуют в списке FSC-E1."
+      ],
+      "housing_marking": "Белый логотип FITSIZ",
+      "housing_marking_source": "Ответ Рустама",
+      "unavailable_fields": [
+        "Штрихкод EAN-13",
+        "Масса нетто, кг",
+        "Наружное защитное стекло, артикул"
+      ],
+      "data_availability_note": "Рустам сообщил, что дополнительных данных по маскам и расходным материалам FLIP нет.",
+      "side_adjuster_color": "чёрный",
+      "gallery": [
+        {
+          "file": "photos/angle.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/angle.png"
+        },
+        {
+          "file": "photos/flip-open-angle.jpg",
+          "label": "Поднятая рамка",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/flip-open-angle.jpg"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/filter-inside-0322fafb462d.png"
+        }
+      ],
+      "gallery_note": "Боковые регулировки чёрные. Расположение и размер логотипа на визуализации ориентировочные."
+    },
+    {
+      "type": "mask",
+      "model": "STARTER BASE",
+      "sku": "FSC-B101",
+      "folder": "starter-base",
+      "description": "Маска с автоматическим светофильтром и окном 94×30 мм. Дугу отслеживают 2 датчика. Корпус Starter, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "F",
+      "specifications": {
+        "Модель сварочной маски": "BASE",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ STARTER BASE",
+        "Артикул": "FSC-B101",
+        "Штрихкод EAN-13": "4610220309782",
+        "Размер смотрового окна": "94x30 мм",
+        "Площадь видимой области": "2820 мм²",
+        "Количество сенсоров": "2",
+        "Степени затемнения": "DIN 4/11",
+        "Светлое состояние": "DIN 4",
+        "Подходящие виды сварки": "MMA, MIG/MAG",
+        "Время срабатывания": "1/10000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "-",
+        "Индикатор низкого заряда батареи": "-",
+        "Тип питания АСФ": "Солнечная батарея",
+        "Регулировка чувствительности": "-",
+        "Регулировка времени задержки": "-",
+        "Кнопка тест": "-",
+        "Технология естественной цветопередачи HD COLOR": "-",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/2/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Starter",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.35",
+        "Наружное защитное стекло, артикул": "FSC-ELOUT",
+        "Внутреннее защитное стекло, артикул": "-",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "фитсиз1 (2).png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter-duplicate.png",
+          "source_name": "фитсиз1.png",
+          "label": "Вид в три четверти",
+          "duplicate": true
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "фитсиз3 (2).png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/asf-100e.png",
+          "window_width_mm": 94,
+          "window_height_mm": 30,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Автоматические фильтры-20261127T121306Z-1-001.zip",
+          "source_member": "Автоматические фильтры/100Е.png",
+          "reference_marking": "АСФ 100Е",
+          "marking": "АСФ STARTER BASE",
+          "marking_source": "Ответ Рустама",
+          "control_layout_source": "предоставленный референс"
+        }
+      },
+      "review": [
+        "В исходной таблице EAN-13 4610220309782 совпадает у STARTER BASE и FLIP BASE. Принадлежность к конкретной модели не подтверждена.",
+        "Лист масок указывает оголовье E-1 для STARTER BASE и трёх FLIP. На листе расходников эти четыре модели отсутствуют в списке FSC-E1."
+      ],
+      "unconfirmed_fields": {
+        "Штрихкод EAN-13": "В исходной таблице EAN-13 4610220309782 совпадает у STARTER BASE и FLIP BASE. Принадлежность к конкретной модели не подтверждена."
+      },
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/helmet-three-quarter.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/filter-inside.png"
+        }
+      ],
+      "gallery_note": "Геометрия фильтра воспроизведена по образцу. Маркировка FITSIZ подтверждена."
+    },
+    {
+      "type": "mask",
+      "model": "FLIP BASE",
+      "sku": "FSC-FB101",
+      "folder": "flip-base",
+      "description": "Маска с автоматическим светофильтром и окном 94×30 мм. Дугу отслеживают 2 датчика. Корпус Flip, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "G",
+      "specifications": {
+        "Модель сварочной маски": "FLIP BASE",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ FLIP BASE",
+        "Артикул": "FSC-FB101",
+        "Штрихкод EAN-13": "4610220309782",
+        "Размер смотрового окна": "94x30 мм",
+        "Площадь видимой области": "2820 мм²",
+        "Количество сенсоров": "2",
+        "Степени затемнения": "DIN 4/11",
+        "Светлое состояние": "DIN 4",
+        "Подходящие виды сварки": "MMA, MIG/MAG",
+        "Время срабатывания": "1/10000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "-",
+        "Индикатор низкого заряда батареи": "-",
+        "Тип питания АСФ": "Солнечная батарея",
+        "Регулировка чувствительности": "-",
+        "Регулировка времени задержки": "-",
+        "Кнопка тест": "-",
+        "Технология естественной цветопередачи HD COLOR": "-",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/2/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Flip",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": null,
+        "Наружное защитное стекло, артикул": null,
+        "Внутреннее защитное стекло, артикул": null,
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/flip-detail.png",
+          "source_name": "3.png",
+          "label": "Поднятая рамка крупным планом",
+          "duplicate": false,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP BASE/3.png",
+          "reference_file": "automatic-filter/housing-references/flip-base/flip-detail.png"
+        },
+        {
+          "file": "photos/angle.png",
+          "source_name": "2.png",
+          "label": "Вид в три четверти",
+          "duplicate": false,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP BASE/2.png",
+          "reference_file": "automatic-filter/housing-references/flip-base/angle.png"
+        },
+        {
+          "file": "photos/flip-open-front.png",
+          "source_name": "4.png",
+          "label": "Поднятая рамка, вид спереди",
+          "duplicate": false,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP BASE/4.png",
+          "reference_file": "automatic-filter/housing-references/flip-base/flip-open-front.png"
+        },
+        {
+          "file": "photos/flip-open-angle.png",
+          "source_name": "1.png",
+          "label": "Поднятая рамка, вид сбоку",
+          "duplicate": false,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP BASE/1.png",
+          "reference_file": "automatic-filter/housing-references/flip-base/flip-open-angle.png"
+        },
+        {
+          "file": "photos/inside.png",
+          "source_name": "5.png",
+          "label": "Вид изнутри",
+          "duplicate": false,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP BASE/5.png",
+          "reference_file": "automatic-filter/housing-references/flip-base/inside.png"
+        },
+        {
+          "file": "photos/front.png",
+          "source_name": "6.png",
+          "label": "Вид спереди",
+          "duplicate": false,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP BASE/6.png",
+          "reference_file": "automatic-filter/housing-references/flip-base/front.png"
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/FLIP BASE (100Е).pdf",
+          "window_width_mm": 94,
+          "window_height_mm": 30
+        }
+      },
+      "review": [
+        "В исходной таблице EAN-13 4610220309782 совпадает у STARTER BASE и FLIP BASE. Принадлежность к конкретной модели не подтверждена.",
+        "Лист масок указывает оголовье E-1 для STARTER BASE и трёх FLIP. На листе расходников эти четыре модели отсутствуют в списке FSC-E1."
+      ],
+      "unconfirmed_fields": {
+        "Штрихкод EAN-13": "В исходной таблице EAN-13 4610220309782 совпадает у STARTER BASE и FLIP BASE. Принадлежность к конкретной модели не подтверждена."
+      },
+      "housing_marking": "Белый логотип FITSIZ",
+      "housing_marking_source": "Ответ Рустама",
+      "unavailable_fields": [
+        "Масса нетто, кг",
+        "Наружное защитное стекло, артикул",
+        "Внутреннее защитное стекло, артикул"
+      ],
+      "data_availability_note": "Рустам сообщил, что дополнительных данных по маскам и расходным материалам FLIP нет.",
+      "side_adjuster_color": "чёрный",
+      "gallery": [
+        {
+          "file": "photos/angle.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/angle.png"
+        },
+        {
+          "file": "photos/flip-open-angle.png",
+          "label": "Поднятая рамка",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/flip-open-angle.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/filter-inside.png"
+        }
+      ],
+      "gallery_note": "Боковые регулировки чёрные. Расположение и размер логотипа на визуализации ориентировочные."
+    },
+    {
+      "type": "mask",
+      "model": "ELEMENT STATIC",
+      "sku": "FSC-S100",
+      "folder": "element-static",
+      "description": "Маска с автоматическим светофильтром и окном 90×35 мм. Дугу отслеживают 2 датчика. Корпус Element, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "H",
+      "specifications": {
+        "Модель сварочной маски": "STATIC",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ ELEMENT STATIC",
+        "Артикул": "FSC-S100",
+        "Штрихкод EAN-13": "4660059744193",
+        "Размер смотрового окна": "90x35 мм",
+        "Площадь видимой области": "3150 мм²",
+        "Количество сенсоров": "2",
+        "Степени затемнения": "DIN 4/11",
+        "Светлое состояние": "DIN 4",
+        "Подходящие виды сварки": "MMA, MIG/MAG",
+        "Время срабатывания": "1/10000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "-",
+        "Индикатор низкого заряда батареи": "-",
+        "Тип питания АСФ": "Солнечная батарея",
+        "Регулировка чувствительности": "-",
+        "Регулировка времени задержки": "-",
+        "Кнопка тест": "-",
+        "Технология естественной цветопередачи HD COLOR": "-",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/2/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Element",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.35",
+        "Наружное защитное стекло, артикул": "FSC-ELOUT",
+        "Внутреннее защитное стекло, артикул": "FSC-9642IN",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "active 777 blue.2194.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "active 777 blue.2195.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "Оберон100.4544 2.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "Оберон100.4545.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/static.pdf",
+          "window_width_mm": 90,
+          "window_height_mm": 35
+        }
+      },
+      "review": [],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static/helmet-three-quarter.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static/helmet-inside.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static/filter-inside.png"
+        }
+      ],
+      "gallery_note": ""
+    },
+    {
+      "type": "mask",
+      "model": "ELEMENT STATIC MAX",
+      "sku": "FSC-S400",
+      "folder": "element-static-max",
+      "description": "Маска с автоматическим светофильтром и окном 90×35 мм. Дугу отслеживают 2 датчика. Корпус Element, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "I",
+      "specifications": {
+        "Модель сварочной маски": "STATIC MAX",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ ELEMENT MAX",
+        "Артикул": "FSC-S400",
+        "Штрихкод EAN-13": "4610220309775",
+        "Размер смотрового окна": "90x35 мм",
+        "Площадь видимой области": "3150 мм²",
+        "Количество сенсоров": "2",
+        "Степени затемнения": "DIN 9-13",
+        "Светлое состояние": "DIN 4",
+        "Подходящие виды сварки": "MMA, MIG/MAG",
+        "Время срабатывания": "1/10000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "плавная",
+        "Индикатор низкого заряда батареи": "-",
+        "Тип питания АСФ": "Солнечная батарея",
+        "Регулировка чувствительности": "-",
+        "Регулировка времени задержки": "-",
+        "Кнопка тест": "-",
+        "Технология естественной цветопередачи HD COLOR": "-",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/2/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Element",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.39",
+        "Наружное защитное стекло, артикул": "FSC-ELOUT",
+        "Внутреннее защитное стекло, артикул": "FSC-9642IN",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "active 777 blue.2191.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "active 777 blue.2192.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "Оберон100.4555.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "Оберон100.4556.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/static-max-inside.pdf",
+          "window_width_mm": 90,
+          "window_height_mm": 35
+        }
+      },
+      "review": [
+        "На макете есть надпись «Сменная батарея». Таблица указывает только солнечную батарею. Тип сменного элемента требует подтверждения.",
+        "Краткое название и маркировка — STATIC MAX. В строке полного наименования в таблице указано ELEMENT MAX."
+      ],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-74cb9e02cc5f.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static-max/filter-inside.png"
+        }
+      ],
+      "gallery_note": ""
+    },
+    {
+      "type": "mask",
+      "model": "ELEMENT CLASSIC",
+      "sku": "FSC-С777",
+      "folder": "element-classic",
+      "description": "Маска с автоматическим светофильтром и окном 93×43 мм. Дугу отслеживают 2 датчика. Корпус Element, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "J",
+      "specifications": {
+        "Модель сварочной маски": "CLASSIC",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ ELEMENT CLASSIC",
+        "Артикул": "FSC-С777",
+        "Штрихкод EAN-13": "4660059746364",
+        "Размер смотрового окна": "93x43 мм",
+        "Площадь видимой области": "3999 мм²",
+        "Количество сенсоров": "2",
+        "Степени затемнения": "DIN 9-13",
+        "Светлое состояние": "DIN 4",
+        "Подходящие виды сварки": "MMA, MIG/MAG",
+        "Время срабатывания": "1/10000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "плавная",
+        "Индикатор низкого заряда батареи": "есть",
+        "Тип питания АСФ": "Cолнечная батарея + CR2032",
+        "Регулировка чувствительности": "есть",
+        "Регулировка времени задержки": "0.1-0.9 с.",
+        "Кнопка тест": "есть",
+        "Технология естественной цветопередачи HD COLOR": "-",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/1/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Element",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.415",
+        "Наружное защитное стекло, артикул": "FSC-ELOUT",
+        "Внутреннее защитное стекло, артикул": "FSC-9651IN",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "active 777 blue.2191.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "active 777 blue.2192.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "Оберон100.4555.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "Оберон100.4556.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/classic.pdf",
+          "window_width_mm": 93,
+          "window_height_mm": 43
+        }
+      },
+      "review": [
+        "В листе расходников встречается обозначение CLASSIC/LITE. В списке масок отдельной позиции LITE нет. Ссылки ведут на CLASSIC.",
+        "Буква «С» после дефиса в исходном артикуле кириллическая. В карточке сохранено написание из таблицы."
+      ],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-74cb9e02cc5f.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-classic/filter-inside.png"
+        }
+      ],
+      "gallery_note": ""
+    },
+    {
+      "type": "mask",
+      "model": "ELEMENT HD COLOR",
+      "sku": "FSC-С610",
+      "folder": "element-hd-color",
+      "description": "Маска с автоматическим светофильтром и окном 93×43 мм. Дугу отслеживают 2 датчика. Корпус Element, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "K",
+      "specifications": {
+        "Модель сварочной маски": "HD COLOR",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ ELEMENT HD COLOR",
+        "Артикул": "FSC-С610",
+        "Штрихкод EAN-13": "4660059744599",
+        "Размер смотрового окна": "93x43 мм",
+        "Площадь видимой области": "3999 мм²",
+        "Количество сенсоров": "2",
+        "Степени затемнения": "DIN 9-13",
+        "Светлое состояние": "DIN 4",
+        "Подходящие виды сварки": "MMA, MIG/MAG",
+        "Время срабатывания": "1/25000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "плавная",
+        "Индикатор низкого заряда батареи": "есть",
+        "Тип питания АСФ": "Cолнечная батарея + CR2032",
+        "Регулировка чувствительности": "есть",
+        "Регулировка времени задержки": "0.1-0.9 с.",
+        "Кнопка тест": "есть",
+        "Технология естественной цветопередачи HD COLOR": "есть",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/1/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Element",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.415",
+        "Наружное защитное стекло, артикул": "FSC-ELOUT",
+        "Внутреннее защитное стекло, артикул": "FSC-9651IN",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "active 777 blue.2191.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "active 777 blue.2192.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "Оберон100.4550.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "Оберон100.4552.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/hd_color.pdf",
+          "window_width_mm": 93,
+          "window_height_mm": 43
+        }
+      },
+      "review": [
+        "Буква «С» после дефиса в исходном артикуле кириллическая. В карточке сохранено написание из таблицы."
+      ],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-a4c6b646f45b.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-color/filter-inside.png"
+        }
+      ],
+      "gallery_note": ""
+    },
+    {
+      "type": "mask",
+      "model": "ELEMENT HD ARGON",
+      "sku": "FSC-A710",
+      "folder": "element-hd-argon",
+      "description": "Маска с автоматическим светофильтром и окном 100×50 мм. Дугу отслеживают 4 датчика. Корпус Element, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "L",
+      "specifications": {
+        "Модель сварочной маски": "HD ARGON",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ ELEMENT HD ARGON",
+        "Артикул": "FSC-A710",
+        "Штрихкод EAN-13": "4660059744735",
+        "Размер смотрового окна": "100x50 мм",
+        "Площадь видимой области": "5000 мм²",
+        "Количество сенсоров": "4",
+        "Степени затемнения": "DIN 5-8/9-13",
+        "Светлое состояние": "DIN 4",
+        "Подходящие виды сварки": "MMA, MIG/MAG, TIG",
+        "Время срабатывания": "1/25000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "плавная",
+        "Индикатор низкого заряда батареи": "есть",
+        "Тип питания АСФ": "Cолнечная батарея + CR2032",
+        "Регулировка чувствительности": "плавная",
+        "Регулировка времени задержки": "0.1-0.9 с.",
+        "Кнопка тест": "есть",
+        "Технология естественной цветопередачи HD COLOR": "есть",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/1/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Element",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.43",
+        "Наружное защитное стекло, артикул": "FSC-ELOUT",
+        "Внутреннее защитное стекло, артикул": "FSC-10355IN",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "active 777 blue.2191.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "active 777 blue.2192.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "Оберон100.4560.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "Оберон100.4561.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/hd_argon.pdf",
+          "window_width_mm": 100,
+          "window_height_mm": 50
+        }
+      },
+      "review": [
+        "У переключателя на макете подписано 5–9, в таблице нижний диапазон указан как DIN 5–8. Для публикации диапазона требуется сверка с паспортом."
+      ],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-1250d1aa8da4.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-argon/filter-inside.png"
+        }
+      ],
+      "gallery_note": ""
+    },
+    {
+      "type": "mask",
+      "model": "FLIP PROGRAM",
+      "sku": "FSC-FP530",
+      "folder": "flip-program",
+      "description": "Маска с автоматическим светофильтром и окном 96×39 мм. Дугу отслеживают 2 датчика. Корпус Flip, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "M",
+      "specifications": {
+        "Модель сварочной маски": "FLIP PROGRAM",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ FLIP PROGRAM",
+        "Артикул": "FSC-FP530",
+        "Штрихкод EAN-13": null,
+        "Размер смотрового окна": "96x39 мм",
+        "Площадь видимой области": "3744 мм²",
+        "Количество сенсоров": "2",
+        "Степени затемнения": "DIN 4-8/9-13",
+        "Светлое состояние": "DIN 3",
+        "Подходящие виды сварки": "MMA, MIG/MAG, TIG",
+        "Время срабатывания": "1/10000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "внутренняя цифровая",
+        "Индикатор низкого заряда батареи": "есть",
+        "Тип питания АСФ": "Cолнечная батарея + CR2032",
+        "Регулировка чувствительности": "есть",
+        "Регулировка времени задержки": "есть",
+        "Кнопка тест": "есть",
+        "Технология естественной цветопередачи HD COLOR": "есть",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/1/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Flip",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": null,
+        "Наружное защитное стекло, артикул": null,
+        "Внутреннее защитное стекло, артикул": null,
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/flip-open-angle.png",
+          "source_name": "1.png",
+          "label": "Поднятая рамка, вид сбоку",
+          "duplicate": false,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP PROGRAM/1.png",
+          "reference_file": "automatic-filter/housing-references/flip-program/flip-open-angle.png"
+        },
+        {
+          "file": "photos/front.png",
+          "source_name": "2.png",
+          "label": "Вид спереди",
+          "duplicate": false,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP PROGRAM/2.png",
+          "reference_file": "automatic-filter/housing-references/flip-program/front.png"
+        },
+        {
+          "file": "photos/flip-mechanism.png",
+          "source_name": "3.png",
+          "label": "Откидная рамка, пояснительная иллюстрация",
+          "duplicate": false,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Корпуса-20261127T121316Z-1-001.zip",
+          "source_member": "Корпуса/FLIP PROGRAM/3.png",
+          "reference_file": "automatic-filter/housing-references/flip-program/flip-mechanism.png"
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/flip-program-inside.pdf",
+          "window_width_mm": 96,
+          "window_height_mm": 39
+        }
+      },
+      "review": [
+        "Лист масок указывает оголовье E-1 для STARTER BASE и трёх FLIP. На листе расходников эти четыре модели отсутствуют в списке FSC-E1."
+      ],
+      "housing_marking": "Белый логотип FITSIZ",
+      "housing_marking_source": "Ответ Рустама",
+      "unavailable_fields": [
+        "Штрихкод EAN-13",
+        "Масса нетто, кг",
+        "Наружное защитное стекло, артикул",
+        "Внутреннее защитное стекло, артикул"
+      ],
+      "data_availability_note": "Рустам сообщил, что дополнительных данных по маскам и расходным материалам FLIP нет.",
+      "side_adjuster_color": "чёрный",
+      "gallery": [
+        {
+          "file": "photos/front.png",
+          "label": "Маска спереди",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/front.png"
+        },
+        {
+          "file": "photos/flip-open-angle.png",
+          "label": "Поднятая рамка",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/flip-open-angle.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/filter-inside.png"
+        }
+      ],
+      "gallery_note": "Боковые регулировки чёрные. Расположение и размер логотипа на визуализации ориентировочные."
+    },
+    {
+      "type": "mask",
+      "model": "EXPAN HD ULTRA",
+      "sku": "FSC-U810",
+      "folder": "expan-hd-ultra",
+      "description": "Маска с автоматическим светофильтром и окном 110×60 мм. Дугу отслеживают 4 датчика. Корпус Expan, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "N",
+      "specifications": {
+        "Модель сварочной маски": "HD ULTRA",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ EXPAN HD ULTRA",
+        "Артикул": "FSC-U810",
+        "Штрихкод EAN-13": "4610220309799",
+        "Размер смотрового окна": "110x60 мм",
+        "Площадь видимой области": "6600 мм²",
+        "Количество сенсоров": "4",
+        "Степени затемнения": "DIN 5-8/9-13",
+        "Светлое состояние": "DIN 4",
+        "Подходящие виды сварки": "MMA, MIG/MAG, TIG",
+        "Время срабатывания": "1/25000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "плавная",
+        "Индикатор низкого заряда батареи": "есть",
+        "Тип питания АСФ": "Cолнечная батарея + CR2032",
+        "Регулировка чувствительности": "плавная",
+        "Регулировка времени задержки": "0.1-0.9 с.",
+        "Кнопка тест": "есть",
+        "Технология естественной цветопередачи HD COLOR": "есть",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/1/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Expan",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.49",
+        "Наружное защитное стекло, артикул": "FSC-EXOUT",
+        "Внутреннее защитное стекло, артикул": "FSC-10665IN",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "оберон 905.2188.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "оберон 905.2189.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "оберон 905.4552.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "оберон 905.4555.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/hd_ultra.pdf",
+          "window_width_mm": 110,
+          "window_height_mm": 60
+        }
+      },
+      "review": [
+        "У переключателя на макете подписано 5–9, в таблице нижний диапазон указан как DIN 5–8. Для публикации диапазона требуется сверка с паспортом.",
+        "В листе масок указан FSC-EXOUT. В листе расходников HD ULTRA и HD HYPER также перечислены у FSC-ELOUT. Совместимость этих двух масок с FSC-ELOUT требует подтверждения."
+      ],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-56f2f0005afe.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-ultra/filter-inside.png"
+        }
+      ],
+      "gallery_note": ""
+    },
+    {
+      "type": "mask",
+      "model": "EXPAN HD HYPER",
+      "sku": "FSC-H910",
+      "folder": "expan-hd-hyper",
+      "description": "Маска с автоматическим светофильтром и окном 110×80 мм. Дугу отслеживают 4 датчика. Корпус Expan, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "O",
+      "specifications": {
+        "Модель сварочной маски": "HD HYPER",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ EXPAN HD HYPER",
+        "Артикул": "FSC-H910",
+        "Штрихкод EAN-13": "4610220309805",
+        "Размер смотрового окна": "110x80 мм",
+        "Площадь видимой области": "8800 мм²",
+        "Количество сенсоров": "4",
+        "Степени затемнения": "DIN 5-8/9-13",
+        "Светлое состояние": "DIN 4",
+        "Подходящие виды сварки": "MMA, MIG/MAG, TIG",
+        "Время срабатывания": "1/25000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "плавная",
+        "Индикатор низкого заряда батареи": "есть",
+        "Тип питания АСФ": "Cолнечная батарея + CR2032",
+        "Регулировка чувствительности": "плавная",
+        "Регулировка времени задержки": "0.1-0.9 с.",
+        "Кнопка тест": "есть",
+        "Технология естественной цветопередачи HD COLOR": "есть",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/1/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Expan",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.58",
+        "Наружное защитное стекло, артикул": "FSC-EXOUT",
+        "Внутреннее защитное стекло, артикул": "FSC-10685IN",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "оберон 905.2188.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "оберон 905.2189.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "оберон 905.4552.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "оберон 905.4555.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/hd_hyper.pdf",
+          "window_width_mm": 110,
+          "window_height_mm": 80
+        }
+      },
+      "review": [
+        "У переключателя на макете подписано 5–9, в таблице нижний диапазон указан как DIN 5–8. Для публикации диапазона требуется сверка с паспортом.",
+        "В листе масок указан FSC-EXOUT. В листе расходников HD ULTRA и HD HYPER также перечислены у FSC-ELOUT. Совместимость этих двух масок с FSC-ELOUT требует подтверждения."
+      ],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-56f2f0005afe.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-hyper/filter-inside.png"
+        }
+      ],
+      "gallery_note": ""
+    },
+    {
+      "type": "mask",
+      "model": "ELEMENT HD SOLAR",
+      "sku": "FSC-S505",
+      "folder": "element-hd-solar",
+      "description": "Маска с автоматическим светофильтром и окном 89×39 мм. Дугу отслеживают 2 датчика. Корпус Element, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "P",
+      "specifications": {
+        "Модель сварочной маски": "HD SOLAR",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ ELEMENT HD SOLAR",
+        "Артикул": "FSC-S505",
+        "Штрихкод EAN-13": "4660059746371",
+        "Размер смотрового окна": "89x39 мм",
+        "Площадь видимой области": "3471 мм²",
+        "Количество сенсоров": "2",
+        "Степени затемнения": "DIN 9-13",
+        "Светлое состояние": "DIN 4",
+        "Подходящие виды сварки": "MMA, MIG/MAG",
+        "Время срабатывания": "1/30000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "плавная",
+        "Индикатор низкого заряда батареи": "есть",
+        "Тип питания АСФ": "Cолнечная батарея + CR2032",
+        "Регулировка чувствительности": "плавная",
+        "Регулировка времени задержки": "0.1-0.9 с.",
+        "Кнопка тест": "-",
+        "Технология естественной цветопередачи HD COLOR": "есть",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/1/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Element",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.5",
+        "Наружное защитное стекло, артикул": "FSC-ELOUT",
+        "Внутреннее защитное стекло, артикул": "FSC-9443IN",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "active 777 blue.2191.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "active 777 blue.2192.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "Оберон100.4550.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "Оберон100.4552.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/asf-505.png",
+          "window_width_mm": 89,
+          "window_height_mm": 39,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Автоматические фильтры-20261127T121306Z-1-001.zip",
+          "source_member": "Автоматические фильтры/505.png",
+          "reference_marking": "АСФ 505 ClearLens",
+          "marking": "АСФ HD SOLAR",
+          "marking_source": "Ответ Рустама",
+          "control_layout_source": "предоставленный референс"
+        }
+      },
+      "review": [],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-a4c6b646f45b.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-solar/filter-inside.png"
+        }
+      ],
+      "gallery_note": "Геометрия фильтра воспроизведена по образцу. Маркировка FITSIZ подтверждена."
+    },
+    {
+      "type": "mask",
+      "model": "ELEMENT HD SPECTOR",
+      "sku": "FSC-S605",
+      "folder": "element-hd-spector",
+      "description": "Маска с автоматическим светофильтром и окном 96×39 мм. Дугу отслеживают 2 датчика. Корпус Element, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "Q",
+      "specifications": {
+        "Модель сварочной маски": "HD SPECTOR",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ ELEMENT HD SPECTOR",
+        "Артикул": "FSC-S605",
+        "Штрихкод EAN-13": "4610220309836",
+        "Размер смотрового окна": "96x39 мм",
+        "Площадь видимой области": "3744 мм²",
+        "Количество сенсоров": "2",
+        "Степени затемнения": "DIN 9-13",
+        "Светлое состояние": "DIN 3",
+        "Подходящие виды сварки": "MMA, MIG/MAG",
+        "Время срабатывания": "1/30000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "плавная",
+        "Индикатор низкого заряда батареи": "есть",
+        "Тип питания АСФ": "Cолнечная батарея + CR2032",
+        "Регулировка чувствительности": "плавная",
+        "Регулировка времени задержки": "0.1-0.9 с.",
+        "Кнопка тест": "-",
+        "Технология естественной цветопередачи HD COLOR": "есть",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/1/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Element",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.55",
+        "Наружное защитное стекло, артикул": "FSC-ELOUT",
+        "Внутреннее защитное стекло, артикул": "FSC-10242IN",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "active 777 blue.2191.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "active 777 blue.2192.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "Оберон100.4550.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "Оберон100.4552.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/WhatsApp Image 2025-07-10 at 12.12.45.jpeg",
+          "window_width_mm": 96,
+          "window_height_mm": 39
+        }
+      },
+      "review": [],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-a4c6b646f45b.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-spector/filter-inside.png"
+        }
+      ],
+      "gallery_note": ""
+    },
+    {
+      "type": "mask",
+      "model": "ELEMENT HD LUMEN",
+      "sku": "FSC-L615",
+      "folder": "element-hd-lumen",
+      "description": "Маска с автоматическим светофильтром и окном 100×45 мм. Дугу отслеживают 4 датчика. Корпус Element, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "R",
+      "specifications": {
+        "Модель сварочной маски": "HD LUMEN",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ ELEMENT HD LUMEN",
+        "Артикул": "FSC-L615",
+        "Штрихкод EAN-13": "4660059744728",
+        "Размер смотрового окна": "100x45 мм",
+        "Площадь видимой области": "4400 мм²",
+        "Количество сенсоров": "4",
+        "Степени затемнения": "DIN 9-13",
+        "Светлое состояние": "DIN 3",
+        "Подходящие виды сварки": "MMA, MIG/MAG",
+        "Время срабатывания": "1/30000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "плавная",
+        "Индикатор низкого заряда батареи": "есть",
+        "Тип питания АСФ": "Cолнечная батарея + CR2032",
+        "Регулировка чувствительности": "плавная",
+        "Регулировка времени задержки": "0.1-0.9 с.",
+        "Кнопка тест": "-",
+        "Технология естественной цветопередачи HD COLOR": "есть",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/1/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Element",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.505",
+        "Наружное защитное стекло, артикул": "FSC-ELOUT",
+        "Внутреннее защитное стекло, артикул": "FSC-10048IN",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "active 777 blue.2191.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "active 777 blue.2192.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "Оберон100.4560.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "Оберон100.4561.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/WhatsApp Image 2025-07-10 at 12.12.45 (1).jpeg",
+          "window_width_mm": 100,
+          "window_height_mm": 45
+        }
+      },
+      "review": [],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-1250d1aa8da4.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-lumen/filter-inside.png"
+        }
+      ],
+      "gallery_note": ""
+    },
+    {
+      "type": "mask",
+      "model": "ELEMENT HD OPTIC",
+      "sku": "FSC-O705",
+      "folder": "element-hd-optic",
+      "description": "Маска с автоматическим светофильтром и окном 100×53 мм. Дугу отслеживают 4 датчика. Корпус Element, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "S",
+      "specifications": {
+        "Модель сварочной маски": "HD OPTIC",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ ELEMENT HD OPTIC",
+        "Артикул": "FSC-O705",
+        "Штрихкод EAN-13": "4610220309843",
+        "Размер смотрового окна": "100x53 мм",
+        "Площадь видимой области": "5300 мм²",
+        "Количество сенсоров": "4",
+        "Степени затемнения": "DIN 5-8/9-13",
+        "Светлое состояние": "DIN 3",
+        "Подходящие виды сварки": "MMA, MIG/MAG, TIG",
+        "Время срабатывания": "1/30000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "плавная",
+        "Индикатор низкого заряда батареи": "есть",
+        "Тип питания АСФ": "Cолнечная батарея + CR2032",
+        "Регулировка чувствительности": "плавная",
+        "Регулировка времени задержки": "0.1-0.9 с.",
+        "Кнопка тест": "-",
+        "Технология естественной цветопередачи HD COLOR": "есть",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/1/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Element",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.5",
+        "Наружное защитное стекло, артикул": "FSC-ELOUT",
+        "Внутреннее защитное стекло, артикул": "FSC-10558IN",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "active 777 blue.2191.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "active 777 blue.2192.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "Оберон100.4560.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "Оберон100.4561.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/hd_optic.pdf",
+          "window_width_mm": 100,
+          "window_height_mm": 53
+        }
+      },
+      "review": [
+        "Нижний диапазон у переключателя обозначен 5–9. На нижней строке маркировки и в таблице указан диапазон 5–8."
+      ],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-1250d1aa8da4.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-optic/filter-inside.png"
+        }
+      ],
+      "gallery_note": ""
+    },
+    {
+      "type": "mask",
+      "model": "EXPAN HD HYPER PRO",
+      "sku": "FSC-H905",
+      "folder": "expan-hd-hyper-pro",
+      "description": "Маска с автоматическим светофильтром и окном 110×80 мм. Дугу отслеживают 4 датчика. Корпус Expan, оголовье E-1.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "T",
+      "specifications": {
+        "Модель сварочной маски": "HD HYPER PRO",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ EXPAN HD HYPER PRO",
+        "Артикул": "FSC-H905",
+        "Штрихкод EAN-13": "4660059746500",
+        "Размер смотрового окна": "110x80 мм",
+        "Площадь видимой области": "8800 мм²",
+        "Количество сенсоров": "4",
+        "Степени затемнения": "DIN 5-8/9-13",
+        "Светлое состояние": "DIN 3",
+        "Подходящие виды сварки": "MMA, MIG/MAG, TIG",
+        "Время срабатывания": "1/30000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "плавная",
+        "Индикатор низкого заряда батареи": "есть",
+        "Тип питания АСФ": "Cолнечная батарея + CR2032",
+        "Регулировка чувствительности": "плавная",
+        "Регулировка времени задержки": "0.1-0.9 с.",
+        "Кнопка тест": "-",
+        "Технология естественной цветопередачи HD COLOR": "есть",
+        "Функция «GRADIENT»": "-",
+        "Память режимов": "-",
+        "Оптический класс": "1/1/1/2",
+        "Модель оголовья": "E-1",
+        "Количество регулировок оголовья": "6",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Expan",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "-",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.66",
+        "Наружное защитное стекло, артикул": "FSC-EXOUT",
+        "Внутреннее защитное стекло, артикул": "FSC-10685IN",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "оберон 905.2188.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "оберон 905.2189.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "оберон 905.4552.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "оберон 905.4555.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/asf-905.png",
+          "window_width_mm": 110,
+          "window_height_mm": 80,
+          "asset_role": "catalog_visualization_from_reference",
+          "source_archive": "Автоматические фильтры-20261127T121306Z-1-001.zip",
+          "source_member": "Автоматические фильтры/905.png",
+          "reference_marking": "АСФ 905 ClearLens",
+          "marking": "АСФ HD HYPER PRO",
+          "marking_source": "Ответ Рустама",
+          "control_layout_source": "предоставленный референс"
+        }
+      },
+      "review": [],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-56f2f0005afe.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-hyper-pro/filter-inside.png"
+        }
+      ],
+      "gallery_note": "Геометрия фильтра воспроизведена по образцу. Маркировка FITSIZ подтверждена."
+    },
+    {
+      "type": "mask",
+      "model": "PROGRAM MASK TECH 7000",
+      "sku": "FSC-M7000",
+      "folder": "program-mask-7000",
+      "description": "Маска с автоматическим светофильтром и окном 108×82 мм. Дугу отслеживают 4 датчика. Корпус Tech, оголовье E-2.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "U",
+      "specifications": {
+        "Модель сварочной маски": "PROGRAM MASK 7000",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ PROGRAM MASK TECH 7000",
+        "Артикул": "FSC-M7000",
+        "Штрихкод EAN-13": "4610220303001",
+        "Размер смотрового окна": "108x82 мм",
+        "Площадь видимой области": "8856 мм²",
+        "Количество сенсоров": "4",
+        "Степени затемнения": "DIN 4-8/9-13",
+        "Светлое состояние": "DIN 3",
+        "Подходящие виды сварки": "MMA, MIG/MAG, TIG",
+        "Время срабатывания": "1/30000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "внутренняя цифровая",
+        "Индикатор низкого заряда батареи": "внутренняя цифровая",
+        "Тип питания АСФ": "Cолнечная батарея + CR2032",
+        "Регулировка чувствительности": "есть",
+        "Регулировка времени задержки": "есть",
+        "Кнопка тест": "есть",
+        "Технология естественной цветопередачи HD COLOR": "есть",
+        "Функция «GRADIENT»": "есть",
+        "Память режимов": "есть",
+        "Оптический класс": "1/1/1/1",
+        "Модель оголовья": "E-2",
+        "Количество регулировок оголовья": "8",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Tech",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "есть",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.62",
+        "Наружное защитное стекло, артикул": "FSC-TEOUT",
+        "Внутреннее защитное стекло, артикул": "FSC-11489IN",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "drive.4651.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "drive.4652.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded.png",
+          "source_name": "drive.4653.png",
+          "label": "Детали крепления",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-rear-a.png",
+          "source_name": "drive.4654.png",
+          "label": "Оголовье сзади · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-rear-b.png",
+          "source_name": "drive.4655.png",
+          "label": "Оголовье сзади · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-detail-a.png",
+          "source_name": "drive.4656.png",
+          "label": "Узел крепления · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-detail-b.png",
+          "source_name": "drive.4657.png",
+          "label": "Узел крепления · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "x1  .4544.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "x1  .4545.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "x1  .4546.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "x1  .4547.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/program_mask_7000.pdf",
+          "window_width_mm": 108,
+          "window_height_mm": 82
+        }
+      },
+      "review": [
+        "В строке индикатора низкого заряда в таблице стоит «внутренняя цифровая». Наличие и тип индикации требуют подтверждения."
+      ],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-three-quarter.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-inside.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/filter-inside.png"
+        }
+      ],
+      "gallery_note": ""
+    },
+    {
+      "type": "mask",
+      "model": "PROGRAM MASK PANORAMIC 8000",
+      "sku": "FSC-M8000",
+      "folder": "program-mask-8000",
+      "description": "Маска с автоматическим светофильтром и пятью датчиками дуги. Центральное окно 108 × 82 мм, по бокам два дополнительных окна. Максимальное затемнение 14 DIN. Корпус Panoramic, оголовье E-2.",
+      "source_sheet": "Характеристики всех масок",
+      "source_column": "V",
+      "specifications": {
+        "Модель сварочной маски": "PROGRAM MASK 8000",
+        "Полное наименование": "Сварочная маска хамелеон FITSIZ PROGRAM MASK PANORAMIC 8000",
+        "Артикул": "FSC-M8000",
+        "Штрихкод EAN-13": "4610220303018",
+        "Размер смотрового окна": "108x82 мм / 74x50x59 мм",
+        "Площадь видимой области": "11798 мм²",
+        "Количество сенсоров": "5",
+        "Степени затемнения": "DIN 4-8/9-14",
+        "Светлое состояние": "DIN 3",
+        "Подходящие виды сварки": "MMA, MIG/MAG, TIG",
+        "Время срабатывания": "1/30000",
+        "Температура эксплуатации": "от -10°C до +55°C",
+        "Регулировка затемнения": "внутренняя цифровая",
+        "Индикатор низкого заряда батареи": "внутренняя цифровая",
+        "Тип питания АСФ": "Cолнечная батарея + CR2032",
+        "Регулировка чувствительности": "есть",
+        "Регулировка времени задержки": "есть",
+        "Кнопка тест": "есть",
+        "Технология естественной цветопередачи HD COLOR": "есть",
+        "Функция «GRADIENT»": "есть",
+        "Память режимов": "есть",
+        "Оптический класс": "1/1/1/1",
+        "Модель оголовья": "E-2",
+        "Количество регулировок оголовья": "8",
+        "Налобный тканевый обтюратор": "есть",
+        "Затылочный прорезиненный обтюратор": "есть",
+        "Корпус": "Panoramic",
+        "Материал корпуса": "полипропилен",
+        "Совместимость с каской-адаптером": "есть",
+        "Технология защиты корпуса S-FIRE": "есть",
+        "Масса нетто, кг": "0.72",
+        "Наружное защитное стекло, артикул": "FSC-PNOUT",
+        "Внутреннее защитное стекло, артикул": "FSC-11084IN",
+        "Высота упаковки, мм": "250",
+        "Ширина упаковки, мм": "250",
+        "Длина упаковки, мм": "300",
+        "Гарантия": "12 мес",
+        "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+        "Страна изготовления": "Россия"
+      },
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "drive.4650.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "drive.4651.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "drive.4652.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded.png",
+          "source_name": "drive.4653.png",
+          "label": "Детали крепления",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-rear-a.png",
+          "source_name": "drive.4654.png",
+          "label": "Оголовье сзади · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-rear-b.png",
+          "source_name": "drive.4655.png",
+          "label": "Оголовье сзади · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-detail-a.png",
+          "source_name": "drive.4656.png",
+          "label": "Узел крепления · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-detail-b.png",
+          "source_name": "drive.4657.png",
+          "label": "Узел крепления · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "source_name": "ZEUS.4548.png",
+          "label": "Вид в три четверти",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "source_name": "ZEUS.4549.png",
+          "label": "Вид сбоку",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-front.png",
+          "source_name": "ZEUS.4550.png",
+          "label": "Вид спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "source_name": "ZEUS.4551.png",
+          "label": "Маска с внутренней стороны",
+          "duplicate": false
+        }
+      ],
+      "filter_views": {
+        "inside": {
+          "image": "filters/filter-inside.png",
+          "source": "automatic-filter/program_mask_8000.pdf",
+          "window_width_mm": 108,
+          "window_height_mm": 82,
+          "side_window_dimensions_mm": [
+            74,
+            50,
+            59
+          ],
+          "side_window_edges_mm": {
+            "top": 47,
+            "long_vertical": 74,
+            "short_vertical": 59,
+            "bottom_sloping": 50
+          },
+          "side_window_drawing": "automatic-filter/Эскиз бокового окна PANORAMIC 8000.png",
+          "maximum_shade_din": 14,
+          "maximum_shade_source": "Ответ Рустама и таблица FITSIZ 2026",
+          "source_artwork_maximum_din": 13
+        }
+      },
+      "review": [
+        "В строке индикатора низкого заряда в таблице стоит «внутренняя цифровая». Наличие и тип индикации требуют подтверждения."
+      ],
+      "gallery": [
+        {
+          "file": "photos/helmet-three-quarter.png",
+          "label": "Маска в три четверти",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/helmet-three-quarter.png"
+        },
+        {
+          "file": "photos/helmet-side.png",
+          "label": "Боковое окно и корпус",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/helmet-side.png"
+        },
+        {
+          "file": "photos/helmet-inside.png",
+          "label": "Маска и оголовье изнутри",
+          "kind": "product_view",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/helmet-inside.png"
+        },
+        {
+          "file": "filters/filter-inside.png",
+          "label": "Светофильтр изнутри",
+          "kind": "filter_inside",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/filter-inside.png"
+        }
+      ],
+      "gallery_note": "Максимум 14 DIN подтверждён. На исходном макете под окном указано 13 DIN. Боковое окно по эскизу: 47 мм сверху, 74 и 59 мм по вертикали, 50 мм по нижней грани."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внешних защитных стекол серии Element",
+      "sku": "FSC-ELOUT",
+      "folder": "fsc-elout",
+      "description": "Комплект внешних защитных стекол серии Element. Размер 115,2×104 мм. В комплекте 10 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "3"
+      ],
+      "specifications": {
+        "Артикул": "FSC-ELOUT",
+        "Размер, мм": "115,2х104",
+        "Количество, шт.": "10",
+        "Штрихкод EAN-13": "4610220302851"
+      },
+      "compatible_masks": [
+        "element-din9",
+        "element-din10",
+        "element-din11",
+        "starter-base",
+        "element-static",
+        "element-static-max",
+        "element-classic",
+        "element-hd-color",
+        "element-hd-argon",
+        "element-hd-solar",
+        "element-hd-spector",
+        "element-hd-lumen",
+        "element-hd-optic"
+      ],
+      "photos": [
+        {
+          "file": "photos/protective-plates.png",
+          "source_name": "image 1205.png",
+          "label": "Защитные стёкла, общее фото",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": true,
+      "review": [
+        "В листе масок указан FSC-EXOUT. В листе расходников HD ULTRA и HD HYPER также перечислены у FSC-ELOUT. Совместимость этих двух масок с FSC-ELOUT требует подтверждения."
+      ],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Размер 115,2 × 104 мм",
+          "source": "photos/protective-plates.png",
+          "kind": "dimensional_illustration",
+          "dimensions_mm": [
+            115.2,
+            104
+          ],
+          "quantity": 10,
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-elout/plate.png"
+        }
+      ],
+      "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внешних защитных стекол серии EXPAN",
+      "sku": "FSC-EXOUT",
+      "folder": "fsc-exout",
+      "description": "Комплект внешних защитных стекол серии EXPAN. Размер 133×113 мм. В комплекте 10 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "4"
+      ],
+      "specifications": {
+        "Артикул": "FSC-EXOUT",
+        "Размер, мм": "133х113",
+        "Количество, шт.": "10",
+        "Штрихкод EAN-13": "4610220302868"
+      },
+      "compatible_masks": [
+        "expan-hd-ultra",
+        "expan-hd-hyper",
+        "expan-hd-hyper-pro"
+      ],
+      "photos": [
+        {
+          "file": "photos/protective-plates.png",
+          "source_name": "image 1205.png",
+          "label": "Защитные стёкла, общее фото",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": true,
+      "review": [
+        "В листе масок указан FSC-EXOUT. В листе расходников HD ULTRA и HD HYPER также перечислены у FSC-ELOUT. Совместимость этих двух масок с FSC-ELOUT требует подтверждения."
+      ],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Размер 133 × 113 мм",
+          "source": "photos/protective-plates.png",
+          "kind": "dimensional_illustration",
+          "dimensions_mm": [
+            133,
+            113
+          ],
+          "quantity": 10,
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-exout/plate.png"
+        }
+      ],
+      "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внешних защитных стекол серии Tech",
+      "sku": "FSC-TEOUT",
+      "folder": "fsc-teout",
+      "description": "Комплект внешних защитных стекол серии Tech. В комплекте 3 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "5"
+      ],
+      "specifications": {
+        "Артикул": "FSC-TEOUT",
+        "Размер, мм": null,
+        "Количество, шт.": "3",
+        "Штрихкод EAN-13": null
+      },
+      "compatible_masks": [
+        "program-mask-7000"
+      ],
+      "photos": [
+        {
+          "file": "photos/outer-plates.png",
+          "source_name": "image 1206.png",
+          "label": "Наружные защитные стёкла",
+          "duplicate": false
+        },
+        {
+          "file": "photos/outer-plate.png",
+          "source_name": "image 1207.png",
+          "label": "Наружное защитное стекло",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": false,
+      "review": [],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Наружное стекло",
+          "source": "photos/outer-plate.png",
+          "kind": "studio_from_product_render",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-teout/plate.png"
+        },
+        {
+          "file": "gallery/profile.png",
+          "label": "Изгиб в двух ракурсах",
+          "source": "photos/outer-plates.png",
+          "kind": "studio_from_product_render",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-teout/profile.png"
+        }
+      ],
+      "gallery_note": "Форма воспроизведена по исходному изображению этой модели. Размер в таблице не указан."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внешних защитных стекол серии Panoramic",
+      "sku": "FSC-PNOUT",
+      "folder": "fsc-pnout",
+      "description": "Комплект внешних защитных стекол серии Panoramic. В комплекте 3 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "6"
+      ],
+      "specifications": {
+        "Артикул": "FSC-PNOUT",
+        "Размер, мм": null,
+        "Количество, шт.": "3",
+        "Штрихкод EAN-13": null
+      },
+      "compatible_masks": [
+        "program-mask-8000"
+      ],
+      "photos": [
+        {
+          "file": "photos/outer-plate-angle-a.png",
+          "source_name": "image 1208.png",
+          "label": "Наружное стекло · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/outer-plate-angle-b.png",
+          "source_name": "image 1209.png",
+          "label": "Наружное стекло · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/outer-plates.png",
+          "source_name": "image 1210.png",
+          "label": "Наружные защитные стёкла",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": false,
+      "review": [],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Наружное стекло",
+          "source": "photos/outer-plate-angle-a.png",
+          "kind": "studio_from_product_render",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-pnout/plate.png"
+        },
+        {
+          "file": "gallery/profile.png",
+          "label": "Боковой профиль",
+          "source": "photos/outer-plate-angle-b.png",
+          "kind": "studio_from_product_render",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-pnout/profile.png"
+        }
+      ],
+      "gallery_note": "Форма воспроизведена по исходному изображению этой модели. Размер в таблице не указан."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внутренних защитных стекол для АСФ STATIC, STATIC MAX",
+      "sku": "FSC-9642IN",
+      "folder": "fsc-9642in",
+      "description": "Комплект внутренних защитных стекол для АСФ STATIC, STATIC MAX. Размер 96×42 мм. В комплекте 10 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "7"
+      ],
+      "specifications": {
+        "Артикул": "FSC-9642IN",
+        "Размер, мм": "96х42",
+        "Количество, шт.": "10",
+        "Штрихкод EAN-13": "4610220302882"
+      },
+      "compatible_masks": [
+        "element-static",
+        "element-static-max"
+      ],
+      "photos": [
+        {
+          "file": "photos/protective-plates.png",
+          "source_name": "image 1205.png",
+          "label": "Защитные стёкла, общее фото",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": true,
+      "review": [],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Размер 96 × 42 мм",
+          "source": "photos/protective-plates.png",
+          "kind": "dimensional_illustration",
+          "dimensions_mm": [
+            96,
+            42
+          ],
+          "quantity": 10,
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-9642in/plate.png"
+        }
+      ],
+      "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внутренних защитных стекол для АСФ CLASSIC, HD COLOR",
+      "sku": "FSC-9651IN",
+      "folder": "fsc-9651in",
+      "description": "Комплект внутренних защитных стекол для АСФ CLASSIC, HD COLOR. Размер 96×51 мм. В комплекте 10 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "9"
+      ],
+      "specifications": {
+        "Артикул": "FSC-9651IN",
+        "Размер, мм": "96х51",
+        "Количество, шт.": "10",
+        "Штрихкод EAN-13": "4610220302899"
+      },
+      "compatible_masks": [
+        "element-classic",
+        "element-hd-color"
+      ],
+      "photos": [
+        {
+          "file": "photos/protective-plates.png",
+          "source_name": "image 1205.png",
+          "label": "Защитные стёкла, общее фото",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": true,
+      "review": [],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Размер 96 × 51 мм",
+          "source": "photos/protective-plates.png",
+          "kind": "dimensional_illustration",
+          "dimensions_mm": [
+            96,
+            51
+          ],
+          "quantity": 10,
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-9651in/plate.png"
+        }
+      ],
+      "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внутренних защитных стекол для АСФ HD ARGON",
+      "sku": "FSC-10355IN",
+      "folder": "fsc-10355in",
+      "description": "Комплект внутренних защитных стекол для АСФ HD ARGON. Размер 103×55 мм. В комплекте 10 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "10"
+      ],
+      "specifications": {
+        "Артикул": "FSC-10355IN",
+        "Размер, мм": "103х55",
+        "Количество, шт.": "10",
+        "Штрихкод EAN-13": null
+      },
+      "compatible_masks": [
+        "element-hd-argon"
+      ],
+      "photos": [
+        {
+          "file": "photos/protective-plates.png",
+          "source_name": "image 1205.png",
+          "label": "Защитные стёкла, общее фото",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": true,
+      "review": [],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Размер 103 × 55 мм",
+          "source": "photos/protective-plates.png",
+          "kind": "dimensional_illustration",
+          "dimensions_mm": [
+            103,
+            55
+          ],
+          "quantity": 10,
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10355in/plate.png"
+        }
+      ],
+      "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внутренних защитных стекол для АСФ HD ULTRA",
+      "sku": "FSC-10665IN",
+      "folder": "fsc-10665in",
+      "description": "Комплект внутренних защитных стекол для АСФ HD ULTRA. Размер 106×65 мм. В комплекте 10 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "11"
+      ],
+      "specifications": {
+        "Артикул": "FSC-10665IN",
+        "Размер, мм": "106х65",
+        "Количество, шт.": "10",
+        "Штрихкод EAN-13": null
+      },
+      "compatible_masks": [
+        "expan-hd-ultra"
+      ],
+      "photos": [
+        {
+          "file": "photos/protective-plates.png",
+          "source_name": "image 1205.png",
+          "label": "Защитные стёкла, общее фото",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": true,
+      "review": [],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Размер 106 × 65 мм",
+          "source": "photos/protective-plates.png",
+          "kind": "dimensional_illustration",
+          "dimensions_mm": [
+            106,
+            65
+          ],
+          "quantity": 10,
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10665in/plate.png"
+        }
+      ],
+      "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внутренних защитных стёкол для АСФ HD HYPER и HD HYPER PRO",
+      "sku": "FSC-10685IN",
+      "folder": "fsc-10685in",
+      "description": "Комплект внутренних защитных стёкол для АСФ HD HYPER и HD HYPER PRO. Размер 106×85 мм. В комплекте 10 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "12",
+        "17"
+      ],
+      "specifications": {
+        "Артикул": "FSC-10685IN",
+        "Размер, мм": "106х85",
+        "Количество, шт.": "10",
+        "Штрихкод EAN-13": null
+      },
+      "compatible_masks": [
+        "expan-hd-hyper",
+        "expan-hd-hyper-pro"
+      ],
+      "photos": [
+        {
+          "file": "photos/protective-plates.png",
+          "source_name": "image 1205.png",
+          "label": "Защитные стёкла, общее фото",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": true,
+      "review": [],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Размер 106 × 85 мм",
+          "source": "photos/protective-plates.png",
+          "kind": "dimensional_illustration",
+          "dimensions_mm": [
+            106,
+            85
+          ],
+          "quantity": 10,
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10685in/plate.png"
+        }
+      ],
+      "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внутренних защитных стекол для АСФ HD SOLAR",
+      "sku": "FSC-9443IN",
+      "folder": "fsc-9443in",
+      "description": "Комплект внутренних защитных стекол для АСФ HD SOLAR. Размер 94×43 мм. В комплекте 10 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "13"
+      ],
+      "specifications": {
+        "Артикул": "FSC-9443IN",
+        "Размер, мм": "94х43",
+        "Количество, шт.": "10",
+        "Штрихкод EAN-13": "4610220302875"
+      },
+      "compatible_masks": [
+        "element-hd-solar"
+      ],
+      "photos": [
+        {
+          "file": "photos/protective-plates.png",
+          "source_name": "image 1205.png",
+          "label": "Защитные стёкла, общее фото",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": true,
+      "review": [],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Размер 94 × 43 мм",
+          "source": "photos/protective-plates.png",
+          "kind": "dimensional_illustration",
+          "dimensions_mm": [
+            94,
+            43
+          ],
+          "quantity": 10,
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-9443in/plate.png"
+        }
+      ],
+      "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внутренних защитных стекол для АСФ HD SPECTOR",
+      "sku": "FSC-10242IN",
+      "folder": "fsc-10242in",
+      "description": "Комплект внутренних защитных стекол для АСФ HD SPECTOR. Размер 102,5×42,3 мм. В комплекте 10 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "14"
+      ],
+      "specifications": {
+        "Артикул": "FSC-10242IN",
+        "Размер, мм": "102,5х42,3",
+        "Количество, шт.": "10",
+        "Штрихкод EAN-13": "4610220302790"
+      },
+      "compatible_masks": [
+        "element-hd-spector"
+      ],
+      "photos": [
+        {
+          "file": "photos/protective-plates.png",
+          "source_name": "image 1205.png",
+          "label": "Защитные стёкла, общее фото",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": true,
+      "review": [],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Размер 102,5 × 42,3 мм",
+          "source": "photos/protective-plates.png",
+          "kind": "dimensional_illustration",
+          "dimensions_mm": [
+            102.5,
+            42.3
+          ],
+          "quantity": 10,
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10242in/plate.png"
+        }
+      ],
+      "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внутренних защитных стекол для АСФ HD LUMEN",
+      "sku": "FSC-10048IN",
+      "folder": "fsc-10048in",
+      "description": "Комплект внутренних защитных стекол для АСФ HD LUMEN. Размер 100×48 мм. В комплекте 10 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "15"
+      ],
+      "specifications": {
+        "Артикул": "FSC-10048IN",
+        "Размер, мм": "100х48",
+        "Количество, шт.": "10",
+        "Штрихкод EAN-13": "4610220302783"
+      },
+      "compatible_masks": [
+        "element-hd-lumen"
+      ],
+      "photos": [
+        {
+          "file": "photos/protective-plates.png",
+          "source_name": "image 1205.png",
+          "label": "Защитные стёкла, общее фото",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": true,
+      "review": [],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Размер 100 × 48 мм",
+          "source": "photos/protective-plates.png",
+          "kind": "dimensional_illustration",
+          "dimensions_mm": [
+            100,
+            48
+          ],
+          "quantity": 10,
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10048in/plate.png"
+        }
+      ],
+      "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внутренних защитных стекол для АСФ HD OPTIC",
+      "sku": "FSC-10558IN",
+      "folder": "fsc-10558in",
+      "description": "Комплект внутренних защитных стекол для АСФ HD OPTIC. Размер 105,5×58,5 мм. В комплекте 10 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "16"
+      ],
+      "specifications": {
+        "Артикул": "FSC-10558IN",
+        "Размер, мм": "105,5х58,5",
+        "Количество, шт.": "10",
+        "Штрихкод EAN-13": "4610220302813"
+      },
+      "compatible_masks": [
+        "element-hd-optic"
+      ],
+      "photos": [
+        {
+          "file": "photos/protective-plates.png",
+          "source_name": "image 1205.png",
+          "label": "Защитные стёкла, общее фото",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": true,
+      "review": [],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Размер 105,5 × 58,5 мм",
+          "source": "photos/protective-plates.png",
+          "kind": "dimensional_illustration",
+          "dimensions_mm": [
+            105.5,
+            58.5
+          ],
+          "quantity": 10,
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10558in/plate.png"
+        }
+      ],
+      "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внутренних защитных стекол для АСФ PROGRAM MASK 7000",
+      "sku": "FSC-11489IN",
+      "folder": "fsc-11489in",
+      "description": "Комплект внутренних защитных стекол для АСФ PROGRAM MASK 7000. Размер 114×89 мм. В комплекте 3 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "18"
+      ],
+      "specifications": {
+        "Артикул": "FSC-11489IN",
+        "Размер, мм": "114х89",
+        "Количество, шт.": "3",
+        "Штрихкод EAN-13": "4610220302844"
+      },
+      "compatible_masks": [
+        "program-mask-7000"
+      ],
+      "photos": [
+        {
+          "file": "photos/protective-plates.png",
+          "source_name": "image 1205.png",
+          "label": "Защитные стёкла, общее фото",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": true,
+      "review": [],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Размер 114 × 89 мм",
+          "source": "photos/protective-plates.png",
+          "kind": "dimensional_illustration",
+          "dimensions_mm": [
+            114,
+            89
+          ],
+          "quantity": 3,
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-11489in/plate.png"
+        }
+      ],
+      "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные."
+    },
+    {
+      "type": "accessory",
+      "model": "Комплект внутренних защитных стекол для АСФ PROGRAM MASK 8000",
+      "sku": "FSC-11084IN",
+      "folder": "fsc-11084in",
+      "description": "Комплект внутренних защитных стекол для АСФ PROGRAM MASK 8000. Размер 110×84 мм. В комплекте 3 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "19"
+      ],
+      "specifications": {
+        "Артикул": "FSC-11084IN",
+        "Размер, мм": "110x84",
+        "Количество, шт.": "3",
+        "Штрихкод EAN-13": "4610220302820"
+      },
+      "compatible_masks": [
+        "program-mask-8000"
+      ],
+      "photos": [
+        {
+          "file": "photos/protective-plates.png",
+          "source_name": "image 1205.png",
+          "label": "Защитные стёкла, общее фото",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": true,
+      "review": [],
+      "gallery": [
+        {
+          "file": "gallery/plate.png",
+          "label": "Размер 110 × 84 мм",
+          "source": "photos/protective-plates.png",
+          "kind": "dimensional_illustration",
+          "dimensions_mm": [
+            110,
+            84
+          ],
+          "quantity": 3,
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-11084in/plate.png"
+        }
+      ],
+      "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные."
+    },
+    {
+      "type": "accessory",
+      "model": "Наголовное крепление для сварочных масок E-1",
+      "sku": "FSC-E1",
+      "folder": "fsc-e1",
+      "description": "Наголовное крепление для сварочных масок E-1. В комплекте 1 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "20"
+      ],
+      "specifications": {
+        "Артикул": "FSC-E1",
+        "Размер, мм": null,
+        "Количество, шт.": "1",
+        "Штрихкод EAN-13": null
+      },
+      "compatible_masks": [
+        "element-din9",
+        "element-din10",
+        "element-din11",
+        "element-static",
+        "element-static-max",
+        "element-classic",
+        "element-hd-color",
+        "element-hd-argon",
+        "expan-hd-ultra",
+        "expan-hd-hyper",
+        "element-hd-solar",
+        "element-hd-spector",
+        "element-hd-lumen",
+        "element-hd-optic",
+        "expan-hd-hyper-pro"
+      ],
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "active 777 blue.1180.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "active 777 blue.1181.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "active 777 blue.1182.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-a.png",
+          "source_name": "active 777 blue.1183.png",
+          "label": "Детали крепления, первый вид",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded-b.png",
+          "source_name": "active 777 blue.1184.png",
+          "label": "Детали крепления, второй вид",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": false,
+      "review": [
+        "Лист масок указывает оголовье E-1 для STARTER BASE и трёх FLIP. На листе расходников эти четыре модели отсутствуют в списке FSC-E1."
+      ],
+      "gallery": [
+        {
+          "file": "gallery/headgear.png",
+          "label": "Общий вид",
+          "source": "photos/headgear-angle-a.png",
+          "kind": "studio_from_product_render",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e1/headgear.png"
+        },
+        {
+          "file": "gallery/mount.png",
+          "label": "Детали бокового крепления",
+          "source": "photos/headgear-exploded-a.png",
+          "kind": "studio_from_product_render",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e1/mount.png"
+        }
+      ],
+      "gallery_note": "Объёмные виды подготовлены на основе исходных изображений крепления."
+    },
+    {
+      "type": "accessory",
+      "model": "Наголовное крепление для сварочных масок E-2",
+      "sku": "FSC-E2",
+      "folder": "fsc-e2",
+      "description": "Наголовное крепление для сварочных масок E-2. В комплекте 1 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "21"
+      ],
+      "specifications": {
+        "Артикул": "FSC-E2",
+        "Размер, мм": null,
+        "Количество, шт.": "1",
+        "Штрихкод EAN-13": null
+      },
+      "compatible_masks": [
+        "program-mask-7000",
+        "program-mask-8000"
+      ],
+      "photos": [
+        {
+          "file": "photos/headgear-angle-a.png",
+          "source_name": "drive.4650.png",
+          "label": "Оголовье · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-front.png",
+          "source_name": "drive.4651.png",
+          "label": "Оголовье спереди",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-angle-b.png",
+          "source_name": "drive.4652.png",
+          "label": "Оголовье · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-exploded.png",
+          "source_name": "drive.4653.png",
+          "label": "Детали крепления",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-rear-a.png",
+          "source_name": "drive.4654.png",
+          "label": "Оголовье сзади · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-rear-b.png",
+          "source_name": "drive.4655.png",
+          "label": "Оголовье сзади · B",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-detail-a.png",
+          "source_name": "drive.4656.png",
+          "label": "Узел крепления · A",
+          "duplicate": false
+        },
+        {
+          "file": "photos/headgear-detail-b.png",
+          "source_name": "drive.4657.png",
+          "label": "Узел крепления · B",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": false,
+      "review": [],
+      "gallery": [
+        {
+          "file": "gallery/headgear.png",
+          "label": "Общий вид",
+          "source": "photos/headgear-rear-a.png",
+          "kind": "studio_from_product_render",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e2/headgear.png"
+        },
+        {
+          "file": "gallery/front.png",
+          "label": "Оголовье спереди",
+          "source": "photos/headgear-front.png",
+          "kind": "studio_from_product_render",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e2/front.png"
+        },
+        {
+          "file": "gallery/mount.png",
+          "label": "Детали бокового крепления",
+          "source": "photos/headgear-detail-b.png",
+          "kind": "studio_from_product_render",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e2/mount.png"
+        }
+      ],
+      "gallery_note": "Объёмные виды подготовлены на основе исходных изображений крепления."
+    },
+    {
+      "type": "accessory",
+      "model": "Наголовное крепление для каски UNIHEL",
+      "sku": "FSC-H1",
+      "folder": "fsc-h1",
+      "description": "Наголовное крепление для каски UNIHEL. В комплекте 1 шт.",
+      "source_sheet": "Расходные материалы",
+      "source_rows": [
+        "22"
+      ],
+      "specifications": {
+        "Артикул": "FSC-H1",
+        "Размер, мм": null,
+        "Количество, шт.": "1",
+        "Штрихкод EAN-13": null
+      },
+      "compatible_masks": [
+        "program-mask-7000",
+        "program-mask-8000"
+      ],
+      "photos": [
+        {
+          "file": "photos/helmet-adapter.png",
+          "source_name": "h1.png",
+          "label": "Крепление показано на каске",
+          "duplicate": false
+        }
+      ],
+      "illustrative_photo": false,
+      "review": [
+        "На фотографии крепление показано на каске. В таблице позиция называется наголовным креплением для каски UNIHEL."
+      ],
+      "gallery": [
+        {
+          "file": "gallery/installed.png",
+          "label": "Крепление на каске",
+          "source": "photos/helmet-adapter.png",
+          "kind": "studio_from_product_render",
+          "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-h1/installed.png"
+        }
+      ],
+      "gallery_note": "На изображении показано крепление, установленное на каске. Артикул FSC-H1 относится к креплению."
+    }
+  ],
+  "gallery_summary": {
+    "product_count": 39,
+    "gallery_entries": 86,
+    "mask_entries": 63,
+    "accessory_entries": 23,
+    "state": "Собрано для просмотра",
+    "entry_point": "index.html",
+    "distinct_image_contents": 64,
+    "public_index": "index.json",
+    "pdf_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf"
+  }
+}

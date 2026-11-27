@@ -1,0 +1,24 @@
+# Local intake, review, private proposals and build scratch
+/inbox/
+/work/
+/private/
+/out-local/
+
+# Private launch dossier
+/brief/
+/START-HERE.md
+/FIRST-PROMPT.md
+
+# Local settings and credentials
+.DS_Store
+.env
+.env.*
+!.env.example
+/.claude/settings.local.json
+/.claude/worktrees/
+
+# Supplier archives, internal tables and source references (not published)
+/FITSIZ-Kit-Start.zip
+*.zip
+*.xlsx
+/produkt/automatic-filter/housing-references/

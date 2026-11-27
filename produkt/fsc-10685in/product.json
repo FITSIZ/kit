@@ -1,0 +1,51 @@
+{
+  "sku": "FSC-10685IN",
+  "sku_aliases": [],
+  "model": "Комплект внутренних защитных стёкол для АСФ HD HYPER и HD HYPER PRO",
+  "category": "accessory",
+  "slug": "fsc-10685in",
+  "description": "Комплект внутренних защитных стёкол для АСФ HD HYPER и HD HYPER PRO. Размер 106×85 мм. В комплекте 10 шт.",
+  "specifications": {
+    "Артикул": "FSC-10685IN",
+    "Размер, мм": "106х85",
+    "Количество, шт.": "10",
+    "Штрихкод EAN-13": null
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "dimensional_illustration",
+      "label": "Размер 106 × 85 мм",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10685in/plate.png",
+      "content_type": "image/png",
+      "bytes": 773397,
+      "sha256": "30ff8ee132d0b810c4b32c479478c8dc2de41ad45abe9826019189d49bf79f28",
+      "dimensions_mm": [
+        106,
+        85
+      ],
+      "quantity": 10
+    }
+  ],
+  "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "12",
+      "17"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-H910",
+      "model": "EXPAN HD HYPER",
+      "slug": "expan-hd-hyper"
+    },
+    {
+      "sku": "FSC-H905",
+      "model": "EXPAN HD HYPER PRO",
+      "slug": "expan-hd-hyper-pro"
+    }
+  ]
+}

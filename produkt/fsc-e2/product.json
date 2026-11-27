@@ -1,0 +1,63 @@
+{
+  "sku": "FSC-E2",
+  "sku_aliases": [],
+  "model": "Наголовное крепление для сварочных масок E-2",
+  "category": "accessory",
+  "slug": "fsc-e2",
+  "description": "Наголовное крепление для сварочных масок E-2. В комплекте 1 шт.",
+  "specifications": {
+    "Артикул": "FSC-E2",
+    "Размер, мм": null,
+    "Количество, шт.": "1",
+    "Штрихкод EAN-13": null
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "studio_from_product_render",
+      "label": "Общий вид",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e2/headgear.png",
+      "content_type": "image/png",
+      "bytes": 1044381,
+      "sha256": "babd85f91a3ddac1d06fd730bc090ed91bc8050c08abbd3053306bdf25f6abdc"
+    },
+    {
+      "position": 2,
+      "view": "studio_from_product_render",
+      "label": "Оголовье спереди",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e2/front.png",
+      "content_type": "image/png",
+      "bytes": 1046020,
+      "sha256": "eedf75a93d16b7a5dcd7a16afe12bac7068b8a8f9cca8456738546a77ee56e7b"
+    },
+    {
+      "position": 3,
+      "view": "studio_from_product_render",
+      "label": "Детали бокового крепления",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e2/mount.png",
+      "content_type": "image/png",
+      "bytes": 723997,
+      "sha256": "ac2e81a4665f20b7bbb9e7782f383439014019e0fa96bb9897a53a1df0601ad8"
+    }
+  ],
+  "gallery_note": "Объёмные виды подготовлены на основе исходных изображений крепления.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "21"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-M7000",
+      "model": "PROGRAM MASK TECH 7000",
+      "slug": "program-mask-7000"
+    },
+    {
+      "sku": "FSC-M8000",
+      "model": "PROGRAM MASK PANORAMIC 8000",
+      "slug": "program-mask-8000"
+    }
+  ]
+}

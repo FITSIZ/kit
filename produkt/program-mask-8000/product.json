@@ -1,0 +1,114 @@
+{
+  "sku": "FSC-M8000",
+  "sku_aliases": [],
+  "model": "PROGRAM MASK PANORAMIC 8000",
+  "category": "mask",
+  "slug": "program-mask-8000",
+  "description": "Маска с автоматическим светофильтром и пятью датчиками дуги. Центральное окно 108 × 82 мм, по бокам два дополнительных окна. Максимальное затемнение 14 DIN. Корпус Panoramic, оголовье E-2.",
+  "specifications": {
+    "Модель сварочной маски": "PROGRAM MASK 8000",
+    "Полное наименование": "Сварочная маска хамелеон FITSIZ PROGRAM MASK PANORAMIC 8000",
+    "Артикул": "FSC-M8000",
+    "Штрихкод EAN-13": "4610220303018",
+    "Размер смотрового окна": "108x82 мм / 74x50x59 мм",
+    "Площадь видимой области": "11798 мм²",
+    "Количество сенсоров": "5",
+    "Степени затемнения": "DIN 4-8/9-14",
+    "Светлое состояние": "DIN 3",
+    "Подходящие виды сварки": "MMA, MIG/MAG, TIG",
+    "Время срабатывания": "1/30000",
+    "Температура эксплуатации": "от -10°C до +55°C",
+    "Регулировка затемнения": "внутренняя цифровая",
+    "Индикатор низкого заряда батареи": "внутренняя цифровая",
+    "Тип питания АСФ": "Cолнечная батарея + CR2032",
+    "Регулировка чувствительности": "есть",
+    "Регулировка времени задержки": "есть",
+    "Кнопка тест": "есть",
+    "Технология естественной цветопередачи HD COLOR": "есть",
+    "Функция «GRADIENT»": "есть",
+    "Память режимов": "есть",
+    "Оптический класс": "1/1/1/1",
+    "Модель оголовья": "E-2",
+    "Количество регулировок оголовья": "8",
+    "Налобный тканевый обтюратор": "есть",
+    "Затылочный прорезиненный обтюратор": "есть",
+    "Корпус": "Panoramic",
+    "Материал корпуса": "полипропилен",
+    "Совместимость с каской-адаптером": "есть",
+    "Технология защиты корпуса S-FIRE": "есть",
+    "Масса нетто, кг": "0.72",
+    "Наружное защитное стекло, артикул": "FSC-PNOUT",
+    "Внутреннее защитное стекло, артикул": "FSC-11084IN",
+    "Высота упаковки, мм": "250",
+    "Ширина упаковки, мм": "250",
+    "Длина упаковки, мм": "300",
+    "Гарантия": "12 мес",
+    "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+    "Страна изготовления": "Россия"
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "product_view",
+      "label": "Маска в три четверти",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/helmet-three-quarter.png",
+      "content_type": "image/png",
+      "bytes": 3232793,
+      "sha256": "8214c0f511efe5543d72e9a3c311827683176e5f98f99f56a409c5f7d7771fe4"
+    },
+    {
+      "position": 2,
+      "view": "product_view",
+      "label": "Боковое окно и корпус",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/helmet-side.png",
+      "content_type": "image/png",
+      "bytes": 2677613,
+      "sha256": "6d14b22f4cee47d40d4a5f44526a4f2a8f9b22cd1ea6d9ea3a3bf59443b249b9"
+    },
+    {
+      "position": 3,
+      "view": "product_view",
+      "label": "Маска и оголовье изнутри",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/helmet-inside.png",
+      "content_type": "image/png",
+      "bytes": 3445552,
+      "sha256": "b8d13dd65582e3b11cf0d0a1f3a7632deb8065b834298ca2854d5f797649f570"
+    },
+    {
+      "position": 4,
+      "view": "filter_inside",
+      "label": "Светофильтр изнутри",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/filter-inside.png",
+      "content_type": "image/png",
+      "bytes": 763192,
+      "sha256": "c6cdb5c3f9697f703f54efa78ebd30376bd3bb23a62aeb7e26fab919d975fa6a"
+    }
+  ],
+  "review": [
+    "В строке индикатора низкого заряда в таблице стоит «внутренняя цифровая». Наличие и тип индикации требуют подтверждения."
+  ],
+  "gallery_note": "Максимум 14 DIN подтверждён. На исходном макете под окном указано 13 DIN. Боковое окно по эскизу: 47 мм сверху, 74 и 59 мм по вертикали, 50 мм по нижней грани.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Характеристики всех масок",
+    "source_column": "V"
+  },
+  "filter_inside": {
+    "window_width_mm": 108,
+    "window_height_mm": 82,
+    "side_window_dimensions_mm": [
+      74,
+      50,
+      59
+    ],
+    "side_window_edges_mm": {
+      "top": 47,
+      "long_vertical": 74,
+      "short_vertical": 59,
+      "bottom_sloping": 50
+    },
+    "maximum_shade_din": 14,
+    "source_artwork_maximum_din": 13,
+    "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/filter-inside.png"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "sku": "FSC-D010",
+  "sku_aliases": [],
+  "model": "ELEMENT DIN 10",
+  "category": "mask",
+  "slug": "element-din10",
+  "description": "Маска с пассивным светофильтром DIN 10 и окном 110×90 мм. Корпус Element, оголовье E-1.",
+  "specifications": {
+    "Модель сварочной маски": "DIN 10",
+    "Полное наименование": "Сварочная маска FITSIZ ELEMENT -DIN 10",
+    "Артикул": "FSC-D010",
+    "Штрихкод EAN-13": "4660059745008",
+    "Размер смотрового окна": "110x90 мм",
+    "Площадь видимой области": "9900 мм²",
+    "Количество сенсоров": "-",
+    "Степени затемнения": "-",
+    "Светлое состояние": "-",
+    "Подходящие виды сварки": "MMA, MIG/MAG",
+    "Время срабатывания": "-",
+    "Температура эксплуатации": "от -45°C до +80°C",
+    "Регулировка затемнения": "-",
+    "Индикатор низкого заряда батареи": "-",
+    "Тип питания АСФ": "-",
+    "Регулировка чувствительности": "-",
+    "Регулировка времени задержки": "-",
+    "Кнопка тест": "-",
+    "Технология естественной цветопередачи HD COLOR": "-",
+    "Функция «GRADIENT»": "-",
+    "Память режимов": "-",
+    "Оптический класс": "-",
+    "Модель оголовья": "E-1",
+    "Количество регулировок оголовья": "6",
+    "Налобный тканевый обтюратор": "есть",
+    "Затылочный прорезиненный обтюратор": "есть",
+    "Корпус": "Element",
+    "Материал корпуса": "полипропилен",
+    "Совместимость с каской-адаптером": "-",
+    "Технология защиты корпуса S-FIRE": "есть",
+    "Масса нетто, кг": "0.38",
+    "Наружное защитное стекло, артикул": "FSC-ELOUT",
+    "Внутреннее защитное стекло, артикул": "-",
+    "Высота упаковки, мм": "250",
+    "Ширина упаковки, мм": "250",
+    "Длина упаковки, мм": "300",
+    "Гарантия": "12 мес",
+    "Нормативный документ, указанный в таблице": "ТР ТС 019/2011",
+    "Страна изготовления": "Россия"
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "product_view",
+      "label": "Маска в три четверти",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png",
+      "content_type": "image/png",
+      "bytes": 2877375,
+      "sha256": "4c581b21134b72cccb782ce8bfd4831bb9bc744937e6a85b97bace0f27ca6abf"
+    },
+    {
+      "position": 2,
+      "view": "product_view",
+      "label": "Маска и оголовье изнутри",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png",
+      "content_type": "image/png",
+      "bytes": 3592886,
+      "sha256": "4b41c44128be12235d39b34b98bd05c3f36f12efc1fb234629bec2317e04d867"
+    },
+    {
+      "position": 3,
+      "view": "filter_inside",
+      "label": "Светофильтр изнутри",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/filter-inside-0322fafb462d.png",
+      "content_type": "image/png",
+      "bytes": 1300745,
+      "sha256": "0322fafb462d6fa0a86407cc037e5b3af16e1ed380e7044803b6ffad2240dbb1"
+    }
+  ],
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Характеристики всех масок",
+    "source_column": "C"
+  },
+  "filter_inside": {
+    "window_width_mm": 110,
+    "window_height_mm": 90,
+    "asset_role": "illustration_from_shared_reference",
+    "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/filter-inside-0322fafb462d.png"
+  }
+}

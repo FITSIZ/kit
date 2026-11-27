@@ -1,0 +1,49 @@
+{
+  "sku": "FSC-PNOUT",
+  "sku_aliases": [],
+  "model": "Комплект внешних защитных стекол серии Panoramic",
+  "category": "accessory",
+  "slug": "fsc-pnout",
+  "description": "Комплект внешних защитных стекол серии Panoramic. В комплекте 3 шт.",
+  "specifications": {
+    "Артикул": "FSC-PNOUT",
+    "Размер, мм": null,
+    "Количество, шт.": "3",
+    "Штрихкод EAN-13": null
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "studio_from_product_render",
+      "label": "Наружное стекло",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-pnout/plate.png",
+      "content_type": "image/png",
+      "bytes": 327968,
+      "sha256": "41a7eafe94201e86b88eeb6b9a7126131d83baa91b0728565f4f2877c80dcde8"
+    },
+    {
+      "position": 2,
+      "view": "studio_from_product_render",
+      "label": "Боковой профиль",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-pnout/profile.png",
+      "content_type": "image/png",
+      "bytes": 391842,
+      "sha256": "a1834620d2a18227f1053718b8b6fc0be710396b3e71f13586a1ac3eb178b72e"
+    }
+  ],
+  "gallery_note": "Форма воспроизведена по исходному изображению этой модели. Размер в таблице не указан.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "6"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-M8000",
+      "model": "PROGRAM MASK PANORAMIC 8000",
+      "slug": "program-mask-8000"
+    }
+  ]
+}
