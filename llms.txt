@@ -18,6 +18,8 @@
 - [exports/catalog.csv](https://raw.githubusercontent.com/Fitsiz/kit/main/exports/catalog.csv): одна строка на артикул, UTF-8 с BOM, разделитель «;»
 - [exports/catalog.xlsx](https://raw.githubusercontent.com/Fitsiz/kit/main/exports/catalog.xlsx): те же строки в Excel
 - [FITSIZ-visual-catalog.pdf](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf): PDF-каталог всех позиций (Timeweb Cloud Storage)
+- [FITSIZ-catalog-2027.pdf](https://raw.githubusercontent.com/Fitsiz/kit/main/exports/FITSIZ-catalog-2027.pdf): PDF-каталог в стиле FITSIZ Design System 2027, по одной позиции на страницу
+- [products/catalog/index.html](https://raw.githubusercontent.com/Fitsiz/kit/main/products/catalog/index.html): визуальный каталог в стиле FITSIZ Design System 2027 (данные — JSON в элементе #data)
 - [products/REVIEW.md](https://raw.githubusercontent.com/Fitsiz/kit/main/products/REVIEW.md): неподтверждённые значения и расхождения источников
 - [media/README.md](https://raw.githubusercontent.com/Fitsiz/kit/main/media/README.md): оригиналы фото по артикулу в репозитории
 
