@@ -1,0 +1,83 @@
+{
+  "brand": "FITSIZ",
+  "kind": "brandbook-reference",
+  "source": {
+    "colors": "Брендбук FITSIZ, раздел 04, страница 19, Фирменный цвет",
+    "typography": "Брендбук FITSIZ, раздел 03, страница 16, Виды шрифтов"
+  },
+  "colors": {
+    "dark": {
+      "hex": "#121212",
+      "rgb": [
+        18,
+        18,
+        18
+      ],
+      "cmyk": [
+        60,
+        40,
+        40,
+        100
+      ],
+      "role": "основной"
+    },
+    "white": {
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cmyk": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "role": "основной"
+    },
+    "green": {
+      "hex": "#42BA1A",
+      "rgb": [
+        66,
+        186,
+        26
+      ],
+      "cmyk": [
+        74,
+        0,
+        100,
+        0
+      ],
+      "role": "основной"
+    },
+    "lime": {
+      "hex": "#C2D918",
+      "rgb": [
+        194,
+        217,
+        24
+      ],
+      "cmyk": [
+        37,
+        0,
+        100,
+        0
+      ],
+      "role": "дополнительный"
+    }
+  },
+  "typography": {
+    "headings": {
+      "family": "Russo One"
+    },
+    "subheadings": {
+      "family": "Inter",
+      "style": "Bold"
+    },
+    "body": {
+      "family": "Inter",
+      "style": "Regular"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "sku": "FSC-9651IN",
+  "sku_aliases": [],
+  "model": "Комплект внутренних защитных стекол для АСФ CLASSIC, HD COLOR",
+  "category": "accessory",
+  "slug": "fsc-9651in",
+  "description": "Комплект внутренних защитных стекол для АСФ CLASSIC, HD COLOR. Размер 96×51 мм. В комплекте 10 шт.",
+  "specifications": {
+    "Артикул": "FSC-9651IN",
+    "Размер, мм": "96х51",
+    "Количество, шт.": "10",
+    "Штрихкод EAN-13": "4610220302899"
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "dimensional_illustration",
+      "label": "Размер 96 × 51 мм",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-9651in/plate.png",
+      "content_type": "image/png",
+      "bytes": 943632,
+      "sha256": "061e7b34844619f11fd50418d747a1f49d82bbbf8b4f1f103b5ba928314cd5d5",
+      "dimensions_mm": [
+        96,
+        51
+      ],
+      "quantity": 10
+    }
+  ],
+  "gallery_note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "9"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-C777",
+      "model": "ELEMENT CLASSIC",
+      "slug": "element-classic"
+    },
+    {
+      "sku": "FSC-C610",
+      "model": "ELEMENT HD COLOR",
+      "slug": "element-hd-color"
+    }
+  ]
+}

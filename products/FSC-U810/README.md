@@ -1,0 +1,112 @@
+# FITSIZ EXPAN HD ULTRA
+
+FSC-U810
+
+Маска с автоматическим светофильтром и окном 110×60 мм. Дугу отслеживают 4 датчика. Корпус Expan, оголовье E-1.
+
+## Каталожные изображения
+
+[Маска в три четверти](../../media/products/FSC-U810/photos/helmet-three-quarter.png) · [Маска и оголовье изнутри](../../media/products/FSC-U810/photos/helmet-inside.png) · [Светофильтр изнутри](../../media/products/FSC-U810/filters/filter-inside.png)
+
+<a href="../../media/products/FSC-U810/photos/helmet-three-quarter.png"><img src="../../media/products/FSC-U810/photos/helmet-three-quarter.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-U810/photos/helmet-inside.png"><img src="../../media/products/FSC-U810/photos/helmet-inside.png" width="190" alt="Маска и оголовье изнутри"></a> <a href="../../media/products/FSC-U810/filters/filter-inside.png"><img src="../../media/products/FSC-U810/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
+
+[Открыть в визуальном каталоге](../index.html#expan-hd-ultra)
+
+## Светофильтр
+
+Смотровое окно 110 × 60 мм.
+
+[Скачать PNG, 2000 × 1600](../../media/products/FSC-U810/filters/filter-inside.png) · [Макет внутренней стороны](../../media/products/filter-layouts/hd_ultra.pdf)
+
+## Материалы производителя
+
+[Оголовье · A](../../media/products/FSC-U810/photos/headgear-angle-a.png) · [Оголовье · B](../../media/products/FSC-U810/photos/headgear-angle-b.png) · [Оголовье спереди](../../media/products/FSC-U810/photos/headgear-front.png) · [Детали крепления, первый вид](../../media/products/FSC-U810/photos/headgear-exploded-a.png) · [Детали крепления, второй вид](../../media/products/FSC-U810/photos/headgear-exploded-b.png) · [Вид сбоку](../../media/products/FSC-U810/photos/helmet-side.png) · [Маска с внутренней стороны](../../media/products/FSC-U810/photos/helmet-inside.png) · [Вид в три четверти](../../media/products/FSC-U810/photos/helmet-three-quarter.png) · [Вид спереди](../../media/products/FSC-U810/photos/helmet-front.png)
+
+## Характеристики
+
+### Идентификация
+
+| Параметр | Значение |
+| --- | --- |
+| Модель сварочной маски | HD ULTRA |
+| Полное наименование | Сварочная маска хамелеон FITSIZ EXPAN HD ULTRA |
+| Артикул | FSC-U810 |
+| Штрихкод EAN-13 | 4610220309799 |
+
+### Светофильтр и режимы
+
+| Параметр | Значение |
+| --- | --- |
+| Размер смотрового окна | 110×60 мм |
+| Площадь видимой области | 6600 мм² |
+| Количество сенсоров | 4 |
+| Степени затемнения | DIN 5-8/9-13 |
+| Светлое состояние | DIN 4 |
+| Подходящие виды сварки | MMA, MIG/MAG, TIG |
+| Время срабатывания | 1/25000 |
+| Температура эксплуатации | от -10°C до +55°C |
+| Регулировка затемнения | плавная |
+| Индикатор низкого заряда батареи | есть |
+| Тип питания АСФ | Cолнечная батарея + CR2032 |
+| Регулировка чувствительности | плавная |
+| Регулировка времени задержки | 0.1-0.9 с. |
+| Кнопка тест | есть |
+| Технология естественной цветопередачи HD COLOR | есть |
+| Функция «GRADIENT» | — |
+| Память режимов | — |
+| Оптический класс | 1/1/1/2 |
+
+### Маска и оголовье
+
+| Параметр | Значение |
+| --- | --- |
+| Модель оголовья | E-1 |
+| Количество регулировок оголовья | 6 |
+| Налобный тканевый обтюратор | есть |
+| Затылочный прорезиненный обтюратор | есть |
+| Корпус | Expan |
+| Материал корпуса | полипропилен |
+| Совместимость с каской-адаптером | — |
+| Технология защиты корпуса S-FIRE | есть |
+| Масса нетто, кг | 0.49 |
+
+### Совместимые стёкла
+
+| Параметр | Значение |
+| --- | --- |
+| Наружное защитное стекло, артикул | [FSC-EXOUT](../FSC-EXOUT/README.md) |
+| Внутреннее защитное стекло, артикул | [FSC-10665IN](../FSC-10665IN/README.md) |
+
+### Упаковка и сведения производителя
+
+| Параметр | Значение |
+| --- | --- |
+| Высота упаковки, мм | 250 |
+| Ширина упаковки, мм | 250 |
+| Длина упаковки, мм | 300 |
+| Гарантия | 12 мес |
+| Нормативный документ, указанный в таблице | ТР ТС 019/2011 |
+| Страна изготовления | Россия |
+
+[Оголовье E-1](../FSC-E1/README.md)
+
+Прочерк воспроизводит обозначение в таблице. «Нет данных» означает пустую ячейку.
+
+## Что требует сверки
+
+- У переключателя на макете подписано 5–9, в таблице нижний диапазон указан как DIN 5–8. Для публикации диапазона требуется сверка с паспортом.
+- В листе масок указан FSC-EXOUT. В листе расходников HD ULTRA и HD HYPER также перечислены у FSC-ELOUT. Совместимость этих двух масок с FSC-ELOUT требует подтверждения.
+
+Источник характеристик — внутренняя таблица FITSIZ 2026, лист «Характеристики всех масок», столбец N.
+
+[Каталог FITSIZ](../README.md)
+
+## Файлы в Timeweb
+
+[Данные позиции в JSON](product.json)
+
+| № | Вид | Файл |
+| --- | --- | --- |
+| 1 | Маска в три четверти | [Скачать PNG](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png) |
+| 2 | Маска и оголовье изнутри | [Скачать PNG](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-56f2f0005afe.png) |
+| 3 | Светофильтр изнутри | [Скачать PNG](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-ultra/filter-inside.png) |

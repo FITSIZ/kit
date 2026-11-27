@@ -1,0 +1,122 @@
+{
+  "sku": "FSC-E1",
+  "sku_aliases": [],
+  "model": "Наголовное крепление для сварочных масок E-1",
+  "category": "accessory",
+  "slug": "fsc-e1",
+  "description": "Наголовное крепление для сварочных масок E-1. В комплекте 1 шт.",
+  "specifications": {
+    "Артикул": "FSC-E1",
+    "Размер, мм": null,
+    "Количество, шт.": "1",
+    "Штрихкод EAN-13": null
+  },
+  "gallery": [
+    {
+      "position": 1,
+      "view": "studio_from_product_render",
+      "label": "Общий вид",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e1/headgear.png",
+      "content_type": "image/png",
+      "bytes": 1059698,
+      "sha256": "9b53f058f4afe1e26375b519326bff77ee177b071b054d7b0907cd3357fff463"
+    },
+    {
+      "position": 2,
+      "view": "studio_from_product_render",
+      "label": "Детали бокового крепления",
+      "url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e1/mount.png",
+      "content_type": "image/png",
+      "bytes": 559809,
+      "sha256": "b07cedf13d7600dd925801ef155ccd816954f7956ed34d0c04b87134de0955c9"
+    }
+  ],
+  "review": [
+    "Лист масок указывает оголовье E-1 для STARTER BASE и трёх FLIP. На листе расходников эти четыре модели отсутствуют в списке FSC-E1."
+  ],
+  "gallery_note": "Объёмные виды подготовлены на основе исходных изображений крепления.",
+  "source": {
+    "workbook": "Копия Информационные таблицы FITSIZ 2026.xlsx",
+    "source_sheet": "Расходные материалы",
+    "source_rows": [
+      "20"
+    ]
+  },
+  "compatible_masks": [
+    {
+      "sku": "FSC-D009",
+      "model": "ELEMENT DIN 9",
+      "slug": "element-din9"
+    },
+    {
+      "sku": "FSC-D010",
+      "model": "ELEMENT DIN 10",
+      "slug": "element-din10"
+    },
+    {
+      "sku": "FSC-D011",
+      "model": "ELEMENT DIN 11",
+      "slug": "element-din11"
+    },
+    {
+      "sku": "FSC-S100",
+      "model": "ELEMENT STATIC",
+      "slug": "element-static"
+    },
+    {
+      "sku": "FSC-S400",
+      "model": "ELEMENT STATIC MAX",
+      "slug": "element-static-max"
+    },
+    {
+      "sku": "FSC-C777",
+      "model": "ELEMENT CLASSIC",
+      "slug": "element-classic"
+    },
+    {
+      "sku": "FSC-C610",
+      "model": "ELEMENT HD COLOR",
+      "slug": "element-hd-color"
+    },
+    {
+      "sku": "FSC-A710",
+      "model": "ELEMENT HD ARGON",
+      "slug": "element-hd-argon"
+    },
+    {
+      "sku": "FSC-U810",
+      "model": "EXPAN HD ULTRA",
+      "slug": "expan-hd-ultra"
+    },
+    {
+      "sku": "FSC-H910",
+      "model": "EXPAN HD HYPER",
+      "slug": "expan-hd-hyper"
+    },
+    {
+      "sku": "FSC-S505",
+      "model": "ELEMENT HD SOLAR",
+      "slug": "element-hd-solar"
+    },
+    {
+      "sku": "FSC-S605",
+      "model": "ELEMENT HD SPECTOR",
+      "slug": "element-hd-spector"
+    },
+    {
+      "sku": "FSC-L615",
+      "model": "ELEMENT HD LUMEN",
+      "slug": "element-hd-lumen"
+    },
+    {
+      "sku": "FSC-O705",
+      "model": "ELEMENT HD OPTIC",
+      "slug": "element-hd-optic"
+    },
+    {
+      "sku": "FSC-H905",
+      "model": "EXPAN HD HYPER PRO",
+      "slug": "expan-hd-hyper-pro"
+    }
+  ]
+}

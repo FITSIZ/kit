@@ -1,0 +1,21 @@
+# Выгрузки каталога
+
+Выпуск **1.0.0** от **27 ноября 2026 г.** · 39 позиций.
+
+| Файл | Формат | Назначение |
+| --- | --- | --- |
+| [catalog.json](catalog.json) | JSON, UTF-8 | Все `product.json` одним файлом и сведения о выпуске: `release_version`, `release_date`, `schema_version` |
+| [catalog.csv](catalog.csv) | CSV, UTF-8 с BOM, разделитель `;` | Одна строка на артикул: основные поля и все характеристики. Открывается в Excel |
+| [catalog.xlsx](catalog.xlsx) | Excel | Те же строки и значения, что в CSV. Лист «Выпуск» — версия и дата |
+| [FITSIZ-visual-catalog.pdf](FITSIZ-visual-catalog.pdf) | PDF | Визуальный каталог всех позиций. [Та же версия в Timeweb](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf) |
+
+Источник данных — `products/<артикул>/product.json`. Выгрузки не правят вручную. Исправление вносится в `product.json`, затем выгрузки пересобираются:
+
+```bash
+python3 tools/build_exports.py
+python3 tools/build_exports.py --check
+```
+
+Проверка сверяет JSON, CSV и Excel построчно с `product.json`. Для сборки нужен пакет `openpyxl`.
+
+Значения в CSV и Excel записаны текстом, как в исходной таблице. Прочерк означает «нет» или «не применяется» по обозначению таблицы. Пустая ячейка — сведений нет. Несколько значений в одной ячейке разделены `; `.

@@ -21,4 +21,5 @@
 /FITSIZ-Kit-Start.zip
 *.zip
 *.xlsx
+!/exports/catalog.xlsx
 /produkt/automatic-filter/housing-references/

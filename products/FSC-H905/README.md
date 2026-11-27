@@ -1,0 +1,107 @@
+# FITSIZ EXPAN HD HYPER PRO
+
+FSC-H905
+
+Маска с автоматическим светофильтром и окном 110×80 мм. Дугу отслеживают 4 датчика. Корпус Expan, оголовье E-1.
+
+## Каталожные изображения
+
+[Маска в три четверти](../../media/products/FSC-H905/photos/helmet-three-quarter.png) · [Маска и оголовье изнутри](../../media/products/FSC-H905/photos/helmet-inside.png) · [Светофильтр изнутри](../../media/products/FSC-H905/filters/filter-inside.png)
+
+<a href="../../media/products/FSC-H905/photos/helmet-three-quarter.png"><img src="../../media/products/FSC-H905/photos/helmet-three-quarter.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-H905/photos/helmet-inside.png"><img src="../../media/products/FSC-H905/photos/helmet-inside.png" width="190" alt="Маска и оголовье изнутри"></a> <a href="../../media/products/FSC-H905/filters/filter-inside.png"><img src="../../media/products/FSC-H905/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
+
+[Открыть в визуальном каталоге](../index.html#expan-hd-hyper-pro)
+
+## Светофильтр
+
+Смотровое окно 110 × 80 мм. На панели нанесена маркировка **АСФ HD HYPER PRO**. Надпись подтвердил Рустам. Форма панели и расположение органов управления воспроизведены по предоставленному образцу.
+
+[Скачать PNG, 2000 × 1600](../../media/products/FSC-H905/filters/filter-inside.png) · [Исходное изображение образца](../../media/products/filter-layouts/asf-905.png)
+
+## Материалы производителя
+
+[Оголовье · A](../../media/products/FSC-H905/photos/headgear-angle-a.png) · [Оголовье · B](../../media/products/FSC-H905/photos/headgear-angle-b.png) · [Оголовье спереди](../../media/products/FSC-H905/photos/headgear-front.png) · [Детали крепления, первый вид](../../media/products/FSC-H905/photos/headgear-exploded-a.png) · [Детали крепления, второй вид](../../media/products/FSC-H905/photos/headgear-exploded-b.png) · [Вид сбоку](../../media/products/FSC-H905/photos/helmet-side.png) · [Маска с внутренней стороны](../../media/products/FSC-H905/photos/helmet-inside.png) · [Вид в три четверти](../../media/products/FSC-H905/photos/helmet-three-quarter.png) · [Вид спереди](../../media/products/FSC-H905/photos/helmet-front.png)
+
+## Характеристики
+
+### Идентификация
+
+| Параметр | Значение |
+| --- | --- |
+| Модель сварочной маски | HD HYPER PRO |
+| Полное наименование | Сварочная маска хамелеон FITSIZ EXPAN HD HYPER PRO |
+| Артикул | FSC-H905 |
+| Штрихкод EAN-13 | 4660059746500 |
+
+### Светофильтр и режимы
+
+| Параметр | Значение |
+| --- | --- |
+| Размер смотрового окна | 110×80 мм |
+| Площадь видимой области | 8800 мм² |
+| Количество сенсоров | 4 |
+| Степени затемнения | DIN 5-8/9-13 |
+| Светлое состояние | DIN 3 |
+| Подходящие виды сварки | MMA, MIG/MAG, TIG |
+| Время срабатывания | 1/30000 |
+| Температура эксплуатации | от -10°C до +55°C |
+| Регулировка затемнения | плавная |
+| Индикатор низкого заряда батареи | есть |
+| Тип питания АСФ | Cолнечная батарея + CR2032 |
+| Регулировка чувствительности | плавная |
+| Регулировка времени задержки | 0.1-0.9 с. |
+| Кнопка тест | — |
+| Технология естественной цветопередачи HD COLOR | есть |
+| Функция «GRADIENT» | — |
+| Память режимов | — |
+| Оптический класс | 1/1/1/2 |
+
+### Маска и оголовье
+
+| Параметр | Значение |
+| --- | --- |
+| Модель оголовья | E-1 |
+| Количество регулировок оголовья | 6 |
+| Налобный тканевый обтюратор | есть |
+| Затылочный прорезиненный обтюратор | есть |
+| Корпус | Expan |
+| Материал корпуса | полипропилен |
+| Совместимость с каской-адаптером | — |
+| Технология защиты корпуса S-FIRE | есть |
+| Масса нетто, кг | 0.66 |
+
+### Совместимые стёкла
+
+| Параметр | Значение |
+| --- | --- |
+| Наружное защитное стекло, артикул | [FSC-EXOUT](../FSC-EXOUT/README.md) |
+| Внутреннее защитное стекло, артикул | [FSC-10685IN](../FSC-10685IN/README.md) |
+
+### Упаковка и сведения производителя
+
+| Параметр | Значение |
+| --- | --- |
+| Высота упаковки, мм | 250 |
+| Ширина упаковки, мм | 250 |
+| Длина упаковки, мм | 300 |
+| Гарантия | 12 мес |
+| Нормативный документ, указанный в таблице | ТР ТС 019/2011 |
+| Страна изготовления | Россия |
+
+[Оголовье E-1](../FSC-E1/README.md)
+
+Прочерк воспроизводит обозначение в таблице. «Нет данных» означает пустую ячейку.
+
+Источник характеристик — внутренняя таблица FITSIZ 2026, лист «Характеристики всех масок», столбец T.
+
+[Каталог FITSIZ](../README.md)
+
+## Файлы в Timeweb
+
+[Данные позиции в JSON](product.json)
+
+| № | Вид | Файл |
+| --- | --- | --- |
+| 1 | Маска в три четверти | [Скачать PNG](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png) |
+| 2 | Маска и оголовье изнутри | [Скачать PNG](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-56f2f0005afe.png) |
+| 3 | Светофильтр изнутри | [Скачать PNG](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-hyper-pro/filter-inside.png) |
