@@ -28,7 +28,8 @@
 
 <p><img src="design-system/reference/screenshots/app-dark.png" alt="FITSIZ.APP в FITSIZ Design System 2027" width="100%"></p>
 
-- [Галерея](design-system/gallery/index.html) — вся система на одной странице: бренд, цвет, градиенты, стекло, движение, шрифт, форма, компоненты.
+- **[Открыть галерею онлайн](https://fitsiz.github.io/kit/design-system/gallery/)** · [исходник](design-system/gallery/index.html) — вся система на одной странице: бренд, цвет, градиенты, стекло, движение, шрифт, форма, компоненты.
+- Референсные экраны онлайн: [приложение](https://fitsiz.github.io/kit/design-system/reference/app.html) · [CRM](https://fitsiz.github.io/kit/design-system/reference/crm.html) · [дашборд](https://fitsiz.github.io/kit/design-system/reference/dashboard.html) · [КП и каталог](https://fitsiz.github.io/kit/design-system/reference/kp.html).
 - [Токены](design-system/tokens/tokens.json) в формате W3C Design Tokens → [CSS](design-system/tokens/tokens.css) и [React Native](design-system/tokens/tokens.ts).
 - [Классы](design-system/css/fitsiz.css): кнопки, поля, переключатели, метки, стекло, аврора, переливы.
 - [Описание для ИИ-агентов](design-system/AGENT.md): когда что применять, правильно и неправильно, чек-лист приёмки экрана.

@@ -1,6 +1,6 @@
 # Референсные экраны
 
-Эталонные экраны FITSIZ Design System 2027 на `tokens.css` и `css/fitsiz.css`. Данные условные, модели и характеристики — из каталога. Открываются из файла в браузере; `?theme=light` в адресе включает светлую тему.
+Эталонные экраны FITSIZ Design System 2027 на `tokens.css` и `css/fitsiz.css`. Данные условные, модели и характеристики — из каталога. Онлайн: [app](https://fitsiz.github.io/kit/design-system/reference/app.html) · [crm](https://fitsiz.github.io/kit/design-system/reference/crm.html) · [dashboard](https://fitsiz.github.io/kit/design-system/reference/dashboard.html) · [kp](https://fitsiz.github.io/kit/design-system/reference/kp.html). Страницы открываются и из скачанного репозитория; `?theme=light` в адресе включает светлую тему.
 
 | Экран | Страница | Снимок |
 | --- | --- | --- |
