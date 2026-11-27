@@ -46,7 +46,7 @@ def main():
 
     broken, urls, checked = [], set(), 0
     for f in tracked:
-        if f.endswith(".md") or (f.endswith((".html", ".css")) and f.startswith(("design-system/", "brand/"))):
+        if f.endswith(".md") or (f.endswith((".html", ".css")) and (f.startswith(("design-system/", "brand/", "products/catalog/")))):
             text = open(os.path.join(ROOT, f), encoding="utf-8").read()
             text = re.sub(r"```.*?```", "", text, flags=re.S)  # примеры кода не проверяются
             for a, b, c in LINK_RE.findall(text):

@@ -413,5 +413,6 @@
   document.querySelectorAll('.tabs').forEach(function(g){ g.querySelectorAll('button').forEach(function(b){ b.addEventListener('click', function(){ g.querySelectorAll('button').forEach(function(x){ x.setAttribute('aria-selected', x === b); }); }); }); });
   [['d1','dv1'],['d2','dv2']].forEach(function(p){ var r = document.getElementById(p[0]), o = document.getElementById(p[1]); function u(){ r.style.setProperty('--p', ((r.value - r.min) / (r.max - r.min) * 100) + '%'); o.textContent = r.value + ' DIN'; } r.addEventListener('input', u); u(); });
 })();
+</script>
 </body>
 </html>
