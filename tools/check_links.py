@@ -48,6 +48,7 @@ def main():
     for f in tracked:
         if f.endswith(".md"):
             text = open(os.path.join(ROOT, f), encoding="utf-8").read()
+            text = re.sub(r"```.*?```", "", text, flags=re.S)  # примеры кода не проверяются
             for a, b in LINK_RE.findall(text):
                 link = a or b
                 if link.startswith(("http://", "https://")):

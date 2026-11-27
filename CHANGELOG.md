@@ -1,5 +1,11 @@
 # История изменений
 
+## Не выпущено
+
+- Логотипы под задачи в `brand/logos/`: основной (@1x/@2x/@4x), «fitsiz company», монограмма, favicon и манифест, аватары соцсетей, превью ссылок. Собираются `tools/build_brand_assets.py` из растровых мастеров.
+- Шрифты Russo One, Inter 4.1 (400–700), JetBrains Mono 2.304 (400, 500) в woff2 и ttf с лицензиями SIL OFL 1.1.
+- Дизайн-система 2.0, черновик на согласовании: токены DTCG, `tokens.css`, `tokens.ts`, описание для ИИ-агентов `design-system/AGENT.md`.
+
 ## 1.0.0 — 27 ноября 2026 г.
 
 - Структура FITSIZ Kit: `products/`, `media/`, `exports/`, `brand/`, `design-system/`, `apps/fitsiz-app/`, `company/`, `documents/`, `templates/`.

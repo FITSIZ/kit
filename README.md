@@ -2,7 +2,7 @@
 
 Официальные материалы FITSIZ для партнёров, авторов и разработчиков. FITSIZ — бренд сварочных масок, защитных стёкол и креплений. Здесь собраны характеристики по артикулу, фотографии, каталог, бренд и дизайн-система.
 
-**[Найти товар](products/README.md)** · **[Скачать каталог (PDF)](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf)** · **[Скачать фото](media/README.md)** · **[Взять логотип](brand/README.md)** · **[Подключить дизайн-систему](design-system/README.md)** · **[Собрать КП](templates/README.md)**
+**[Найти товар](products/README.md)** · **[Скачать каталог (PDF)](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf)** · **[Скачать фото](media/README.md)** · **[Взять логотип](brand/logos/README.md)** · **[Подключить дизайн-систему](design-system/README.md)** · **[Собрать КП](templates/README.md)**
 
 Выпуск 1.0.0 от 27 ноября 2026 г. · [История изменений](CHANGELOG.md) · [Правила использования](USAGE.md) · Сайт [fitsiz.ru](https://fitsiz.ru)
 
@@ -14,8 +14,8 @@
 | Скачать каталог одним файлом | [PDF в Timeweb](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf), [копия в репозитории](exports/FITSIZ-visual-catalog.pdf) | Готово |
 | Скачать фото товара | [Фотографии по артикулу](media/README.md) | Готово, оригиналы PNG |
 | Импортировать данные в сайт | [JSON](exports/catalog.json), [CSV](exports/catalog.csv), [Excel](exports/catalog.xlsx), [индекс по артикулу](products/index.json) | Готово, [описание выгрузок](exports/README.md) |
-| Взять логотип | [Бренд](brand/README.md) | PNG из дизайн-системы v1, векторные мастера в подготовке |
-| Подключить дизайн-систему | [Дизайн-система](design-system/README.md) | v1 доступна, 2.0 в работе |
+| Взять логотип | [Логотипы под задачи](brand/logos/README.md): сайт, иконка, соцсети, превью ссылок | Готово, растр; векторные мастера в подготовке |
+| Подключить дизайн-систему | [Дизайн-система](design-system/README.md), [описание для ИИ-агентов](design-system/AGENT.md) | v1 доступна, 2.0 — черновик на согласовании |
 | Собрать КП, презентацию, пост | [Шаблоны](templates/README.md) | В подготовке |
 | Паспорта, инструкции, сертификаты | [Документы](documents/README.md) | В подготовке |
 | О компании, описания и контакты | [Компания](company/README.md) | В подготовке |
@@ -48,4 +48,4 @@
 | [templates/](templates/README.md) | КП, презентации, посты |
 | [tools/](tools/) | Скрипты сборки выгрузок и проверки ссылок |
 
-Правила для ИИ-агентов — в [AGENTS.md](AGENTS.md). Исправления и вопросы по данным — через [Issues](https://github.com/Fitsiz/kit/issues).
+Правила для ИИ-агентов — в [AGENTS.md](AGENTS.md), описание дизайн-системы для агентов — в [design-system/AGENT.md](design-system/AGENT.md). Исправления и вопросы по данным — через [Issues](https://github.com/Fitsiz/kit/issues).

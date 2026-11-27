@@ -1,0 +1,284 @@
+[
+  {
+    "file": "primary/fitsiz-logo-color-on-dark@1x.png",
+    "task": "Основной логотип: сайт, документы, презентации",
+    "size": "480×156",
+    "bg": "прозрачный, для тёмного фона"
+  },
+  {
+    "file": "primary/fitsiz-logo-color-on-dark@2x.png",
+    "task": "Основной логотип: сайт, документы, презентации",
+    "size": "960×311",
+    "bg": "прозрачный, для тёмного фона"
+  },
+  {
+    "file": "primary/fitsiz-logo-color-on-dark@4x.png",
+    "task": "Основной логотип: сайт, документы, презентации",
+    "size": "1920×623",
+    "bg": "прозрачный, для тёмного фона"
+  },
+  {
+    "file": "primary/fitsiz-logo-color-on-light@1x.png",
+    "task": "Основной логотип: сайт, документы, презентации",
+    "size": "480×156",
+    "bg": "прозрачный, для светлого фона"
+  },
+  {
+    "file": "primary/fitsiz-logo-color-on-light@2x.png",
+    "task": "Основной логотип: сайт, документы, презентации",
+    "size": "960×311",
+    "bg": "прозрачный, для светлого фона"
+  },
+  {
+    "file": "primary/fitsiz-logo-color-on-light@4x.png",
+    "task": "Основной логотип: сайт, документы, презентации",
+    "size": "1920×623",
+    "bg": "прозрачный, для светлого фона"
+  },
+  {
+    "file": "primary/fitsiz-logo-mono-white@1x.png",
+    "task": "Основной логотип: сайт, документы, презентации",
+    "size": "480×156",
+    "bg": "прозрачный, одноцветный белый"
+  },
+  {
+    "file": "primary/fitsiz-logo-mono-white@2x.png",
+    "task": "Основной логотип: сайт, документы, презентации",
+    "size": "960×311",
+    "bg": "прозрачный, одноцветный белый"
+  },
+  {
+    "file": "primary/fitsiz-logo-mono-white@4x.png",
+    "task": "Основной логотип: сайт, документы, презентации",
+    "size": "1920×622",
+    "bg": "прозрачный, одноцветный белый"
+  },
+  {
+    "file": "company/fitsiz-company-color-on-light@1x.png",
+    "task": "«fitsiz company»: официальные и юридические материалы",
+    "size": "480×214",
+    "bg": "прозрачный, для светлого фона"
+  },
+  {
+    "file": "company/fitsiz-company-color-on-light@2x.png",
+    "task": "«fitsiz company»: официальные и юридические материалы",
+    "size": "960×428",
+    "bg": "прозрачный, для светлого фона"
+  },
+  {
+    "file": "company/fitsiz-company-color-on-light@4x.png",
+    "task": "«fitsiz company»: официальные и юридические материалы",
+    "size": "1920×856",
+    "bg": "прозрачный, для светлого фона"
+  },
+  {
+    "file": "monogram/fs-monogram-color-on-dark-256.png",
+    "task": "Монограмма: компактные места",
+    "size": "256×174",
+    "bg": "прозрачный, для тёмного фона"
+  },
+  {
+    "file": "monogram/fs-monogram-color-on-dark-512.png",
+    "task": "Монограмма: компактные места",
+    "size": "512×347",
+    "bg": "прозрачный, для тёмного фона"
+  },
+  {
+    "file": "monogram/fs-monogram-color-on-dark-1024.png",
+    "task": "Монограмма: компактные места",
+    "size": "1024×694",
+    "bg": "прозрачный, для тёмного фона"
+  },
+  {
+    "file": "monogram/fs-monogram-color-on-light-256.png",
+    "task": "Монограмма: компактные места",
+    "size": "256×174",
+    "bg": "прозрачный, для светлого фона"
+  },
+  {
+    "file": "monogram/fs-monogram-color-on-light-512.png",
+    "task": "Монограмма: компактные места",
+    "size": "512×347",
+    "bg": "прозрачный, для светлого фона"
+  },
+  {
+    "file": "monogram/fs-monogram-color-on-light-1024.png",
+    "task": "Монограмма: компактные места",
+    "size": "1024×694",
+    "bg": "прозрачный, для светлого фона"
+  },
+  {
+    "file": "monogram/fs-monogram-mono-white-256.png",
+    "task": "Монограмма: компактные места",
+    "size": "256×173",
+    "bg": "прозрачный, одноцветный белый"
+  },
+  {
+    "file": "monogram/fs-monogram-mono-white-512.png",
+    "task": "Монограмма: компактные места",
+    "size": "512×347",
+    "bg": "прозрачный, одноцветный белый"
+  },
+  {
+    "file": "monogram/fs-monogram-mono-white-1024.png",
+    "task": "Монограмма: компактные места",
+    "size": "1024×694",
+    "bg": "прозрачный, одноцветный белый"
+  },
+  {
+    "file": "monogram/fs-monogram-square-dark-512.png",
+    "task": "Монограмма в квадрате",
+    "size": "512×512",
+    "bg": "#121212"
+  },
+  {
+    "file": "monogram/fs-monogram-square-light-512.png",
+    "task": "Монограмма в квадрате",
+    "size": "512×512",
+    "bg": "#FFFFFF"
+  },
+  {
+    "file": "monogram/fs-monogram-square-dark-1024.png",
+    "task": "Монограмма в квадрате",
+    "size": "1024×1024",
+    "bg": "#121212"
+  },
+  {
+    "file": "monogram/fs-monogram-square-light-1024.png",
+    "task": "Монограмма в квадрате",
+    "size": "1024×1024",
+    "bg": "#FFFFFF"
+  },
+  {
+    "file": "favicon/favicon-16.png",
+    "task": "Иконка вкладки браузера",
+    "size": "16×16",
+    "bg": "#121212"
+  },
+  {
+    "file": "favicon/favicon-32.png",
+    "task": "Иконка вкладки браузера",
+    "size": "32×32",
+    "bg": "#121212"
+  },
+  {
+    "file": "favicon/favicon-48.png",
+    "task": "Иконка вкладки браузера",
+    "size": "48×48",
+    "bg": "#121212"
+  },
+  {
+    "file": "favicon/favicon.ico",
+    "task": "Иконка вкладки браузера",
+    "size": "16, 32, 48",
+    "bg": "#121212"
+  },
+  {
+    "file": "favicon/apple-touch-icon.png",
+    "task": "Иконка на экране iPhone и iPad",
+    "size": "180×180",
+    "bg": "#121212"
+  },
+  {
+    "file": "favicon/android-chrome-192.png",
+    "task": "Иконка Android и PWA",
+    "size": "192×192",
+    "bg": "#121212"
+  },
+  {
+    "file": "favicon/android-chrome-512.png",
+    "task": "Иконка Android и PWA",
+    "size": "512×512",
+    "bg": "#121212"
+  },
+  {
+    "file": "favicon/maskable-512.png",
+    "task": "Адаптивная иконка Android (maskable)",
+    "size": "512×512",
+    "bg": "#121212"
+  },
+  {
+    "file": "social/avatar-dark-400.png",
+    "task": "Аватар: Telegram, VK, YouTube, WhatsApp, Instagram",
+    "size": "400×400",
+    "bg": "#121212"
+  },
+  {
+    "file": "social/avatar-dark-800.png",
+    "task": "Аватар: Telegram, VK, YouTube, WhatsApp, Instagram",
+    "size": "800×800",
+    "bg": "#121212"
+  },
+  {
+    "file": "social/avatar-dark-1080.png",
+    "task": "Аватар: Telegram, VK, YouTube, WhatsApp, Instagram",
+    "size": "1080×1080",
+    "bg": "#121212"
+  },
+  {
+    "file": "social/avatar-light-1080.png",
+    "task": "Аватар на белом",
+    "size": "1080×1080",
+    "bg": "#FFFFFF"
+  },
+  {
+    "file": "og/og-dark-1200x630.png",
+    "task": "Превью ссылки (Open Graph)",
+    "size": "1200×630",
+    "bg": "#121212"
+  },
+  {
+    "file": "og/og-light-1200x630.png",
+    "task": "Превью ссылки (Open Graph)",
+    "size": "1200×630",
+    "bg": "#F3F5F2"
+  },
+  {
+    "file": "og/fitsiz-og-image-app.png",
+    "task": "Превью ссылки FITSIZ.APP",
+    "size": "1200×630",
+    "bg": "#121212"
+  },
+  {
+    "file": "primary/fitsiz-logo-color-on-dark-original.png",
+    "task": "Мастер-растр (исходник для печати и сборки)",
+    "size": "6005×1947",
+    "bg": "прозрачный"
+  },
+  {
+    "file": "primary/fitsiz-logo-color-on-light-original.png",
+    "task": "Мастер-растр (исходник для печати и сборки)",
+    "size": "6004×1947",
+    "bg": "прозрачный"
+  },
+  {
+    "file": "primary/fitsiz-logo-mono-white-original.png",
+    "task": "Мастер-растр (исходник для печати и сборки)",
+    "size": "6005×1946",
+    "bg": "прозрачный"
+  },
+  {
+    "file": "company/fitsiz-company-color-on-light-original.png",
+    "task": "Мастер-растр (исходник для печати и сборки)",
+    "size": "3881×1730",
+    "bg": "прозрачный"
+  },
+  {
+    "file": "monogram/fs-monogram-color-on-dark-original.png",
+    "task": "Мастер-растр (исходник для печати и сборки)",
+    "size": "2705×1834",
+    "bg": "прозрачный"
+  },
+  {
+    "file": "monogram/fs-monogram-color-on-light-original.png",
+    "task": "Мастер-растр (исходник для печати и сборки)",
+    "size": "2705×1834",
+    "bg": "прозрачный"
+  },
+  {
+    "file": "monogram/fs-monogram-mono-white-original.png",
+    "task": "Мастер-растр (исходник для печати и сборки)",
+    "size": "2705×1833",
+    "bg": "прозрачный"
+  }
+]

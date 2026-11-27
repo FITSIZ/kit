@@ -2,19 +2,9 @@
 
 ## Логотипы
 
-PNG с прозрачным фоном из дизайн-системы v1. Векторные мастер-файлы (SVG, EPS) в подготовке.
+Готовые файлы под задачи — основной логотип, «fitsiz company», монограмма, иконка сайта, аватары соцсетей и превью ссылок — в [logos/](logos/README.md). Там же правила: охранное поле, минимальные размеры и запреты.
 
-| Файл | Где применять |
-| --- | --- |
-| [fitsiz-logo-white.png](logos/fitsiz-logo-white.png) | Основной знак со словесной частью, на тёмном фоне |
-| [fitsiz-logo-black.png](logos/fitsiz-logo-black.png) | Основной знак со словесной частью, на светлом фоне |
-| [fitsiz-logo-full-white.png](logos/fitsiz-logo-full-white.png) | Версия «fitsiz company» для официальных материалов, на тёмном фоне |
-| [fitsiz-logo-full-company-black.png](logos/fitsiz-logo-full-company-black.png) | Версия «fitsiz company», на светлом фоне |
-| [fs-monogram-white.png](logos/fs-monogram-white.png) · [крупный](logos/fs-monogram-white-xl.png) | Монограмма для аватара, иконки сайта и компактных мест, на тёмном фоне |
-| [fs-monogram-black.png](logos/fs-monogram-black.png) | Монограмма на светлом фоне |
-| [fitsiz-og-image.png](logos/fitsiz-og-image.png) | Превью ссылки в соцсетях и мессенджерах, 1200 × 630 |
-
-Зелёный лепесток знака не перекрашивать. Полный логотип — не меньше 80 px по высоте на экране, монограмма — не меньше 24 px. Свободное поле вокруг знака — не меньше высоты буквы «f».
+Векторных мастеров пока нет, все файлы — временный растр.
 
 ## Цвета
 
@@ -29,6 +19,6 @@ PNG с прозрачным фоном из дизайн-системы v1. Ве
 
 ## Шрифты
 
-Заголовки — Russo One, подзаголовки — Inter Bold, основной текст — Inter Regular. Источник — брендбук FITSIZ, раздел 03, с. 16. Russo One распространяется по лицензии SIL Open Font License 1.1, файл и текст лицензии — в [design-system/v1/fonts](../design-system/v1/fonts/). Inter доступен в [Google Fonts](https://fonts.google.com/specimen/Inter).
+Заголовки — Russo One, подзаголовки — Inter Bold, основной текст — Inter Regular. Источник — брендбук FITSIZ, раздел 03, с. 16. Файлы Russo One, Inter и JetBrains Mono с лицензиями SIL OFL 1.1 и инструкцией по подключению — в [design-system/fonts](../design-system/fonts/README.md).
 
 Голос бренда, правила написания имён и примеры визуального стиля — в подготовке. Условия использования — в [USAGE.md](../USAGE.md).

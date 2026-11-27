@@ -1,0 +1,158 @@
+/* FITSIZ Design System 2.0.0-draft.1 — черновик, на согласовании.
+   Сгенерировано tools/build_tokens.py из tokens.json. Вручную не править. */
+:root {
+  --fz-color-brand-black: #121212;
+  --fz-color-brand-white: #FFFFFF;
+  --fz-color-brand-green: #42BA1A;
+  --fz-color-brand-lime: #C2D918;
+  --fz-color-green-50: #EEFAEB;
+  --fz-color-green-100: #DEF5D6;
+  --fz-color-green-200: #C0ECB1;
+  --fz-color-green-300: #8FEB70;
+  --fz-color-green-400: #64E33A;
+  --fz-color-green-500: #42BA1A;
+  --fz-color-green-600: #369815;
+  --fz-color-green-700: #2B7911;
+  --fz-color-green-800: #215E0D;
+  --fz-color-green-900: #184309;
+  --fz-color-green-950: #0E2806;
+  --fz-color-chart-1: #42BA1A;
+  --fz-color-chart-2: #22B8CF;
+  --fz-color-chart-3: #C2D918;
+  --fz-color-chart-4: #F5A524;
+  --fz-color-chart-5: #8B7CF6;
+  --fz-color-chart-6: #8A8F89;
+  --fz-radius-xs: 6px;
+  --fz-radius-sm: 10px;
+  --fz-radius-md: 14px;
+  --fz-radius-lg: 20px;
+  --fz-radius-xl: 28px;
+  --fz-radius-full: 9999px;
+  --fz-space-1: 4px;
+  --fz-space-2: 8px;
+  --fz-space-3: 12px;
+  --fz-space-4: 16px;
+  --fz-space-5: 20px;
+  --fz-space-6: 24px;
+  --fz-space-7: 32px;
+  --fz-space-8: 40px;
+  --fz-space-9: 56px;
+  --fz-space-10: 80px;
+  --fz-space-11: 120px;
+  --fz-glass-blur: 22px;
+  --fz-glass-saturate: 1.7;
+  --fz-button-primary-fill: linear-gradient(180deg, #55CF2B 0%, #42BA1A 52%, #3AA817 100%);
+  --fz-button-primary-highlight: inset 0px 1px 0px 0px rgba(255,255,255,0.4), inset 0px -2px 0px 0px rgba(0,0,0,0.16);
+  --fz-button-primary-glow: 0px 8px 22px -8px rgba(66,186,26,0.65);
+  --fz-button-primary-text: #121212;
+  --fz-button-height-md: 48px;
+  --fz-button-height-sm: 36px;
+  --fz-motion-duration-fast: 120ms;
+  --fz-motion-duration-base: 160ms;
+  --fz-motion-duration-slow: 200ms;
+  --fz-motion-easing-standard: cubic-bezier(0.25, 0.1, 0.25, 1);
+  --fz-font-family-heading: "Russo One", system-ui, sans-serif;
+  --fz-font-family-body: Inter, system-ui, sans-serif;
+  --fz-font-family-mono: "JetBrains Mono", ui-monospace, monospace;
+  --fz-font-weight-regular: 400;
+  --fz-font-weight-medium: 500;
+  --fz-font-weight-semibold: 600;
+  --fz-font-weight-bold: 700;
+}
+:root, [data-theme="dark"] {
+  --fz-bg: #121212;
+  --fz-bg-2: #0D0E0D;
+  --fz-surface-1: #181A18;
+  --fz-surface-2: #1F221F;
+  --fz-surface-3: #282C28;
+  --fz-surface-4: #323631;
+  --fz-line: rgba(255,255,255,0.08);
+  --fz-fg: #FFFFFF;
+  --fz-fg-2: #A3A9A2;
+  --fz-fg-3: #6C726B;
+  --fz-accent-text: #64E33A;
+  --fz-accent-fill: #42BA1A;
+  --fz-on-accent: #121212;
+  --fz-success: #42BA1A;
+  --fz-info: #22B8CF;
+  --fz-warning: #F5A524;
+  --fz-error: #F04438;
+  --fz-new: #C2D918;
+  --fz-focus-ring: #C2D918;
+  --fz-glass: rgba(34,37,34,0.58);
+  --fz-glass-edge: inset 0px 0px 0px 1px rgba(255,255,255,0.13);
+  --fz-elevation-e0: none;
+  --fz-elevation-e1: 0px 1px 2px 0px rgba(0,0,0,0.45);
+  --fz-elevation-e2: 0px 6px 16px -4px rgba(0,0,0,0.5), 0px 1px 2px 0px rgba(0,0,0,0.35);
+  --fz-elevation-e3: 0px 16px 36px -10px rgba(0,0,0,0.6), 0px 3px 8px 0px rgba(0,0,0,0.35);
+  --fz-elevation-e4: 0px 30px 70px -16px rgba(0,0,0,0.7), 0px 6px 14px 0px rgba(0,0,0,0.35);
+  --fz-elevation-highlight: inset 0px 1px 0px 0px rgba(255,255,255,0.06);
+}
+[data-theme="light"] {
+  --fz-bg: #F3F5F2;
+  --fz-bg-2: #E9ECE7;
+  --fz-surface-1: #FFFFFF;
+  --fz-surface-2: #F6F8F5;
+  --fz-surface-3: #ECEFEA;
+  --fz-surface-4: #E1E5DF;
+  --fz-line: rgba(18,18,18,0.09);
+  --fz-fg: #121212;
+  --fz-fg-2: #5E635D;
+  --fz-fg-3: #8A8F89;
+  --fz-accent-text: #2B7911;
+  --fz-accent-fill: #42BA1A;
+  --fz-on-accent: #121212;
+  --fz-success: #42BA1A;
+  --fz-info: #0E7490;
+  --fz-warning: #B54708;
+  --fz-error: #B42318;
+  --fz-new: #C2D918;
+  --fz-focus-ring: #C2D918;
+  --fz-glass: rgba(255,255,255,0.62);
+  --fz-glass-edge: inset 0px 0px 0px 1px rgba(255,255,255,0.85);
+  --fz-elevation-e0: none;
+  --fz-elevation-e1: 0px 1px 2px 0px rgba(20,32,18,0.08);
+  --fz-elevation-e2: 0px 6px 16px -4px rgba(20,32,18,0.12), 0px 1px 2px 0px rgba(20,32,18,0.08);
+  --fz-elevation-e3: 0px 16px 36px -10px rgba(20,32,18,0.18), 0px 3px 8px 0px rgba(20,32,18,0.08);
+  --fz-elevation-e4: 0px 30px 70px -16px rgba(20,32,18,0.25), 0px 6px 14px 0px rgba(20,32,18,0.08);
+  --fz-elevation-highlight: inset 0px 0px 0px 0px rgba(0,0,0,0);
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    --fz-bg: #F3F5F2;
+    --fz-bg-2: #E9ECE7;
+    --fz-surface-1: #FFFFFF;
+    --fz-surface-2: #F6F8F5;
+    --fz-surface-3: #ECEFEA;
+    --fz-surface-4: #E1E5DF;
+    --fz-line: rgba(18,18,18,0.09);
+    --fz-fg: #121212;
+    --fz-fg-2: #5E635D;
+    --fz-fg-3: #8A8F89;
+    --fz-accent-text: #2B7911;
+    --fz-accent-fill: #42BA1A;
+    --fz-on-accent: #121212;
+    --fz-success: #42BA1A;
+    --fz-info: #0E7490;
+    --fz-warning: #B54708;
+    --fz-error: #B42318;
+    --fz-new: #C2D918;
+    --fz-focus-ring: #C2D918;
+    --fz-glass: rgba(255,255,255,0.62);
+    --fz-glass-edge: inset 0px 0px 0px 1px rgba(255,255,255,0.85);
+    --fz-elevation-e0: none;
+    --fz-elevation-e1: 0px 1px 2px 0px rgba(20,32,18,0.08);
+    --fz-elevation-e2: 0px 6px 16px -4px rgba(20,32,18,0.12), 0px 1px 2px 0px rgba(20,32,18,0.08);
+    --fz-elevation-e3: 0px 16px 36px -10px rgba(20,32,18,0.18), 0px 3px 8px 0px rgba(20,32,18,0.08);
+    --fz-elevation-e4: 0px 30px 70px -16px rgba(20,32,18,0.25), 0px 6px 14px 0px rgba(20,32,18,0.08);
+    --fz-elevation-highlight: inset 0px 0px 0px 0px rgba(0,0,0,0);
+  }
+}
+/* Плотный режим: стекло заменяется поверхностью. */
+@media (prefers-reduced-transparency: reduce) {
+  :root { --fz-glass: var(--fz-surface-1); --fz-glass-blur: 0px; }
+}
+[data-density="solid"] {
+  --fz-glass: var(--fz-surface-1);
+  --fz-glass-blur: 0px;
+}
