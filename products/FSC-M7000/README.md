@@ -6,9 +6,9 @@ FSC-M7000
 
 ## Каталожные изображения
 
-[Маска в три четверти](../../media/products/FSC-M7000/photos/helmet-three-quarter.png) · [Маска и оголовье изнутри](../../media/products/FSC-M7000/photos/helmet-inside.png) · [Светофильтр изнутри](../../media/products/FSC-M7000/filters/filter-inside.png)
+[Маска в три четверти](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-three-quarter.png) · [Маска и оголовье изнутри](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-inside.png) · [Светофильтр изнутри](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/filter-inside.png)
 
-<a href="../../media/products/FSC-M7000/photos/helmet-three-quarter.png"><img src="../../media/products/FSC-M7000/photos/helmet-three-quarter.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-M7000/photos/helmet-inside.png"><img src="../../media/products/FSC-M7000/photos/helmet-inside.png" width="190" alt="Маска и оголовье изнутри"></a> <a href="../../media/products/FSC-M7000/filters/filter-inside.png"><img src="../../media/products/FSC-M7000/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
+<a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-three-quarter.png"><img src="../../media/previews/products/FSC-M7000/photos/helmet-three-quarter.webp" width="190" alt="Маска в три четверти"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-inside.png"><img src="../../media/previews/products/FSC-M7000/photos/helmet-inside.webp" width="190" alt="Маска и оголовье изнутри"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/filter-inside.png"><img src="../../media/previews/products/FSC-M7000/filters/filter-inside.webp" width="190" alt="Светофильтр изнутри"></a>
 
 [Открыть в визуальном каталоге](../catalog/index.html#FSC-M7000)
 
@@ -16,11 +16,11 @@ FSC-M7000
 
 Смотровое окно 108 × 82 мм.
 
-[Скачать PNG, 2000 × 1600](../../media/products/FSC-M7000/filters/filter-inside.png) · [Макет внутренней стороны](../../media/products/filter-layouts/program_mask_7000.pdf)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/filter-inside.png) · [Макет внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/filter-layouts/program-mask-7000-6e9d9c62c9ce.pdf)
 
 ## Материалы производителя
 
-[Оголовье спереди](../../media/shared/headgear-front-62f643dab96f.png) · [Оголовье · B](../../media/shared/headgear-angle-b-841ea4bf3a21.png) · [Детали крепления](../../media/shared/headgear-exploded-212859b84047.png) · [Оголовье сзади · A](../../media/shared/headgear-rear-a-5ddab9e0963a.png) · [Оголовье сзади · B](../../media/shared/headgear-rear-b-3ec8bc03f6a8.png) · [Узел крепления · A](../../media/shared/headgear-detail-a-af492dfd2f3c.png) · [Узел крепления · B](../../media/shared/headgear-detail-b-0731b7d67a66.png) · [Вид в три четверти](../../media/products/FSC-M7000/photos/helmet-three-quarter.png) · [Вид сбоку](../../media/products/FSC-M7000/photos/helmet-side.png) · [Маска с внутренней стороны](../../media/products/FSC-M7000/photos/helmet-inside.png) · [Вид спереди](../../media/products/FSC-M7000/photos/helmet-front.png)
+[Оголовье спереди](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-front-62f643dab96f.png) · [Оголовье · B](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-angle-b-841ea4bf3a21.png) · [Детали крепления](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-exploded-212859b84047.png) · [Оголовье сзади · A](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-rear-a-5ddab9e0963a.png) · [Оголовье сзади · B](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-rear-b-3ec8bc03f6a8.png) · [Узел крепления · A](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-detail-a-af492dfd2f3c.png) · [Узел крепления · B](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-detail-b-0731b7d67a66.png) · [Вид в три четверти](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-three-quarter.png) · [Вид сбоку](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-side.png) · [Маска с внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-inside.png) · [Вид спереди](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-front.png)
 
 ## Характеристики
 

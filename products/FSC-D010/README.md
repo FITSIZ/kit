@@ -6,9 +6,9 @@ FSC-D010
 
 ## Каталожные изображения
 
-[Маска в три четверти](../../media/shared/helmet-three-quarter-4c581b21134b.png) · [Маска и оголовье изнутри](../../media/shared/helmet-inside-4b41c44128be.png) · [Светофильтр изнутри](../../media/shared/filter-inside-0322fafb462d.png)
+[Маска в три четверти](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png) · [Маска и оголовье изнутри](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png) · [Светофильтр изнутри](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/filter-inside-0322fafb462d.png)
 
-<a href="../../media/shared/helmet-three-quarter-4c581b21134b.png"><img src="../../media/shared/helmet-three-quarter-4c581b21134b.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/shared/helmet-inside-4b41c44128be.png"><img src="../../media/shared/helmet-inside-4b41c44128be.png" width="190" alt="Маска и оголовье изнутри"></a> <a href="../../media/shared/filter-inside-0322fafb462d.png"><img src="../../media/shared/filter-inside-0322fafb462d.png" width="190" alt="Светофильтр изнутри"></a>
+<a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png"><img src="../../media/previews/shared/helmet-three-quarter-4c581b21134b.webp" width="190" alt="Маска в три четверти"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png"><img src="../../media/previews/shared/helmet-inside-4b41c44128be.webp" width="190" alt="Маска и оголовье изнутри"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/filter-inside-0322fafb462d.png"><img src="../../media/previews/shared/filter-inside-0322fafb462d.webp" width="190" alt="Светофильтр изнутри"></a>
 
 [Открыть в визуальном каталоге](../catalog/index.html#FSC-D010)
 
@@ -16,11 +16,11 @@ FSC-D010
 
 Смотровое окно 110 × 90 мм. Каталожная иллюстрация по общей подборке чёрных минеральных пластин. Обозначение DIN соответствует исполнению маски.
 
-[Скачать PNG, 2000 × 1600](../../media/shared/filter-inside-0322fafb462d.png) · [Присланный референс](../../media/products/filter-layouts/mineral-din-9-10-11.png)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/filter-inside-0322fafb462d.png) · [Присланный референс](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/filter-layouts/mineral-din-9-10-11.png)
 
 ## Материалы производителя
 
-[Оголовье · A](../../media/shared/headgear-angle-a-ec0b4462355c.png) · [Оголовье · B](../../media/shared/headgear-angle-b-dc59381ef9c5.png) · [Оголовье спереди](../../media/shared/headgear-front-f00f4a71d477.png) · [Детали крепления, первый вид](../../media/shared/headgear-exploded-a-bef73d562cb1.png) · [Детали крепления, второй вид](../../media/shared/headgear-exploded-b-05b4467c1b75.png) · [Вид сбоку](../../media/shared/helmet-side-d14686f07b8e.png) · [Маска с внутренней стороны](../../media/shared/helmet-inside-4b41c44128be.png) · [Вид в три четверти](../../media/shared/helmet-three-quarter-4c581b21134b.png) · [Вид спереди](../../media/shared/helmet-front-c9e57218eede.png)
+[Оголовье · A](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-angle-a-ec0b4462355c.png) · [Оголовье · B](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-angle-b-dc59381ef9c5.png) · [Оголовье спереди](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-front-f00f4a71d477.png) · [Детали крепления, первый вид](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-exploded-a-bef73d562cb1.png) · [Детали крепления, второй вид](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-exploded-b-05b4467c1b75.png) · [Вид сбоку](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-side-d14686f07b8e.png) · [Маска с внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png) · [Вид в три четверти](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png) · [Вид спереди](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-front-c9e57218eede.png)
 
 ## Характеристики
 

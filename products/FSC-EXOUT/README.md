@@ -4,9 +4,9 @@
 
 ## Каталожные изображения
 
-[Размер 133 × 113 мм](../../media/products/FSC-EXOUT/gallery/plate.png)
+[Размер 133 × 113 мм](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-exout/plate.png)
 
-<a href="../../media/products/FSC-EXOUT/gallery/plate.png"><img src="../../media/products/FSC-EXOUT/gallery/plate.png" width="190" alt="Размер 133 × 113 мм"></a>
+<a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-exout/plate.png"><img src="../../media/previews/products/FSC-EXOUT/gallery/plate.webp" width="190" alt="Размер 133 × 113 мм"></a>
 
 Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.
 
@@ -27,7 +27,7 @@
 
 ## Исходные изображения
 
-[Защитные стёкла, общее фото](../../media/shared/protective-plates-a6f376e9a13d.png)
+[Защитные стёкла, общее фото](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/protective-plates-a6f376e9a13d.png)
 
 ## Что требует сверки
 

@@ -4,9 +4,9 @@
 
 ## Каталожные изображения
 
-[Наружное стекло](../../media/products/FSC-TEOUT/gallery/plate.png) · [Изгиб в двух ракурсах](../../media/products/FSC-TEOUT/gallery/profile.png)
+[Наружное стекло](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-teout/plate.png) · [Изгиб в двух ракурсах](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-teout/profile.png)
 
-<a href="../../media/products/FSC-TEOUT/gallery/plate.png"><img src="../../media/products/FSC-TEOUT/gallery/plate.png" width="190" alt="Наружное стекло"></a> <a href="../../media/products/FSC-TEOUT/gallery/profile.png"><img src="../../media/products/FSC-TEOUT/gallery/profile.png" width="190" alt="Изгиб в двух ракурсах"></a>
+<a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-teout/plate.png"><img src="../../media/previews/products/FSC-TEOUT/gallery/plate.webp" width="190" alt="Наружное стекло"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-teout/profile.png"><img src="../../media/previews/products/FSC-TEOUT/gallery/profile.webp" width="190" alt="Изгиб в двух ракурсах"></a>
 
 Форма воспроизведена по исходному изображению этой модели. Размер в таблице не указан.
 
@@ -27,7 +27,7 @@
 
 ## Исходные изображения
 
-[Наружные защитные стёкла](../../media/shared/outer-plates-33c8481392d2.png) · [Наружное защитное стекло](../../media/shared/outer-plate-b3097e3275bb.png)
+[Наружные защитные стёкла](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/outer-plates-33c8481392d2.png) · [Наружное защитное стекло](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/outer-plate-b3097e3275bb.png)
 
 Источник — внутренняя таблица FITSIZ 2026. Лист «Расходные материалы», строка 5.
 

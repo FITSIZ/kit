@@ -51,8 +51,8 @@ html,body{margin:0;width:${size}px;height:${size}px;overflow:hidden}
 }
 
 const jobs = [
-  ['og/og-dark-aurora-1200x630.png', 1200, 630, og({ bg: AURORA_DARK, color: '#fff', logo: LOGO_DARK, h: 'Видишь лучше. Варишь точнее.', s: 'fitsiz.ru', mask: url('media/shared/helmet-side-daf0c62daa21.png') })],
-  ['og/og-light-aurora-1200x630.png', 1200, 630, og({ bg: AURORA_LIGHT, color: '#121212', logo: LOGO_LIGHT, h: 'Маски-хамелеоны FITSIZ', s: 'Каталог для дилеров', mask: url('media/shared/helmet-three-quarter-74cb9e02cc5f.png') })],
+  ['og/og-dark-aurora-1200x630.png', 1200, 630, og({ bg: AURORA_DARK, color: '#fff', logo: LOGO_DARK, h: 'Видишь лучше. Варишь точнее.', s: 'fitsiz.ru', mask: url('media/previews/shared/helmet-side-daf0c62daa21.webp') })],
+  ['og/og-light-aurora-1200x630.png', 1200, 630, og({ bg: AURORA_LIGHT, color: '#121212', logo: LOGO_LIGHT, h: 'Маски-хамелеоны FITSIZ', s: 'Каталог для дилеров', mask: url('media/previews/shared/helmet-three-quarter-74cb9e02cc5f.webp') })],
   ['og/og-app-uv-1200x630.png', 1200, 630, og({ bg: UV, color: '#fff', logo: LOGO_DARK, h: 'FITSIZ.APP', s: 'Настрой маску с телефона', pill: 'Android · RuStore' })],
 ];
 for (const s of [400, 800, 1080]) {

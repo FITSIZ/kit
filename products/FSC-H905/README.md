@@ -6,9 +6,9 @@ FSC-H905
 
 ## Каталожные изображения
 
-[Маска в три четверти](../../media/shared/helmet-three-quarter-7793f80f5bb9.png) · [Маска и оголовье изнутри](../../media/shared/helmet-inside-56f2f0005afe.png) · [Светофильтр изнутри](../../media/products/FSC-H905/filters/filter-inside.png)
+[Маска в три четверти](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png) · [Маска и оголовье изнутри](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-56f2f0005afe.png) · [Светофильтр изнутри](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-hyper-pro/filter-inside.png)
 
-<a href="../../media/shared/helmet-three-quarter-7793f80f5bb9.png"><img src="../../media/shared/helmet-three-quarter-7793f80f5bb9.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/shared/helmet-inside-56f2f0005afe.png"><img src="../../media/shared/helmet-inside-56f2f0005afe.png" width="190" alt="Маска и оголовье изнутри"></a> <a href="../../media/products/FSC-H905/filters/filter-inside.png"><img src="../../media/products/FSC-H905/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
+<a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png"><img src="../../media/previews/shared/helmet-three-quarter-7793f80f5bb9.webp" width="190" alt="Маска в три четверти"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-56f2f0005afe.png"><img src="../../media/previews/shared/helmet-inside-56f2f0005afe.webp" width="190" alt="Маска и оголовье изнутри"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-hyper-pro/filter-inside.png"><img src="../../media/previews/products/FSC-H905/filters/filter-inside.webp" width="190" alt="Светофильтр изнутри"></a>
 
 [Открыть в визуальном каталоге](../catalog/index.html#FSC-H905)
 
@@ -16,11 +16,11 @@ FSC-H905
 
 Смотровое окно 110 × 80 мм. На панели нанесена маркировка **АСФ HD HYPER PRO**. Надпись подтвердил Рустам. Форма панели и расположение органов управления воспроизведены по предоставленному образцу.
 
-[Скачать PNG, 2000 × 1600](../../media/products/FSC-H905/filters/filter-inside.png) · [Исходное изображение образца](../../media/products/filter-layouts/asf-905.png)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-hyper-pro/filter-inside.png) · [Исходное изображение образца](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/filter-layouts/asf-905.png)
 
 ## Материалы производителя
 
-[Оголовье · A](../../media/shared/headgear-angle-a-ec0b4462355c.png) · [Оголовье · B](../../media/shared/headgear-angle-b-dc59381ef9c5.png) · [Оголовье спереди](../../media/shared/headgear-front-f00f4a71d477.png) · [Детали крепления, первый вид](../../media/shared/headgear-exploded-a-bef73d562cb1.png) · [Детали крепления, второй вид](../../media/shared/headgear-exploded-b-05b4467c1b75.png) · [Вид сбоку](../../media/shared/helmet-side-daf0c62daa21.png) · [Маска с внутренней стороны](../../media/shared/helmet-inside-56f2f0005afe.png) · [Вид в три четверти](../../media/shared/helmet-three-quarter-7793f80f5bb9.png) · [Вид спереди](../../media/shared/helmet-front-132f2764076b.png)
+[Оголовье · A](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-angle-a-ec0b4462355c.png) · [Оголовье · B](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-angle-b-dc59381ef9c5.png) · [Оголовье спереди](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-front-f00f4a71d477.png) · [Детали крепления, первый вид](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-exploded-a-bef73d562cb1.png) · [Детали крепления, второй вид](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-exploded-b-05b4467c1b75.png) · [Вид сбоку](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-side-daf0c62daa21.png) · [Маска с внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-56f2f0005afe.png) · [Вид в три четверти](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png) · [Вид спереди](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-front-132f2764076b.png)
 
 ## Характеристики
 

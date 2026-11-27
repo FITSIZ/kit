@@ -6,9 +6,9 @@ FSC-FD010
 
 ## Каталожные изображения
 
-[Маска в три четверти](../../media/products/FSC-FD010/photos/angle.png) · [Поднятая рамка](../../media/products/FSC-FD010/photos/flip-open-angle.jpg) · [Светофильтр изнутри](../../media/shared/filter-inside-0322fafb462d.png)
+[Маска в три четверти](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/angle.png) · [Поднятая рамка](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/flip-open-angle.jpg) · [Светофильтр изнутри](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/filter-inside-0322fafb462d.png)
 
-<a href="../../media/products/FSC-FD010/photos/angle.png"><img src="../../media/products/FSC-FD010/photos/angle.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-FD010/photos/flip-open-angle.jpg"><img src="../../media/products/FSC-FD010/photos/flip-open-angle.jpg" width="190" alt="Поднятая рамка"></a> <a href="../../media/shared/filter-inside-0322fafb462d.png"><img src="../../media/shared/filter-inside-0322fafb462d.png" width="190" alt="Светофильтр изнутри"></a>
+<a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/angle.png"><img src="../../media/previews/products/FSC-FD010/photos/angle.webp" width="190" alt="Маска в три четверти"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/flip-open-angle.jpg"><img src="../../media/previews/products/FSC-FD010/photos/flip-open-angle.webp" width="190" alt="Поднятая рамка"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/filter-inside-0322fafb462d.png"><img src="../../media/previews/shared/filter-inside-0322fafb462d.webp" width="190" alt="Светофильтр изнутри"></a>
 
 [Открыть в визуальном каталоге](../catalog/index.html#FSC-FD010)
 
@@ -16,13 +16,13 @@ FSC-FD010
 
 Смотровое окно 110 × 90 мм. Каталожная иллюстрация по общей подборке чёрных минеральных пластин. Обозначение DIN соответствует исполнению маски.
 
-[Скачать PNG, 2000 × 1600](../../media/shared/filter-inside-0322fafb462d.png) · [Присланный референс](../../media/products/filter-layouts/mineral-din-9-10-11.png)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/filter-inside-0322fafb462d.png) · [Присланный референс](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/filter-layouts/mineral-din-9-10-11.png)
 
 ## Материалы корпуса
 
 Боковые регулировочные ручки чёрные. На корпусе размещён только белый логотип FITSIZ. Виды подготовлены по присланным образцам. Место нанесения и масштаб логотипа показаны ориентировочно.
 
-[Поднятая рамка, вид сбоку](../../media/products/FSC-FD010/photos/flip-open-angle.jpg) · [Вид в три четверти](../../media/products/FSC-FD010/photos/angle.png) · [Вид спереди](../../media/products/FSC-FD010/photos/front.png) · [Поднятая рамка крупным планом](../../media/products/FSC-FD010/photos/flip-detail.png) · [Вид изнутри](../../media/products/FSC-FD010/photos/inside.png) · [Поднятая рамка, вид спереди](../../media/products/FSC-FD010/photos/flip-open-front.png)
+[Поднятая рамка, вид сбоку](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/flip-open-angle.jpg) · [Вид в три четверти](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/angle.png) · [Вид спереди](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/front.png) · [Поднятая рамка крупным планом](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/flip-detail.png) · [Вид изнутри](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/inside.png) · [Поднятая рамка, вид спереди](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/flip-open-front.png)
 
 ## Характеристики
 

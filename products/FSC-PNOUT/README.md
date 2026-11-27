@@ -4,9 +4,9 @@
 
 ## Каталожные изображения
 
-[Наружное стекло](../../media/products/FSC-PNOUT/gallery/plate.png) · [Боковой профиль](../../media/products/FSC-PNOUT/gallery/profile.png)
+[Наружное стекло](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-pnout/plate.png) · [Боковой профиль](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-pnout/profile.png)
 
-<a href="../../media/products/FSC-PNOUT/gallery/plate.png"><img src="../../media/products/FSC-PNOUT/gallery/plate.png" width="190" alt="Наружное стекло"></a> <a href="../../media/products/FSC-PNOUT/gallery/profile.png"><img src="../../media/products/FSC-PNOUT/gallery/profile.png" width="190" alt="Боковой профиль"></a>
+<a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-pnout/plate.png"><img src="../../media/previews/products/FSC-PNOUT/gallery/plate.webp" width="190" alt="Наружное стекло"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-pnout/profile.png"><img src="../../media/previews/products/FSC-PNOUT/gallery/profile.webp" width="190" alt="Боковой профиль"></a>
 
 Форма воспроизведена по исходному изображению этой модели. Размер в таблице не указан.
 
@@ -27,7 +27,7 @@
 
 ## Исходные изображения
 
-[Наружное стекло · A](../../media/shared/outer-plate-angle-a-8e850f02c88a.png) · [Наружное стекло · B](../../media/shared/outer-plate-angle-b-ea1cd7b2abd4.png) · [Наружные защитные стёкла](../../media/shared/outer-plates-9a1e894a7413.png)
+[Наружное стекло · A](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/outer-plate-angle-a-8e850f02c88a.png) · [Наружное стекло · B](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/outer-plate-angle-b-ea1cd7b2abd4.png) · [Наружные защитные стёкла](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/outer-plates-9a1e894a7413.png)
 
 Источник — внутренняя таблица FITSIZ 2026. Лист «Расходные материалы», строка 6.
 

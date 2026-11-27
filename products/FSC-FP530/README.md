@@ -6,9 +6,9 @@ FSC-FP530
 
 ## Каталожные изображения
 
-[Маска спереди](../../media/products/FSC-FP530/photos/front.png) · [Поднятая рамка](../../media/products/FSC-FP530/photos/flip-open-angle.png) · [Светофильтр изнутри](../../media/products/FSC-FP530/filters/filter-inside.png)
+[Маска спереди](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/front.png) · [Поднятая рамка](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/flip-open-angle.png) · [Светофильтр изнутри](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/filter-inside.png)
 
-<a href="../../media/products/FSC-FP530/photos/front.png"><img src="../../media/products/FSC-FP530/photos/front.png" width="190" alt="Маска спереди"></a> <a href="../../media/products/FSC-FP530/photos/flip-open-angle.png"><img src="../../media/products/FSC-FP530/photos/flip-open-angle.png" width="190" alt="Поднятая рамка"></a> <a href="../../media/products/FSC-FP530/filters/filter-inside.png"><img src="../../media/products/FSC-FP530/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
+<a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/front.png"><img src="../../media/previews/products/FSC-FP530/photos/front.webp" width="190" alt="Маска спереди"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/flip-open-angle.png"><img src="../../media/previews/products/FSC-FP530/photos/flip-open-angle.webp" width="190" alt="Поднятая рамка"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/filter-inside.png"><img src="../../media/previews/products/FSC-FP530/filters/filter-inside.webp" width="190" alt="Светофильтр изнутри"></a>
 
 [Открыть в визуальном каталоге](../catalog/index.html#FSC-FP530)
 
@@ -16,13 +16,13 @@ FSC-FP530
 
 Смотровое окно 96 × 39 мм.
 
-[Скачать PNG, 2000 × 1600](../../media/products/FSC-FP530/filters/filter-inside.png) · [Макет внутренней стороны](../../media/products/filter-layouts/flip-program-inside.pdf)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/filter-inside.png) · [Макет внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/filter-layouts/flip-program-inside.pdf)
 
 ## Материалы корпуса
 
 Боковые регулировочные ручки чёрные. На корпусе размещён только белый логотип FITSIZ. Виды подготовлены по присланным образцам. Место нанесения и масштаб логотипа показаны ориентировочно.
 
-[Поднятая рамка, вид сбоку](../../media/products/FSC-FP530/photos/flip-open-angle.png) · [Вид спереди](../../media/products/FSC-FP530/photos/front.png) · [Откидная рамка, пояснительная иллюстрация](../../media/products/FSC-FP530/photos/flip-mechanism.png)
+[Поднятая рамка, вид сбоку](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/flip-open-angle.png) · [Вид спереди](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/front.png) · [Откидная рамка, пояснительная иллюстрация](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/flip-mechanism.png)
 
 ## Характеристики
 

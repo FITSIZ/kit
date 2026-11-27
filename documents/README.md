@@ -4,4 +4,4 @@
 
 Макеты внутренних сторон светофильтров находятся в [media/products/filter-layouts](../media/products/filter-layouts/README.md).
 
-Служебное: [план хранения оригиналов в Timeweb](STORAGE-PLAN.md) (не выполнен, ожидает решения владельца).
+Служебное: [план хранения оригиналов в Timeweb](STORAGE-PLAN.md) (выполнен 27.11.2026).

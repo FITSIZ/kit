@@ -6,9 +6,9 @@ FSC-B101
 
 ## Каталожные изображения
 
-[Маска в три четверти](../../media/shared/helmet-three-quarter-duplicate-51057defcfd8.png) · [Светофильтр изнутри](../../media/products/FSC-B101/filters/filter-inside.png)
+[Маска в три четверти](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/helmet-three-quarter.png) · [Светофильтр изнутри](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/filter-inside.png)
 
-<a href="../../media/shared/helmet-three-quarter-duplicate-51057defcfd8.png"><img src="../../media/shared/helmet-three-quarter-duplicate-51057defcfd8.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-B101/filters/filter-inside.png"><img src="../../media/products/FSC-B101/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
+<a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/helmet-three-quarter.png"><img src="../../media/previews/shared/helmet-three-quarter-duplicate-51057defcfd8.webp" width="190" alt="Маска в три четверти"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/filter-inside.png"><img src="../../media/previews/products/FSC-B101/filters/filter-inside.webp" width="190" alt="Светофильтр изнутри"></a>
 
 [Открыть в визуальном каталоге](../catalog/index.html#FSC-B101)
 
@@ -16,11 +16,11 @@ FSC-B101
 
 Смотровое окно 94 × 30 мм. На панели нанесена маркировка **АСФ STARTER BASE**. Надпись подтвердил Рустам. Форма панели воспроизведена по предоставленному образцу.
 
-[Скачать PNG, 2000 × 1600](../../media/products/FSC-B101/filters/filter-inside.png) · [Исходное изображение образца](../../media/products/filter-layouts/asf-100e.png)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/filter-inside.png) · [Исходное изображение образца](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/filter-layouts/asf-100e.png)
 
 ## Материалы производителя
 
-[Оголовье · A](../../media/shared/headgear-angle-a-ec0b4462355c.png) · [Оголовье · B](../../media/shared/headgear-angle-b-dc59381ef9c5.png) · [Оголовье спереди](../../media/shared/headgear-front-f00f4a71d477.png) · [Детали крепления, первый вид](../../media/shared/headgear-exploded-a-bef73d562cb1.png) · [Детали крепления, второй вид](../../media/shared/headgear-exploded-b-05b4467c1b75.png) · [Вид в три четверти](../../media/shared/helmet-three-quarter-duplicate-51057defcfd8.png) · [Вид сбоку](../../media/products/FSC-B101/photos/helmet-side.png)
+[Оголовье · A](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-angle-a-ec0b4462355c.png) · [Оголовье · B](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-angle-b-dc59381ef9c5.png) · [Оголовье спереди](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-front-f00f4a71d477.png) · [Детали крепления, первый вид](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-exploded-a-bef73d562cb1.png) · [Детали крепления, второй вид](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-exploded-b-05b4467c1b75.png) · [Вид в три четверти](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/helmet-three-quarter.png) · [Вид сбоку](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/helmet-side.png)
 
 ## Характеристики
 

@@ -6,9 +6,9 @@ FSC-FB101
 
 ## Каталожные изображения
 
-[Маска в три четверти](../../media/products/FSC-FB101/photos/angle.png) · [Поднятая рамка](../../media/products/FSC-FB101/photos/flip-open-angle.png) · [Светофильтр изнутри](../../media/products/FSC-FB101/filters/filter-inside.png)
+[Маска в три четверти](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/angle.png) · [Поднятая рамка](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/flip-open-angle.png) · [Светофильтр изнутри](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/filter-inside.png)
 
-<a href="../../media/products/FSC-FB101/photos/angle.png"><img src="../../media/products/FSC-FB101/photos/angle.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-FB101/photos/flip-open-angle.png"><img src="../../media/products/FSC-FB101/photos/flip-open-angle.png" width="190" alt="Поднятая рамка"></a> <a href="../../media/products/FSC-FB101/filters/filter-inside.png"><img src="../../media/products/FSC-FB101/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
+<a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/angle.png"><img src="../../media/previews/products/FSC-FB101/photos/angle.webp" width="190" alt="Маска в три четверти"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/flip-open-angle.png"><img src="../../media/previews/products/FSC-FB101/photos/flip-open-angle.webp" width="190" alt="Поднятая рамка"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/filter-inside.png"><img src="../../media/previews/products/FSC-FB101/filters/filter-inside.webp" width="190" alt="Светофильтр изнутри"></a>
 
 [Открыть в визуальном каталоге](../catalog/index.html#FSC-FB101)
 
@@ -16,13 +16,13 @@ FSC-FB101
 
 Смотровое окно 94 × 30 мм.
 
-[Скачать PNG, 2000 × 1600](../../media/products/FSC-FB101/filters/filter-inside.png) · [Макет внутренней стороны](../../media/products/filter-layouts/FLIP%20BASE%20%28100E%29.pdf)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/filter-inside.png) · [Макет внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/filter-layouts/flip-base-100e-0bb554f554a4.pdf)
 
 ## Материалы корпуса
 
 Боковые регулировочные ручки чёрные. На корпусе размещён только белый логотип FITSIZ. Виды подготовлены по присланным образцам. Место нанесения и масштаб логотипа показаны ориентировочно.
 
-[Поднятая рамка крупным планом](../../media/products/FSC-FB101/photos/flip-detail.png) · [Вид в три четверти](../../media/products/FSC-FB101/photos/angle.png) · [Поднятая рамка, вид спереди](../../media/products/FSC-FB101/photos/flip-open-front.png) · [Поднятая рамка, вид сбоку](../../media/products/FSC-FB101/photos/flip-open-angle.png) · [Вид изнутри](../../media/products/FSC-FB101/photos/inside.png) · [Вид спереди](../../media/products/FSC-FB101/photos/front.png)
+[Поднятая рамка крупным планом](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/flip-detail.png) · [Вид в три четверти](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/angle.png) · [Поднятая рамка, вид спереди](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/flip-open-front.png) · [Поднятая рамка, вид сбоку](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/flip-open-angle.png) · [Вид изнутри](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/inside.png) · [Вид спереди](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/front.png)
 
 ## Характеристики
 

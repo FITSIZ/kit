@@ -4,9 +4,9 @@
 
 ## Каталожные изображения
 
-[Крепление на каске](../../media/products/FSC-H1/gallery/installed.png)
+[Крепление на каске](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-h1/installed.png)
 
-<a href="../../media/products/FSC-H1/gallery/installed.png"><img src="../../media/products/FSC-H1/gallery/installed.png" width="190" alt="Крепление на каске"></a>
+<a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-h1/installed.png"><img src="../../media/previews/products/FSC-H1/gallery/installed.webp" width="190" alt="Крепление на каске"></a>
 
 На изображении показано крепление, установленное на каске. Артикул FSC-H1 относится к креплению.
 
@@ -27,7 +27,7 @@
 
 ## Исходные изображения
 
-[Крепление показано на каске](../../media/products/FSC-H1/photos/helmet-adapter.png)
+[Крепление показано на каске](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-h1/helmet-adapter.png)
 
 ## Что требует сверки
 

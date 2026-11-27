@@ -16,7 +16,7 @@
       "product_json": "products/FSC-D009/product.json",
       "readme": "products/FSC-D009/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png",
-      "media": "media/products/FSC-D009/"
+      "media": "media/previews/products/FSC-D009/"
     },
     {
       "sku": "FSC-D010",
@@ -38,7 +38,7 @@
       "product_json": "products/FSC-D011/product.json",
       "readme": "products/FSC-D011/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png",
-      "media": "media/products/FSC-D011/"
+      "media": "media/previews/products/FSC-D011/"
     },
     {
       "sku": "FSC-FD010",
@@ -49,7 +49,7 @@
       "product_json": "products/FSC-FD010/product.json",
       "readme": "products/FSC-FD010/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/angle.png",
-      "media": "media/products/FSC-FD010/"
+      "media": "media/previews/products/FSC-FD010/"
     },
     {
       "sku": "FSC-B101",
@@ -60,7 +60,7 @@
       "product_json": "products/FSC-B101/product.json",
       "readme": "products/FSC-B101/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/helmet-three-quarter.png",
-      "media": "media/products/FSC-B101/"
+      "media": "media/previews/products/FSC-B101/"
     },
     {
       "sku": "FSC-FB101",
@@ -71,7 +71,7 @@
       "product_json": "products/FSC-FB101/product.json",
       "readme": "products/FSC-FB101/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/angle.png",
-      "media": "media/products/FSC-FB101/"
+      "media": "media/previews/products/FSC-FB101/"
     },
     {
       "sku": "FSC-S100",
@@ -82,7 +82,7 @@
       "product_json": "products/FSC-S100/product.json",
       "readme": "products/FSC-S100/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static/helmet-three-quarter.png",
-      "media": "media/products/FSC-S100/"
+      "media": "media/previews/products/FSC-S100/"
     },
     {
       "sku": "FSC-S400",
@@ -93,7 +93,7 @@
       "product_json": "products/FSC-S400/product.json",
       "readme": "products/FSC-S400/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-74cb9e02cc5f.png",
-      "media": "media/products/FSC-S400/"
+      "media": "media/previews/products/FSC-S400/"
     },
     {
       "sku": "FSC-C777",
@@ -106,7 +106,7 @@
       "product_json": "products/FSC-C777/product.json",
       "readme": "products/FSC-C777/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-74cb9e02cc5f.png",
-      "media": "media/products/FSC-C777/"
+      "media": "media/previews/products/FSC-C777/"
     },
     {
       "sku": "FSC-C610",
@@ -119,7 +119,7 @@
       "product_json": "products/FSC-C610/product.json",
       "readme": "products/FSC-C610/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-a4c6b646f45b.png",
-      "media": "media/products/FSC-C610/"
+      "media": "media/previews/products/FSC-C610/"
     },
     {
       "sku": "FSC-A710",
@@ -130,7 +130,7 @@
       "product_json": "products/FSC-A710/product.json",
       "readme": "products/FSC-A710/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-1250d1aa8da4.png",
-      "media": "media/products/FSC-A710/"
+      "media": "media/previews/products/FSC-A710/"
     },
     {
       "sku": "FSC-FP530",
@@ -141,7 +141,7 @@
       "product_json": "products/FSC-FP530/product.json",
       "readme": "products/FSC-FP530/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/front.png",
-      "media": "media/products/FSC-FP530/"
+      "media": "media/previews/products/FSC-FP530/"
     },
     {
       "sku": "FSC-U810",
@@ -152,7 +152,7 @@
       "product_json": "products/FSC-U810/product.json",
       "readme": "products/FSC-U810/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png",
-      "media": "media/products/FSC-U810/"
+      "media": "media/previews/products/FSC-U810/"
     },
     {
       "sku": "FSC-H910",
@@ -163,7 +163,7 @@
       "product_json": "products/FSC-H910/product.json",
       "readme": "products/FSC-H910/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png",
-      "media": "media/products/FSC-H910/"
+      "media": "media/previews/products/FSC-H910/"
     },
     {
       "sku": "FSC-S505",
@@ -174,7 +174,7 @@
       "product_json": "products/FSC-S505/product.json",
       "readme": "products/FSC-S505/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-a4c6b646f45b.png",
-      "media": "media/products/FSC-S505/"
+      "media": "media/previews/products/FSC-S505/"
     },
     {
       "sku": "FSC-S605",
@@ -185,7 +185,7 @@
       "product_json": "products/FSC-S605/product.json",
       "readme": "products/FSC-S605/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-a4c6b646f45b.png",
-      "media": "media/products/FSC-S605/"
+      "media": "media/previews/products/FSC-S605/"
     },
     {
       "sku": "FSC-L615",
@@ -196,7 +196,7 @@
       "product_json": "products/FSC-L615/product.json",
       "readme": "products/FSC-L615/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-1250d1aa8da4.png",
-      "media": "media/products/FSC-L615/"
+      "media": "media/previews/products/FSC-L615/"
     },
     {
       "sku": "FSC-O705",
@@ -207,7 +207,7 @@
       "product_json": "products/FSC-O705/product.json",
       "readme": "products/FSC-O705/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-1250d1aa8da4.png",
-      "media": "media/products/FSC-O705/"
+      "media": "media/previews/products/FSC-O705/"
     },
     {
       "sku": "FSC-H905",
@@ -218,7 +218,7 @@
       "product_json": "products/FSC-H905/product.json",
       "readme": "products/FSC-H905/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png",
-      "media": "media/products/FSC-H905/"
+      "media": "media/previews/products/FSC-H905/"
     },
     {
       "sku": "FSC-M7000",
@@ -229,7 +229,7 @@
       "product_json": "products/FSC-M7000/product.json",
       "readme": "products/FSC-M7000/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-three-quarter.png",
-      "media": "media/products/FSC-M7000/"
+      "media": "media/previews/products/FSC-M7000/"
     },
     {
       "sku": "FSC-M8000",
@@ -240,7 +240,7 @@
       "product_json": "products/FSC-M8000/product.json",
       "readme": "products/FSC-M8000/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/helmet-three-quarter.png",
-      "media": "media/products/FSC-M8000/"
+      "media": "media/previews/products/FSC-M8000/"
     },
     {
       "sku": "FSC-ELOUT",
@@ -251,7 +251,7 @@
       "product_json": "products/FSC-ELOUT/product.json",
       "readme": "products/FSC-ELOUT/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-elout/plate.png",
-      "media": "media/products/FSC-ELOUT/"
+      "media": "media/previews/products/FSC-ELOUT/"
     },
     {
       "sku": "FSC-EXOUT",
@@ -262,7 +262,7 @@
       "product_json": "products/FSC-EXOUT/product.json",
       "readme": "products/FSC-EXOUT/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-exout/plate.png",
-      "media": "media/products/FSC-EXOUT/"
+      "media": "media/previews/products/FSC-EXOUT/"
     },
     {
       "sku": "FSC-TEOUT",
@@ -273,7 +273,7 @@
       "product_json": "products/FSC-TEOUT/product.json",
       "readme": "products/FSC-TEOUT/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-teout/plate.png",
-      "media": "media/products/FSC-TEOUT/"
+      "media": "media/previews/products/FSC-TEOUT/"
     },
     {
       "sku": "FSC-PNOUT",
@@ -284,7 +284,7 @@
       "product_json": "products/FSC-PNOUT/product.json",
       "readme": "products/FSC-PNOUT/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-pnout/plate.png",
-      "media": "media/products/FSC-PNOUT/"
+      "media": "media/previews/products/FSC-PNOUT/"
     },
     {
       "sku": "FSC-9642IN",
@@ -295,7 +295,7 @@
       "product_json": "products/FSC-9642IN/product.json",
       "readme": "products/FSC-9642IN/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-9642in/plate.png",
-      "media": "media/products/FSC-9642IN/"
+      "media": "media/previews/products/FSC-9642IN/"
     },
     {
       "sku": "FSC-9651IN",
@@ -306,7 +306,7 @@
       "product_json": "products/FSC-9651IN/product.json",
       "readme": "products/FSC-9651IN/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-9651in/plate.png",
-      "media": "media/products/FSC-9651IN/"
+      "media": "media/previews/products/FSC-9651IN/"
     },
     {
       "sku": "FSC-10355IN",
@@ -317,7 +317,7 @@
       "product_json": "products/FSC-10355IN/product.json",
       "readme": "products/FSC-10355IN/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10355in/plate.png",
-      "media": "media/products/FSC-10355IN/"
+      "media": "media/previews/products/FSC-10355IN/"
     },
     {
       "sku": "FSC-10665IN",
@@ -328,7 +328,7 @@
       "product_json": "products/FSC-10665IN/product.json",
       "readme": "products/FSC-10665IN/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10665in/plate.png",
-      "media": "media/products/FSC-10665IN/"
+      "media": "media/previews/products/FSC-10665IN/"
     },
     {
       "sku": "FSC-10685IN",
@@ -339,7 +339,7 @@
       "product_json": "products/FSC-10685IN/product.json",
       "readme": "products/FSC-10685IN/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10685in/plate.png",
-      "media": "media/products/FSC-10685IN/"
+      "media": "media/previews/products/FSC-10685IN/"
     },
     {
       "sku": "FSC-9443IN",
@@ -350,7 +350,7 @@
       "product_json": "products/FSC-9443IN/product.json",
       "readme": "products/FSC-9443IN/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-9443in/plate.png",
-      "media": "media/products/FSC-9443IN/"
+      "media": "media/previews/products/FSC-9443IN/"
     },
     {
       "sku": "FSC-10242IN",
@@ -361,7 +361,7 @@
       "product_json": "products/FSC-10242IN/product.json",
       "readme": "products/FSC-10242IN/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10242in/plate.png",
-      "media": "media/products/FSC-10242IN/"
+      "media": "media/previews/products/FSC-10242IN/"
     },
     {
       "sku": "FSC-10048IN",
@@ -372,7 +372,7 @@
       "product_json": "products/FSC-10048IN/product.json",
       "readme": "products/FSC-10048IN/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10048in/plate.png",
-      "media": "media/products/FSC-10048IN/"
+      "media": "media/previews/products/FSC-10048IN/"
     },
     {
       "sku": "FSC-10558IN",
@@ -383,7 +383,7 @@
       "product_json": "products/FSC-10558IN/product.json",
       "readme": "products/FSC-10558IN/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10558in/plate.png",
-      "media": "media/products/FSC-10558IN/"
+      "media": "media/previews/products/FSC-10558IN/"
     },
     {
       "sku": "FSC-11489IN",
@@ -394,7 +394,7 @@
       "product_json": "products/FSC-11489IN/product.json",
       "readme": "products/FSC-11489IN/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-11489in/plate.png",
-      "media": "media/products/FSC-11489IN/"
+      "media": "media/previews/products/FSC-11489IN/"
     },
     {
       "sku": "FSC-11084IN",
@@ -405,7 +405,7 @@
       "product_json": "products/FSC-11084IN/product.json",
       "readme": "products/FSC-11084IN/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-11084in/plate.png",
-      "media": "media/products/FSC-11084IN/"
+      "media": "media/previews/products/FSC-11084IN/"
     },
     {
       "sku": "FSC-E1",
@@ -416,7 +416,7 @@
       "product_json": "products/FSC-E1/product.json",
       "readme": "products/FSC-E1/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e1/headgear.png",
-      "media": "media/products/FSC-E1/"
+      "media": "media/previews/products/FSC-E1/"
     },
     {
       "sku": "FSC-E2",
@@ -427,7 +427,7 @@
       "product_json": "products/FSC-E2/product.json",
       "readme": "products/FSC-E2/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e2/headgear.png",
-      "media": "media/products/FSC-E2/"
+      "media": "media/previews/products/FSC-E2/"
     },
     {
       "sku": "FSC-H1",
@@ -438,8 +438,8 @@
       "product_json": "products/FSC-H1/product.json",
       "readme": "products/FSC-H1/README.md",
       "cover_url": "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-h1/installed.png",
-      "media": "media/products/FSC-H1/"
+      "media": "media/previews/products/FSC-H1/"
     }
   ],
-  "media_note": "Поле media — папка изображений только этой позиции. Изображения, общие для нескольких позиций, лежат в media/shared/; полный список путей — в product.json (gallery и связанные поля). null — у позиции нет своих файлов, все изображения общие."
+  "media_note": "Оригиналы изображений хранятся в Timeweb Cloud Storage: прямые ссылки — в product.json (gallery[].url и поля с адресами https://s3.twcstorage.ru/...). Поле media — папка лёгких WebP-превью (до 900 px) только этой позиции; превью общих для нескольких позиций фото — в media/previews/shared/. null — у позиции нет своих превью."
 }

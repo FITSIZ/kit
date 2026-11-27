@@ -27,7 +27,7 @@
 - [FITSIZ-catalog-2027.pdf](https://raw.githubusercontent.com/FITSIZ/kit/main/exports/FITSIZ-catalog-2027.pdf): PDF-каталог в стиле FITSIZ Design System 2027, по одной позиции на страницу
 - [products/catalog/index.html](https://raw.githubusercontent.com/FITSIZ/kit/main/products/catalog/index.html): визуальный каталог в стиле FITSIZ Design System 2027 (данные — JSON в элементе #data)
 - [products/REVIEW.md](https://raw.githubusercontent.com/FITSIZ/kit/main/products/REVIEW.md): неподтверждённые значения и расхождения источников
-- [media/README.md](https://raw.githubusercontent.com/FITSIZ/kit/main/media/README.md): оригиналы фото по артикулу в репозитории
+- [media/README.md](https://raw.githubusercontent.com/FITSIZ/kit/main/media/README.md): где оригиналы фото (Timeweb) и лёгкие превью в репозитории
 
 ## Дизайн-система FITSIZ Design System 2027
 

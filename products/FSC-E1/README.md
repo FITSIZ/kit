@@ -4,9 +4,9 @@
 
 ## Каталожные изображения
 
-[Общий вид](../../media/products/FSC-E1/gallery/headgear.png) · [Детали бокового крепления](../../media/products/FSC-E1/gallery/mount.png)
+[Общий вид](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e1/headgear.png) · [Детали бокового крепления](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e1/mount.png)
 
-<a href="../../media/products/FSC-E1/gallery/headgear.png"><img src="../../media/products/FSC-E1/gallery/headgear.png" width="190" alt="Общий вид"></a> <a href="../../media/products/FSC-E1/gallery/mount.png"><img src="../../media/products/FSC-E1/gallery/mount.png" width="190" alt="Детали бокового крепления"></a>
+<a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e1/headgear.png"><img src="../../media/previews/products/FSC-E1/gallery/headgear.webp" width="190" alt="Общий вид"></a> <a href="https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e1/mount.png"><img src="../../media/previews/products/FSC-E1/gallery/mount.webp" width="190" alt="Детали бокового крепления"></a>
 
 Объёмные виды подготовлены на основе исходных изображений крепления.
 
@@ -27,7 +27,7 @@
 
 ## Исходные изображения
 
-[Оголовье · A](../../media/shared/headgear-angle-a-ec0b4462355c.png) · [Оголовье · B](../../media/shared/headgear-angle-b-dc59381ef9c5.png) · [Оголовье спереди](../../media/shared/headgear-front-f00f4a71d477.png) · [Детали крепления, первый вид](../../media/shared/headgear-exploded-a-bef73d562cb1.png) · [Детали крепления, второй вид](../../media/shared/headgear-exploded-b-05b4467c1b75.png)
+[Оголовье · A](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-angle-a-ec0b4462355c.png) · [Оголовье · B](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-angle-b-dc59381ef9c5.png) · [Оголовье спереди](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-front-f00f4a71d477.png) · [Детали крепления, первый вид](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-exploded-a-bef73d562cb1.png) · [Детали крепления, второй вид](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/headgear-exploded-b-05b4467c1b75.png)
 
 ## Что требует сверки
 
