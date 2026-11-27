@@ -10,7 +10,7 @@ FSC-FP530
 
 <a href="../../media/products/FSC-FP530/photos/front.png"><img src="../../media/products/FSC-FP530/photos/front.png" width="190" alt="Маска спереди"></a> <a href="../../media/products/FSC-FP530/photos/flip-open-angle.png"><img src="../../media/products/FSC-FP530/photos/flip-open-angle.png" width="190" alt="Поднятая рамка"></a> <a href="../../media/products/FSC-FP530/filters/filter-inside.png"><img src="../../media/products/FSC-FP530/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
 
-[Открыть в визуальном каталоге](../index.html#flip-program)
+[Открыть в визуальном каталоге](../catalog/index.html#FSC-FP530)
 
 ## Светофильтр
 

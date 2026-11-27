@@ -10,7 +10,7 @@ FSC-S400
 
 <a href="../../media/products/FSC-S400/photos/helmet-three-quarter.png"><img src="../../media/products/FSC-S400/photos/helmet-three-quarter.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-S400/photos/helmet-inside.png"><img src="../../media/products/FSC-S400/photos/helmet-inside.png" width="190" alt="Маска и оголовье изнутри"></a> <a href="../../media/products/FSC-S400/filters/filter-inside.png"><img src="../../media/products/FSC-S400/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
 
-[Открыть в визуальном каталоге](../index.html#element-static-max)
+[Открыть в визуальном каталоге](../catalog/index.html#FSC-S400)
 
 ## Светофильтр
 

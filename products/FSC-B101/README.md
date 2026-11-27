@@ -10,7 +10,7 @@ FSC-B101
 
 <a href="../../media/products/FSC-B101/photos/helmet-three-quarter.png"><img src="../../media/products/FSC-B101/photos/helmet-three-quarter.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-B101/filters/filter-inside.png"><img src="../../media/products/FSC-B101/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
 
-[Открыть в визуальном каталоге](../index.html#starter-base)
+[Открыть в визуальном каталоге](../catalog/index.html#FSC-B101)
 
 ## Светофильтр
 

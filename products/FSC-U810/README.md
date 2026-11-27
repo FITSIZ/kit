@@ -10,7 +10,7 @@ FSC-U810
 
 <a href="../../media/products/FSC-U810/photos/helmet-three-quarter.png"><img src="../../media/products/FSC-U810/photos/helmet-three-quarter.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-U810/photos/helmet-inside.png"><img src="../../media/products/FSC-U810/photos/helmet-inside.png" width="190" alt="Маска и оголовье изнутри"></a> <a href="../../media/products/FSC-U810/filters/filter-inside.png"><img src="../../media/products/FSC-U810/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
 
-[Открыть в визуальном каталоге](../index.html#expan-hd-ultra)
+[Открыть в визуальном каталоге](../catalog/index.html#FSC-U810)
 
 ## Светофильтр
 

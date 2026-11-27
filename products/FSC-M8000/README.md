@@ -10,7 +10,7 @@ FSC-M8000
 
 <a href="../../media/products/FSC-M8000/photos/helmet-three-quarter.png"><img src="../../media/products/FSC-M8000/photos/helmet-three-quarter.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-M8000/photos/helmet-side.png"><img src="../../media/products/FSC-M8000/photos/helmet-side.png" width="190" alt="Боковое окно и корпус"></a> <a href="../../media/products/FSC-M8000/photos/helmet-inside.png"><img src="../../media/products/FSC-M8000/photos/helmet-inside.png" width="190" alt="Маска и оголовье изнутри"></a> <a href="../../media/products/FSC-M8000/filters/filter-inside.png"><img src="../../media/products/FSC-M8000/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
 
-[Открыть в визуальном каталоге](../index.html#program-mask-8000)
+[Открыть в визуальном каталоге](../catalog/index.html#FSC-M8000)
 
 ## Светофильтр
 

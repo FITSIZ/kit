@@ -10,7 +10,7 @@ FSC-FB101
 
 <a href="../../media/products/FSC-FB101/photos/angle.png"><img src="../../media/products/FSC-FB101/photos/angle.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-FB101/photos/flip-open-angle.png"><img src="../../media/products/FSC-FB101/photos/flip-open-angle.png" width="190" alt="Поднятая рамка"></a> <a href="../../media/products/FSC-FB101/filters/filter-inside.png"><img src="../../media/products/FSC-FB101/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
 
-[Открыть в визуальном каталоге](../index.html#flip-base)
+[Открыть в визуальном каталоге](../catalog/index.html#FSC-FB101)
 
 ## Светофильтр
 

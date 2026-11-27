@@ -10,7 +10,7 @@ FSC-FD010
 
 <a href="../../media/products/FSC-FD010/photos/angle.png"><img src="../../media/products/FSC-FD010/photos/angle.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-FD010/photos/flip-open-angle.jpg"><img src="../../media/products/FSC-FD010/photos/flip-open-angle.jpg" width="190" alt="Поднятая рамка"></a> <a href="../../media/products/FSC-FD010/filters/filter-inside.png"><img src="../../media/products/FSC-FD010/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
 
-[Открыть в визуальном каталоге](../index.html#flip-din10)
+[Открыть в визуальном каталоге](../catalog/index.html#FSC-FD010)
 
 ## Светофильтр
 

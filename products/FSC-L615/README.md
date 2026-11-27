@@ -10,7 +10,7 @@ FSC-L615
 
 <a href="../../media/products/FSC-L615/photos/helmet-three-quarter.png"><img src="../../media/products/FSC-L615/photos/helmet-three-quarter.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-L615/photos/helmet-inside.png"><img src="../../media/products/FSC-L615/photos/helmet-inside.png" width="190" alt="Маска и оголовье изнутри"></a> <a href="../../media/products/FSC-L615/filters/filter-inside.png"><img src="../../media/products/FSC-L615/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
 
-[Открыть в визуальном каталоге](../index.html#element-hd-lumen)
+[Открыть в визуальном каталоге](../catalog/index.html#FSC-L615)
 
 ## Светофильтр
 

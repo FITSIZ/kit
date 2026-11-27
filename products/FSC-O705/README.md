@@ -10,7 +10,7 @@ FSC-O705
 
 <a href="../../media/products/FSC-O705/photos/helmet-three-quarter.png"><img src="../../media/products/FSC-O705/photos/helmet-three-quarter.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-O705/photos/helmet-inside.png"><img src="../../media/products/FSC-O705/photos/helmet-inside.png" width="190" alt="Маска и оголовье изнутри"></a> <a href="../../media/products/FSC-O705/filters/filter-inside.png"><img src="../../media/products/FSC-O705/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
 
-[Открыть в визуальном каталоге](../index.html#element-hd-optic)
+[Открыть в визуальном каталоге](../catalog/index.html#FSC-O705)
 
 ## Светофильтр
 
