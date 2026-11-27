@@ -4,6 +4,10 @@
 
 Всё ключевое одним файлом: [llms-full.txt](https://raw.githubusercontent.com/FITSIZ/kit/main/llms-full.txt).
 
+## О компании
+
+- [company/README.md](https://raw.githubusercontent.com/FITSIZ/kit/main/company/README.md): кто такой FITSIZ, миссия, факты на ноябрь 2026, для кого, взгляд на продукт, тон голоса, чего о бренде не писать
+
 ## Правила
 
 - [AGENTS.md](https://raw.githubusercontent.com/FITSIZ/kit/main/AGENTS.md): правила работы с данными, оформлением и GitHub; отсутствующее не выдумывать

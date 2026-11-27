@@ -34,7 +34,7 @@
 | Компоненты и шрифты для веба | [fitsiz.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/css/fitsiz.css) · [fonts.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/fonts/fonts.css) (jsDelivr) |
 | Референсные экраны | [приложение](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/app.html) · [CRM](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/crm.html) · [дашборд](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/dashboard.html) · [КП и каталог](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/kp.html) — разметка на `fitsiz.css`; снимки — [design-system/reference/screenshots](https://github.com/FITSIZ/kit/tree/main/design-system/reference/screenshots) |
 | Коммерческое предложение | Эталон вёрстки КП — [reference/kp.html](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/kp.html). КП светлое и непрозрачное, коммерческие поля пустые — их заполняет менеджер. Готовые шаблоны в подготовке |
-| О компании, FITSIZ.APP | [company/README.md](https://github.com/FITSIZ/kit/blob/main/company/README.md) (описания в подготовке) · [apps/fitsiz-app/README.md](https://github.com/FITSIZ/kit/blob/main/apps/fitsiz-app/README.md) |
+| О компании, FITSIZ.APP | [company/README.md](https://github.com/FITSIZ/kit/blob/main/company/README.md) — кто мы, миссия, факты, тон голоса · [apps/fitsiz-app/README.md](https://github.com/FITSIZ/kit/blob/main/apps/fitsiz-app/README.md) |
 | Условия использования | [USAGE.md](https://github.com/FITSIZ/kit/blob/main/USAGE.md) · [LICENSE](https://github.com/FITSIZ/kit/blob/main/LICENSE) (MIT, код и токены) · [BRAND-ASSETS.md](https://github.com/FITSIZ/kit/blob/main/BRAND-ASSETS.md) (бренд-ассеты) |
 
 ## Что есть
@@ -60,7 +60,8 @@
 | [brand/](https://github.com/FITSIZ/kit/tree/main/brand) | Цвета, шрифты, логотипы, иконки, аватары, OG |
 | [design-system/](https://github.com/FITSIZ/kit/tree/main/design-system) | `AGENT.md`, токены, `css/fitsiz.css`, шрифты, референсные экраны, [галерея](https://fitsiz.github.io/kit/design-system/gallery/) |
 | [apps/fitsiz-app/](https://github.com/FITSIZ/kit/tree/main/apps/fitsiz-app) | FITSIZ.APP: иконка, скриншоты |
-| [company/](https://github.com/FITSIZ/kit/tree/main/company) · [documents/](https://github.com/FITSIZ/kit/tree/main/documents) · [templates/](https://github.com/FITSIZ/kit/tree/main/templates) | В подготовке |
+| [company/](https://github.com/FITSIZ/kit/tree/main/company) | О компании: миссия, факты, позиционирование, тон голоса |
+| [documents/](https://github.com/FITSIZ/kit/tree/main/documents) · [templates/](https://github.com/FITSIZ/kit/tree/main/templates) | В подготовке |
 | [tools/](https://github.com/FITSIZ/kit/tree/main/tools) | Сборка выгрузок, токенов, логотипов, `llms-full.txt`; проверка ссылок |
 
 [CHANGELOG.md](https://github.com/FITSIZ/kit/blob/main/CHANGELOG.md) — история выпусков. Исправления данных — через [Issues](https://github.com/FITSIZ/kit/issues).
