@@ -44,7 +44,7 @@
 | Референсные экраны | [приложение](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/app.html) · [CRM](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/crm.html) · [дашборд](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/dashboard.html) · [КП и каталог](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/kp.html) — разметка на `fitsiz.css`; снимки — [design-system/reference/screenshots](https://github.com/FITSIZ/kit/tree/main/design-system/reference/screenshots) |
 | Коммерческое предложение | Эталон вёрстки КП — [reference/kp.html](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/kp.html). КП светлое и непрозрачное, коммерческие поля пустые — их заполняет менеджер. Готовые шаблоны в подготовке |
 | О компании, FITSIZ.APP | [company/README.md](https://github.com/FITSIZ/kit/blob/main/company/README.md) (описания в подготовке) · [apps/fitsiz-app/README.md](https://github.com/FITSIZ/kit/blob/main/apps/fitsiz-app/README.md) |
-| Условия использования | [USAGE.md](https://github.com/FITSIZ/kit/blob/main/USAGE.md): бренд-ассеты — по согласованию с FITSIZ, шрифты — SIL OFL 1.1 |
+| Условия использования | [USAGE.md](https://github.com/FITSIZ/kit/blob/main/USAGE.md) · [LICENSE](https://github.com/FITSIZ/kit/blob/main/LICENSE) (MIT, код и токены) · [BRAND-ASSETS.md](https://github.com/FITSIZ/kit/blob/main/BRAND-ASSETS.md) (бренд-ассеты) |
 
 ## Что есть
 
@@ -52,6 +52,12 @@
 - **Дизайн-система FITSIZ Design System 2027** (принята 27.11.2026): зелёный `#42BA1A` — защита, ультрафиолет `#7B5CFF` — акцент; пропорция на экране 60/25/10/5; стекло только на плавающих элементах; Inter для интерфейса, Russo One — только логотип, обложки и КП.
 - **Официальные сайты:** [fitsiz.ru](https://fitsiz.ru) · [fitsiz.us](https://fitsiz.us) · [fitsiz.app](https://fitsiz.app).
 - **В подготовке:** утверждённые описания компании и контакты, паспорта и сертификаты, шаблоны КП и презентаций, векторные логотипы.
+
+## Лицензия
+
+- **Код и токены** (`tools/`, `design-system/tokens/`, `design-system/css/`, разметка галереи, референсных экранов и каталога) — [MIT](https://github.com/FITSIZ/kit/blob/main/LICENSE), © 2026 FITSIZ.
+- **Бренд-ассеты** (логотипы, фото, PDF, OG, тексты и данные о товарах) — © FITSIZ, использование только по согласованию с FITSIZ: [BRAND-ASSETS.md](https://github.com/FITSIZ/kit/blob/main/BRAND-ASSETS.md).
+- **Шрифты** — SIL Open Font License 1.1, `OFL.txt` рядом с каждым шрифтом.
 
 ## Карта репозитория
 
@@ -560,8 +566,8 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 
 | Что | Где | Условия |
 | --- | --- | --- |
-| Бренд-ассеты FITSIZ: логотипы, монограмма, фирменные обложки и аватары, фотографии и иллюстрации товаров, тексты о компании и продукции | `brand/`, `media/`, `products/`, `apps/`, `company/`, `exports/` | **Использование по согласованию с FITSIZ.** Лицензия на бренд-ассеты не выдавалась. Условия для дилеров и авторов утверждает FITSIZ |
-| Код и токены дизайн-системы: `tokens/`, `css/`, страницы галереи и референсов, скрипты `tools/` | `design-system/`, `tools/` | Лицензия владельцем пока не определена. До её публикации — использование по согласованию с FITSIZ |
+| Код и токены: `tools/`, `design-system/tokens/`, `design-system/css/`, разметка галереи и референсных экранов, каталог `products/catalog/` | `tools/`, `design-system/`, `products/catalog/` | [MIT](LICENSE), © 2026 FITSIZ |
+| Бренд-ассеты: логотипы, монограмма, иконки, аватары, OG, фото и иллюстрации товаров, PDF-каталоги, тексты и данные о товарах, материалы FITSIZ.APP | `brand/`, `media/`, `products/`, `exports/`, `apps/`, `company/` | **© FITSIZ, использование только по согласованию с FITSIZ** — [BRAND-ASSETS.md](BRAND-ASSETS.md) |
 | Шрифты Russo One, Inter, JetBrains Mono | `design-system/fonts/` | [SIL Open Font License 1.1](design-system/fonts/README.md): свободное использование, встраивание и распространение вместе с текстом лицензии; файлы шрифтов нельзя продавать отдельно |
 
 Вопросы об использовании и исправления данных — через [Issues](https://github.com/FITSIZ/kit/issues).
@@ -572,6 +578,38 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Изображения товара публикуйте без изменения геометрии и цвета изделия.
 - Логотип применяйте только готовыми файлами и по правилам из [brand/logos/README.md](brand/logos/README.md): не перекрашивать, не растягивать, не накрывать эффектами.
 - Оформление — по [FITSIZ Design System 2027](design-system/README.md).
+
+
+================================================================================
+Файл: BRAND-ASSETS.md · https://raw.githubusercontent.com/FITSIZ/kit/main/BRAND-ASSETS.md
+================================================================================
+
+# Бренд-ассеты FITSIZ
+
+**© FITSIZ. Использование только по согласованию с FITSIZ.** Лицензия MIT из файла [LICENSE](LICENSE) на эти материалы не распространяется.
+
+## Что относится к бренд-ассетам
+
+| Материал | Где |
+| --- | --- |
+| Логотипы, монограмма, «fitsiz company», иконки сайта и приложения, аватары, обложки ссылок (Open Graph) | `brand/` |
+| Фотографии и иллюстрации товаров, макеты светофильтров | `media/`, `products/catalog-assets/` |
+| PDF-каталоги | `exports/*.pdf`, PDF в Timeweb Cloud Storage |
+| Тексты и данные о товарах: описания, характеристики, карточки, выгрузки | `products/`, `exports/` |
+| Иконка и скриншоты FITSIZ.APP, тексты о компании | `apps/`, `company/` |
+| Изображения на референсных экранах и в галерее дизайн-системы | файлы из `brand/` и `media/`, на которые ссылается разметка |
+
+## Как применять
+
+- Логотип — только готовыми файлами и по правилам [brand/logos/README.md](brand/logos/README.md): не перекрашивать, не растягивать, не накрывать эффектами.
+- Фото товара — без изменения геометрии и цвета изделия.
+- Характеристики и совместимость — только из `product.json` по точному артикулу, без изменений.
+- Запрос на использование и вопросы — через [Issues](https://github.com/FITSIZ/kit/issues).
+
+## Что под другими лицензиями
+
+- **Код и токены** — MIT, см. [LICENSE](LICENSE): `tools/`, `design-system/tokens/`, `design-system/css/`, разметка и стили `design-system/gallery/`, `design-system/reference/`, `products/catalog/`.
+- **Шрифты** Russo One, Inter, JetBrains Mono — SIL Open Font License 1.1, текст лицензии — `OFL.txt` рядом с каждым шрифтом в [design-system/fonts](design-system/fonts/README.md).
 
 
 ================================================================================

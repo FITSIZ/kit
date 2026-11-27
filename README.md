@@ -35,7 +35,7 @@
 | Референсные экраны | [приложение](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/app.html) · [CRM](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/crm.html) · [дашборд](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/dashboard.html) · [КП и каталог](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/kp.html) — разметка на `fitsiz.css`; снимки — [design-system/reference/screenshots](https://github.com/FITSIZ/kit/tree/main/design-system/reference/screenshots) |
 | Коммерческое предложение | Эталон вёрстки КП — [reference/kp.html](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/kp.html). КП светлое и непрозрачное, коммерческие поля пустые — их заполняет менеджер. Готовые шаблоны в подготовке |
 | О компании, FITSIZ.APP | [company/README.md](https://github.com/FITSIZ/kit/blob/main/company/README.md) (описания в подготовке) · [apps/fitsiz-app/README.md](https://github.com/FITSIZ/kit/blob/main/apps/fitsiz-app/README.md) |
-| Условия использования | [USAGE.md](https://github.com/FITSIZ/kit/blob/main/USAGE.md): бренд-ассеты — по согласованию с FITSIZ, шрифты — SIL OFL 1.1 |
+| Условия использования | [USAGE.md](https://github.com/FITSIZ/kit/blob/main/USAGE.md) · [LICENSE](https://github.com/FITSIZ/kit/blob/main/LICENSE) (MIT, код и токены) · [BRAND-ASSETS.md](https://github.com/FITSIZ/kit/blob/main/BRAND-ASSETS.md) (бренд-ассеты) |
 
 ## Что есть
 
@@ -43,6 +43,12 @@
 - **Дизайн-система FITSIZ Design System 2027** (принята 27.11.2026): зелёный `#42BA1A` — защита, ультрафиолет `#7B5CFF` — акцент; пропорция на экране 60/25/10/5; стекло только на плавающих элементах; Inter для интерфейса, Russo One — только логотип, обложки и КП.
 - **Официальные сайты:** [fitsiz.ru](https://fitsiz.ru) · [fitsiz.us](https://fitsiz.us) · [fitsiz.app](https://fitsiz.app).
 - **В подготовке:** утверждённые описания компании и контакты, паспорта и сертификаты, шаблоны КП и презентаций, векторные логотипы.
+
+## Лицензия
+
+- **Код и токены** (`tools/`, `design-system/tokens/`, `design-system/css/`, разметка галереи, референсных экранов и каталога) — [MIT](https://github.com/FITSIZ/kit/blob/main/LICENSE), © 2026 FITSIZ.
+- **Бренд-ассеты** (логотипы, фото, PDF, OG, тексты и данные о товарах) — © FITSIZ, использование только по согласованию с FITSIZ: [BRAND-ASSETS.md](https://github.com/FITSIZ/kit/blob/main/BRAND-ASSETS.md).
+- **Шрифты** — SIL Open Font License 1.1, `OFL.txt` рядом с каждым шрифтом.
 
 ## Карта репозитория
 

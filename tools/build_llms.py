@@ -14,7 +14,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "llms-full.txt")
 RAW = "https://raw.githubusercontent.com/FITSIZ/kit/main/"
-DOCS = ["README.md", "AGENTS.md", "design-system/AGENT.md", "brand/logos/README.md", "USAGE.md"]
+DOCS = ["README.md", "AGENTS.md", "design-system/AGENT.md", "brand/logos/README.md", "USAGE.md", "BRAND-ASSETS.md"]
 KEY_SPECS = ["Размер смотрового окна", "Степени затемнения", "Количество сенсоров", "Подходящие виды сварки",
              "Тип питания АСФ", "Корпус", "Модель оголовья", "Наружное защитное стекло, артикул",
              "Внутреннее защитное стекло, артикул", "Размер, мм", "Количество, шт.", "Штрихкод EAN-13", "Гарантия"]

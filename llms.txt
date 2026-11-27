@@ -8,7 +8,9 @@
 
 - [AGENTS.md](https://raw.githubusercontent.com/FITSIZ/kit/main/AGENTS.md): правила работы с данными, оформлением и GitHub; отсутствующее не выдумывать
 - [README.md](https://raw.githubusercontent.com/FITSIZ/kit/main/README.md): таблица «задача → файл» с прямыми ссылками
-- [USAGE.md](https://raw.githubusercontent.com/FITSIZ/kit/main/USAGE.md): условия использования; бренд-ассеты — по согласованию с FITSIZ, шрифты — SIL OFL 1.1
+- [USAGE.md](https://raw.githubusercontent.com/FITSIZ/kit/main/USAGE.md): условия использования: код и токены — MIT, бренд-ассеты — только по согласованию с FITSIZ, шрифты — SIL OFL 1.1
+- [LICENSE](https://raw.githubusercontent.com/FITSIZ/kit/main/LICENSE): MIT для кода и токенов, © 2026 FITSIZ
+- [BRAND-ASSETS.md](https://raw.githubusercontent.com/FITSIZ/kit/main/BRAND-ASSETS.md): логотипы, фото, PDF, тексты о товарах — © FITSIZ, только по согласованию
 
 ## Каталог продукции
 
