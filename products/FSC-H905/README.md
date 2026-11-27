@@ -6,9 +6,9 @@ FSC-H905
 
 ## Каталожные изображения
 
-[Маска в три четверти](../../media/products/FSC-H905/photos/helmet-three-quarter.png) · [Маска и оголовье изнутри](../../media/products/FSC-H905/photos/helmet-inside.png) · [Светофильтр изнутри](../../media/products/FSC-H905/filters/filter-inside.png)
+[Маска в три четверти](../../media/shared/helmet-three-quarter-7793f80f5bb9.png) · [Маска и оголовье изнутри](../../media/shared/helmet-inside-56f2f0005afe.png) · [Светофильтр изнутри](../../media/products/FSC-H905/filters/filter-inside.png)
 
-<a href="../../media/products/FSC-H905/photos/helmet-three-quarter.png"><img src="../../media/products/FSC-H905/photos/helmet-three-quarter.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-H905/photos/helmet-inside.png"><img src="../../media/products/FSC-H905/photos/helmet-inside.png" width="190" alt="Маска и оголовье изнутри"></a> <a href="../../media/products/FSC-H905/filters/filter-inside.png"><img src="../../media/products/FSC-H905/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
+<a href="../../media/shared/helmet-three-quarter-7793f80f5bb9.png"><img src="../../media/shared/helmet-three-quarter-7793f80f5bb9.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/shared/helmet-inside-56f2f0005afe.png"><img src="../../media/shared/helmet-inside-56f2f0005afe.png" width="190" alt="Маска и оголовье изнутри"></a> <a href="../../media/products/FSC-H905/filters/filter-inside.png"><img src="../../media/products/FSC-H905/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
 
 [Открыть в визуальном каталоге](../catalog/index.html#FSC-H905)
 
@@ -20,7 +20,7 @@ FSC-H905
 
 ## Материалы производителя
 
-[Оголовье · A](../../media/products/FSC-H905/photos/headgear-angle-a.png) · [Оголовье · B](../../media/products/FSC-H905/photos/headgear-angle-b.png) · [Оголовье спереди](../../media/products/FSC-H905/photos/headgear-front.png) · [Детали крепления, первый вид](../../media/products/FSC-H905/photos/headgear-exploded-a.png) · [Детали крепления, второй вид](../../media/products/FSC-H905/photos/headgear-exploded-b.png) · [Вид сбоку](../../media/products/FSC-H905/photos/helmet-side.png) · [Маска с внутренней стороны](../../media/products/FSC-H905/photos/helmet-inside.png) · [Вид в три четверти](../../media/products/FSC-H905/photos/helmet-three-quarter.png) · [Вид спереди](../../media/products/FSC-H905/photos/helmet-front.png)
+[Оголовье · A](../../media/shared/headgear-angle-a-ec0b4462355c.png) · [Оголовье · B](../../media/shared/headgear-angle-b-dc59381ef9c5.png) · [Оголовье спереди](../../media/shared/headgear-front-f00f4a71d477.png) · [Детали крепления, первый вид](../../media/shared/headgear-exploded-a-bef73d562cb1.png) · [Детали крепления, второй вид](../../media/shared/headgear-exploded-b-05b4467c1b75.png) · [Вид сбоку](../../media/shared/helmet-side-daf0c62daa21.png) · [Маска с внутренней стороны](../../media/shared/helmet-inside-56f2f0005afe.png) · [Вид в три четверти](../../media/shared/helmet-three-quarter-7793f80f5bb9.png) · [Вид спереди](../../media/shared/helmet-front-132f2764076b.png)
 
 ## Характеристики
 

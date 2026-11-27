@@ -2,6 +2,7 @@
 
 ## Не выпущено
 
+- Облегчение репозитория: одинаковые фотографии (35 групп, 192 файла) хранятся один раз в `media/shared/` с именем `<вид>-<SHA-256[:12]>.png`, как в Timeweb. Пути в `product.json`, карточках, выгрузках и `llms-full.txt` обновлены, ссылки Timeweb не менялись. Рабочая копия — около 230 МБ вместо 533 МБ. У FSC-D010 нет своих файлов: `media` в индексе — `null`.
 - Каталог в FITSIZ Design System 2027: `products/catalog/index.html` (поиск, фильтр по группам, страница позиции как КП, тёмная и светлая тема, мобильная версия) и `exports/FITSIZ-catalog-2027.pdf`. Собираются `tools/build_catalog.py` и `tools/render_catalog_pdf.mjs` из `product.json`; превью — WebP 896×640, оригиналы — ссылки Timeweb. Прежний `products/index.html` (11,5 МБ со встроенными картинками) удалён, ссылки из карточек ведут на `products/catalog/index.html#<артикул>`. `FITSIZ-visual-catalog.pdf` сохранён.
 
 ## 2027.1.0 — 27 ноября 2026 г. · FITSIZ Design System 2027

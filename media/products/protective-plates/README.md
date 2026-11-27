@@ -4,11 +4,11 @@
 
 | Фотография | Карточки |
 | --- | --- |
-| [protective-plates.png](photos/protective-plates.png) | Общее изображение плоских стёкол |
-| [panoramic-outer-plate-angle-a.png](photos/panoramic-outer-plate-angle-a.png) | [FSC-PNOUT](../../../products/FSC-PNOUT/README.md) |
-| [panoramic-outer-plate-angle-b.png](photos/panoramic-outer-plate-angle-b.png) | [FSC-PNOUT](../../../products/FSC-PNOUT/README.md) |
-| [panoramic-outer-plates.png](photos/panoramic-outer-plates.png) | [FSC-PNOUT](../../../products/FSC-PNOUT/README.md) |
-| [tech-outer-plates.png](photos/tech-outer-plates.png) | [FSC-TEOUT](../../../products/FSC-TEOUT/README.md) |
-| [tech-outer-plate.png](photos/tech-outer-plate.png) | [FSC-TEOUT](../../../products/FSC-TEOUT/README.md) |
+| [protective-plates.png](../../shared/protective-plates-a6f376e9a13d.png) | Общее изображение плоских стёкол |
+| [panoramic-outer-plate-angle-a.png](../../shared/outer-plate-angle-a-8e850f02c88a.png) | [FSC-PNOUT](../../../products/FSC-PNOUT/README.md) |
+| [panoramic-outer-plate-angle-b.png](../../shared/outer-plate-angle-b-ea1cd7b2abd4.png) | [FSC-PNOUT](../../../products/FSC-PNOUT/README.md) |
+| [panoramic-outer-plates.png](../../shared/outer-plates-9a1e894a7413.png) | [FSC-PNOUT](../../../products/FSC-PNOUT/README.md) |
+| [tech-outer-plates.png](../../shared/outer-plates-33c8481392d2.png) | [FSC-TEOUT](../../../products/FSC-TEOUT/README.md) |
+| [tech-outer-plate.png](../../shared/outer-plate-b3097e3275bb.png) | [FSC-TEOUT](../../../products/FSC-TEOUT/README.md) |
 
 [Каталог FITSIZ](../../../products/README.md)

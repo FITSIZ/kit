@@ -27,7 +27,7 @@
 
 ## Исходные изображения
 
-[Защитные стёкла, общее фото](../../media/products/FSC-ELOUT/photos/protective-plates.png)
+[Защитные стёкла, общее фото](../../media/shared/protective-plates-a6f376e9a13d.png)
 
 ## Что требует сверки
 

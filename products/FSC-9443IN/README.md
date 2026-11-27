@@ -27,7 +27,7 @@
 
 ## Исходные изображения
 
-[Защитные стёкла, общее фото](../../media/products/FSC-9443IN/photos/protective-plates.png)
+[Защитные стёкла, общее фото](../../media/shared/protective-plates-a6f376e9a13d.png)
 
 Источник — внутренняя таблица FITSIZ 2026. Лист «Расходные материалы», строка 13.
 

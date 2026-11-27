@@ -27,7 +27,7 @@
 
 ## Исходные изображения
 
-[Наружное стекло · A](../../media/products/FSC-PNOUT/photos/outer-plate-angle-a.png) · [Наружное стекло · B](../../media/products/FSC-PNOUT/photos/outer-plate-angle-b.png) · [Наружные защитные стёкла](../../media/products/FSC-PNOUT/photos/outer-plates.png)
+[Наружное стекло · A](../../media/shared/outer-plate-angle-a-8e850f02c88a.png) · [Наружное стекло · B](../../media/shared/outer-plate-angle-b-ea1cd7b2abd4.png) · [Наружные защитные стёкла](../../media/shared/outer-plates-9a1e894a7413.png)
 
 Источник — внутренняя таблица FITSIZ 2026. Лист «Расходные материалы», строка 6.
 

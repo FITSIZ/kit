@@ -27,7 +27,7 @@
 
 ## Исходные изображения
 
-[Оголовье · A](../../media/products/FSC-E1/photos/headgear-angle-a.png) · [Оголовье · B](../../media/products/FSC-E1/photos/headgear-angle-b.png) · [Оголовье спереди](../../media/products/FSC-E1/photos/headgear-front.png) · [Детали крепления, первый вид](../../media/products/FSC-E1/photos/headgear-exploded-a.png) · [Детали крепления, второй вид](../../media/products/FSC-E1/photos/headgear-exploded-b.png)
+[Оголовье · A](../../media/shared/headgear-angle-a-ec0b4462355c.png) · [Оголовье · B](../../media/shared/headgear-angle-b-dc59381ef9c5.png) · [Оголовье спереди](../../media/shared/headgear-front-f00f4a71d477.png) · [Детали крепления, первый вид](../../media/shared/headgear-exploded-a-bef73d562cb1.png) · [Детали крепления, второй вид](../../media/shared/headgear-exploded-b-05b4467c1b75.png)
 
 ## Что требует сверки
 

@@ -6,9 +6,9 @@ FSC-FD010
 
 ## Каталожные изображения
 
-[Маска в три четверти](../../media/products/FSC-FD010/photos/angle.png) · [Поднятая рамка](../../media/products/FSC-FD010/photos/flip-open-angle.jpg) · [Светофильтр изнутри](../../media/products/FSC-FD010/filters/filter-inside.png)
+[Маска в три четверти](../../media/products/FSC-FD010/photos/angle.png) · [Поднятая рамка](../../media/products/FSC-FD010/photos/flip-open-angle.jpg) · [Светофильтр изнутри](../../media/shared/filter-inside-0322fafb462d.png)
 
-<a href="../../media/products/FSC-FD010/photos/angle.png"><img src="../../media/products/FSC-FD010/photos/angle.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-FD010/photos/flip-open-angle.jpg"><img src="../../media/products/FSC-FD010/photos/flip-open-angle.jpg" width="190" alt="Поднятая рамка"></a> <a href="../../media/products/FSC-FD010/filters/filter-inside.png"><img src="../../media/products/FSC-FD010/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
+<a href="../../media/products/FSC-FD010/photos/angle.png"><img src="../../media/products/FSC-FD010/photos/angle.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-FD010/photos/flip-open-angle.jpg"><img src="../../media/products/FSC-FD010/photos/flip-open-angle.jpg" width="190" alt="Поднятая рамка"></a> <a href="../../media/shared/filter-inside-0322fafb462d.png"><img src="../../media/shared/filter-inside-0322fafb462d.png" width="190" alt="Светофильтр изнутри"></a>
 
 [Открыть в визуальном каталоге](../catalog/index.html#FSC-FD010)
 
@@ -16,7 +16,7 @@ FSC-FD010
 
 Смотровое окно 110 × 90 мм. Каталожная иллюстрация по общей подборке чёрных минеральных пластин. Обозначение DIN соответствует исполнению маски.
 
-[Скачать PNG, 2000 × 1600](../../media/products/FSC-FD010/filters/filter-inside.png) · [Присланный референс](../../media/products/filter-layouts/mineral-din-9-10-11.png)
+[Скачать PNG, 2000 × 1600](../../media/shared/filter-inside-0322fafb462d.png) · [Присланный референс](../../media/products/filter-layouts/mineral-din-9-10-11.png)
 
 ## Материалы корпуса
 

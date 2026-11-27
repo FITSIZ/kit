@@ -27,7 +27,7 @@
 
 ## Исходные изображения
 
-[Наружные защитные стёкла](../../media/products/FSC-TEOUT/photos/outer-plates.png) · [Наружное защитное стекло](../../media/products/FSC-TEOUT/photos/outer-plate.png)
+[Наружные защитные стёкла](../../media/shared/outer-plates-33c8481392d2.png) · [Наружное защитное стекло](../../media/shared/outer-plate-b3097e3275bb.png)
 
 Источник — внутренняя таблица FITSIZ 2026. Лист «Расходные материалы», строка 5.
 

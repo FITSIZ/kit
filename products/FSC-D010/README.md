@@ -6,9 +6,9 @@ FSC-D010
 
 ## Каталожные изображения
 
-[Маска в три четверти](../../media/products/FSC-D010/photos/helmet-three-quarter.png) · [Маска и оголовье изнутри](../../media/products/FSC-D010/photos/helmet-inside.png) · [Светофильтр изнутри](../../media/products/FSC-D010/filters/filter-inside.png)
+[Маска в три четверти](../../media/shared/helmet-three-quarter-4c581b21134b.png) · [Маска и оголовье изнутри](../../media/shared/helmet-inside-4b41c44128be.png) · [Светофильтр изнутри](../../media/shared/filter-inside-0322fafb462d.png)
 
-<a href="../../media/products/FSC-D010/photos/helmet-three-quarter.png"><img src="../../media/products/FSC-D010/photos/helmet-three-quarter.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/products/FSC-D010/photos/helmet-inside.png"><img src="../../media/products/FSC-D010/photos/helmet-inside.png" width="190" alt="Маска и оголовье изнутри"></a> <a href="../../media/products/FSC-D010/filters/filter-inside.png"><img src="../../media/products/FSC-D010/filters/filter-inside.png" width="190" alt="Светофильтр изнутри"></a>
+<a href="../../media/shared/helmet-three-quarter-4c581b21134b.png"><img src="../../media/shared/helmet-three-quarter-4c581b21134b.png" width="190" alt="Маска в три четверти"></a> <a href="../../media/shared/helmet-inside-4b41c44128be.png"><img src="../../media/shared/helmet-inside-4b41c44128be.png" width="190" alt="Маска и оголовье изнутри"></a> <a href="../../media/shared/filter-inside-0322fafb462d.png"><img src="../../media/shared/filter-inside-0322fafb462d.png" width="190" alt="Светофильтр изнутри"></a>
 
 [Открыть в визуальном каталоге](../catalog/index.html#FSC-D010)
 
@@ -16,11 +16,11 @@ FSC-D010
 
 Смотровое окно 110 × 90 мм. Каталожная иллюстрация по общей подборке чёрных минеральных пластин. Обозначение DIN соответствует исполнению маски.
 
-[Скачать PNG, 2000 × 1600](../../media/products/FSC-D010/filters/filter-inside.png) · [Присланный референс](../../media/products/filter-layouts/mineral-din-9-10-11.png)
+[Скачать PNG, 2000 × 1600](../../media/shared/filter-inside-0322fafb462d.png) · [Присланный референс](../../media/products/filter-layouts/mineral-din-9-10-11.png)
 
 ## Материалы производителя
 
-[Оголовье · A](../../media/products/FSC-D010/photos/headgear-angle-a.png) · [Оголовье · B](../../media/products/FSC-D010/photos/headgear-angle-b.png) · [Оголовье спереди](../../media/products/FSC-D010/photos/headgear-front.png) · [Детали крепления, первый вид](../../media/products/FSC-D010/photos/headgear-exploded-a.png) · [Детали крепления, второй вид](../../media/products/FSC-D010/photos/headgear-exploded-b.png) · [Вид сбоку](../../media/products/FSC-D010/photos/helmet-side.png) · [Маска с внутренней стороны](../../media/products/FSC-D010/photos/helmet-inside.png) · [Вид в три четверти](../../media/products/FSC-D010/photos/helmet-three-quarter.png) · [Вид спереди](../../media/products/FSC-D010/photos/helmet-front.png)
+[Оголовье · A](../../media/shared/headgear-angle-a-ec0b4462355c.png) · [Оголовье · B](../../media/shared/headgear-angle-b-dc59381ef9c5.png) · [Оголовье спереди](../../media/shared/headgear-front-f00f4a71d477.png) · [Детали крепления, первый вид](../../media/shared/headgear-exploded-a-bef73d562cb1.png) · [Детали крепления, второй вид](../../media/shared/headgear-exploded-b-05b4467c1b75.png) · [Вид сбоку](../../media/shared/helmet-side-d14686f07b8e.png) · [Маска с внутренней стороны](../../media/shared/helmet-inside-4b41c44128be.png) · [Вид в три четверти](../../media/shared/helmet-three-quarter-4c581b21134b.png) · [Вид спереди](../../media/shared/helmet-front-c9e57218eede.png)
 
 ## Характеристики
 
