@@ -27,6 +27,13 @@ rclone config create timeweb s3 provider=Other endpoint=https://s3.twcstorage.ru
 # ключи доступа владелец вводит интерактивно: rclone config update timeweb access_key_id … secret_access_key …
 ```
 
+### Готовые скрипты
+
+- [tools/timeweb_upload.sh](../tools/timeweb_upload.sh) — загрузка по списку. Ключи только из переменных окружения `AWS_ACCESS_KEY_ID` и `AWS_SECRET_ACCESS_KEY`, rclone настраивается переменными (`RCLONE_CONFIG_TW_*`), файл конфигурации не создаётся. Перед каждым файлом — HEAD: если объект уже есть, файл пропускается; плюс `--ignore-existing`. `DRY_RUN=1` — проверка без загрузки.
+- [tools/check_timeweb_upload.py](../tools/check_timeweb_upload.py) — проверка 62/62: HEAD 200, `Content-Length`, `ETag` = MD5, `Content-Type`.
+
+Бакет `fitsiz-storage`, endpoint `https://s3.twcstorage.ru`, регион `ru-1`.
+
 ## Что загрузить
 
 62 файла из [tools/timeweb-upload-list.csv](../tools/timeweb-upload-list.csv). Для каждого указаны путь в репозитории, размер, MD5, SHA-256, ключ в бакете, публичный URL и Content-Type.
