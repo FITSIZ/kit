@@ -34,6 +34,14 @@ rclone config create timeweb s3 provider=Other endpoint=https://s3.twcstorage.ru
 
 Бакет `fitsiz-storage`, endpoint `https://s3.twcstorage.ru`, регион `ru-1`.
 
+Ключи на Mac владельца лежат в `~/fitsiz.ru/.env.migration` под именами `TIMEWEB_S3_ENDPOINT`, `TIMEWEB_S3_REGION`, `TIMEWEB_S3_BUCKET`, `TIMEWEB_S3_ACCESS_KEY`, `TIMEWEB_S3_SECRET_KEY` (значения в репозиторий не попадают). Запуск:
+
+```bash
+cd ~/fitsiz-kit && set -a && source ~/fitsiz.ru/.env.migration && set +a \
+  && export AWS_ACCESS_KEY_ID="$TIMEWEB_S3_ACCESS_KEY" AWS_SECRET_ACCESS_KEY="$TIMEWEB_S3_SECRET_KEY" \
+  && DRY_RUN=1 tools/timeweb_upload.sh
+```
+
 ## Что загрузить
 
 62 файла из [tools/timeweb-upload-list.csv](../tools/timeweb-upload-list.csv). Для каждого указаны путь в репозитории, размер, MD5, SHA-256, ключ в бакете, публичный URL и Content-Type.
