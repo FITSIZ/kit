@@ -2,7 +2,7 @@
 
 21 сварочная маска и 18 артикулов расходных материалов и креплений.
 
-[Открыть визуальный каталог](index.html) · [Посмотреть все позиции в PDF](../exports/FITSIZ-visual-catalog.pdf) · [Состав галерей и готовность](GALLERY.md) · [Обзор изображений светофильтров](../media/products/filters-overview.jpg) · [Что нужно доснять и сверить](REVIEW.md) · [Данные каталога в JSON](../exports/catalog.json)
+[Каталог в FITSIZ Design System 2027](catalog/index.html) · [PDF 2027](../exports/FITSIZ-catalog-2027.pdf) · [Прежний визуальный каталог](index.html) · [Посмотреть все позиции в PDF](../exports/FITSIZ-visual-catalog.pdf) · [Состав галерей и готовность](GALLERY.md) · [Обзор изображений светофильтров](../media/products/filters-overview.jpg) · [Что нужно доснять и сверить](REVIEW.md) · [Данные каталога в JSON](../exports/catalog.json)
 
 ## Сварочные маски
 

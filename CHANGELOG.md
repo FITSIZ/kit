@@ -1,5 +1,9 @@
 # История изменений
 
+## Не выпущено
+
+- Каталог в FITSIZ Design System 2027: `products/catalog/index.html` (поиск, фильтр по группам, страница позиции как КП, тёмная и светлая тема, мобильная версия) и `exports/FITSIZ-catalog-2027.pdf`. Собираются `tools/build_catalog.py` и `tools/render_catalog_pdf.mjs` из `product.json`; превью — WebP 896×640, оригиналы — ссылки Timeweb. Прежние `products/index.html` и `FITSIZ-visual-catalog.pdf` сохранены.
+
 ## 2027.1.0 — 27 ноября 2026 г. · FITSIZ Design System 2027
 
 Принята владельцем 27.11.2026. Действующая система оформления всех продуктов FITSIZ.

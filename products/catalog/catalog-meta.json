@@ -1,0 +1,546 @@
+{
+  "$description": "Оформление визуального каталога: группа, подзаголовок карточки, связанные позиции и лёгкие превью (896×640 WebP) для изображений галереи. Перенесено из прежнего products/index.html. Характеристики здесь не хранятся — только в products/<артикул>/product.json.",
+  "items": {
+    "FSC-D009": {
+      "group": "Маски",
+      "sub": "Окно 110 × 90 мм",
+      "note": "",
+      "related": [
+        "FSC-ELOUT",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png": "../catalog-assets/previews/4c581b21134b72cccb.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png": "../catalog-assets/previews/4b41c44128be12235d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-din9/filter-inside.png": "../catalog-assets/previews/854c97a871358cfa19.webp"
+      }
+    },
+    "FSC-D010": {
+      "group": "Маски",
+      "sub": "Окно 110 × 90 мм",
+      "note": "",
+      "related": [
+        "FSC-ELOUT",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png": "../catalog-assets/previews/4c581b21134b72cccb.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png": "../catalog-assets/previews/4b41c44128be12235d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/filter-inside-0322fafb462d.png": "../catalog-assets/previews/0322fafb462d6fa0a8.webp"
+      }
+    },
+    "FSC-D011": {
+      "group": "Маски",
+      "sub": "Окно 110 × 90 мм",
+      "note": "",
+      "related": [
+        "FSC-ELOUT",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png": "../catalog-assets/previews/4c581b21134b72cccb.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png": "../catalog-assets/previews/4b41c44128be12235d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-din11/filter-inside.png": "../catalog-assets/previews/109fd434cae0a3caac.webp"
+      }
+    },
+    "FSC-FD010": {
+      "group": "Маски",
+      "sub": "Окно 110 × 90 мм",
+      "note": "Боковые регулировки чёрные. Расположение и размер логотипа на визуализации ориентировочные.",
+      "related": [
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/angle.png": "../catalog-assets/previews/16243e018ed8da4228.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/flip-open-angle.jpg": "../catalog-assets/previews/ce5e32329029e7a8ef.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/filter-inside-0322fafb462d.png": "../catalog-assets/previews/0322fafb462d6fa0a8.webp"
+      }
+    },
+    "FSC-B101": {
+      "group": "Маски",
+      "sub": "Окно 94 × 30 мм",
+      "note": "Геометрия фильтра воспроизведена по образцу. Маркировка FITSIZ подтверждена.",
+      "related": [
+        "FSC-ELOUT",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/helmet-three-quarter.png": "../catalog-assets/previews/51057defcfd8c77e6a.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/filter-inside.png": "../catalog-assets/previews/89475e584d7c22f965.webp"
+      }
+    },
+    "FSC-FB101": {
+      "group": "Маски",
+      "sub": "Окно 94 × 30 мм",
+      "note": "Боковые регулировки чёрные. Расположение и размер логотипа на визуализации ориентировочные.",
+      "related": [
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/angle.png": "../catalog-assets/previews/282e5c9de411b4967d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/flip-open-angle.png": "../catalog-assets/previews/7495112e20d2d86916.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/filter-inside.png": "../catalog-assets/previews/97fd5aa888dd07b862.webp"
+      }
+    },
+    "FSC-S100": {
+      "group": "Маски",
+      "sub": "Окно 90 × 35 мм",
+      "note": "",
+      "related": [
+        "FSC-ELOUT",
+        "FSC-9642IN",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static/helmet-three-quarter.png": "../catalog-assets/previews/e58c512a317e519d0d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static/helmet-inside.png": "../catalog-assets/previews/b50c648847d00d2150.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static/filter-inside.png": "../catalog-assets/previews/e7e74308456f8c3ff6.webp"
+      }
+    },
+    "FSC-S400": {
+      "group": "Маски",
+      "sub": "Окно 90 × 35 мм",
+      "note": "",
+      "related": [
+        "FSC-ELOUT",
+        "FSC-9642IN",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-74cb9e02cc5f.png": "../catalog-assets/previews/74cb9e02cc5fc1999f.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png": "../catalog-assets/previews/4b41c44128be12235d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static-max/filter-inside.png": "../catalog-assets/previews/e3683dc9f881fd95ea.webp"
+      }
+    },
+    "FSC-C777": {
+      "group": "Маски",
+      "sub": "Окно 93 × 43 мм",
+      "note": "",
+      "related": [
+        "FSC-ELOUT",
+        "FSC-9651IN",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-74cb9e02cc5f.png": "../catalog-assets/previews/74cb9e02cc5fc1999f.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png": "../catalog-assets/previews/4b41c44128be12235d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-classic/filter-inside.png": "../catalog-assets/previews/3a03b9cc174166d71b.webp"
+      }
+    },
+    "FSC-C610": {
+      "group": "Маски",
+      "sub": "Окно 93 × 43 мм",
+      "note": "",
+      "related": [
+        "FSC-ELOUT",
+        "FSC-9651IN",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-a4c6b646f45b.png": "../catalog-assets/previews/a4c6b646f45b43b598.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png": "../catalog-assets/previews/4b41c44128be12235d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-color/filter-inside.png": "../catalog-assets/previews/6cb404efc5f3cfdfc3.webp"
+      }
+    },
+    "FSC-A710": {
+      "group": "Маски",
+      "sub": "Окно 100 × 50 мм",
+      "note": "",
+      "related": [
+        "FSC-ELOUT",
+        "FSC-10355IN",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-1250d1aa8da4.png": "../catalog-assets/previews/1250d1aa8da4c88c82.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png": "../catalog-assets/previews/4b41c44128be12235d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-argon/filter-inside.png": "../catalog-assets/previews/d0343a3329c19ad191.webp"
+      }
+    },
+    "FSC-FP530": {
+      "group": "Маски",
+      "sub": "Окно 96 × 39 мм",
+      "note": "Боковые регулировки чёрные. Расположение и размер логотипа на визуализации ориентировочные.",
+      "related": [
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/front.png": "../catalog-assets/previews/9bb54a6afcaf6c99b7.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/flip-open-angle.png": "../catalog-assets/previews/7182fb1dd03cb4f47c.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/filter-inside.png": "../catalog-assets/previews/5a58263ad3530bc53b.webp"
+      }
+    },
+    "FSC-U810": {
+      "group": "Маски",
+      "sub": "Окно 110 × 60 мм",
+      "note": "",
+      "related": [
+        "FSC-EXOUT",
+        "FSC-10665IN",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png": "../catalog-assets/previews/7793f80f5bb9562539.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-56f2f0005afe.png": "../catalog-assets/previews/56f2f0005afed7b893.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-ultra/filter-inside.png": "../catalog-assets/previews/e8e1d040326952ae51.webp"
+      }
+    },
+    "FSC-H910": {
+      "group": "Маски",
+      "sub": "Окно 110 × 80 мм",
+      "note": "",
+      "related": [
+        "FSC-EXOUT",
+        "FSC-10685IN",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png": "../catalog-assets/previews/7793f80f5bb9562539.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-56f2f0005afe.png": "../catalog-assets/previews/56f2f0005afed7b893.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-hyper/filter-inside.png": "../catalog-assets/previews/afb2f185f51d4af125.webp"
+      }
+    },
+    "FSC-S505": {
+      "group": "Маски",
+      "sub": "Окно 89 × 39 мм",
+      "note": "Геометрия фильтра воспроизведена по образцу. Маркировка FITSIZ подтверждена.",
+      "related": [
+        "FSC-ELOUT",
+        "FSC-9443IN",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-a4c6b646f45b.png": "../catalog-assets/previews/a4c6b646f45b43b598.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png": "../catalog-assets/previews/4b41c44128be12235d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-solar/filter-inside.png": "../catalog-assets/previews/ea8f6d1fe39c2701ea.webp"
+      }
+    },
+    "FSC-S605": {
+      "group": "Маски",
+      "sub": "Окно 96 × 39 мм",
+      "note": "",
+      "related": [
+        "FSC-ELOUT",
+        "FSC-10242IN",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-a4c6b646f45b.png": "../catalog-assets/previews/a4c6b646f45b43b598.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png": "../catalog-assets/previews/4b41c44128be12235d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-spector/filter-inside.png": "../catalog-assets/previews/b9e6e6cf5713e7a027.webp"
+      }
+    },
+    "FSC-L615": {
+      "group": "Маски",
+      "sub": "Окно 100 × 45 мм",
+      "note": "",
+      "related": [
+        "FSC-ELOUT",
+        "FSC-10048IN",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-1250d1aa8da4.png": "../catalog-assets/previews/1250d1aa8da4c88c82.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png": "../catalog-assets/previews/4b41c44128be12235d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-lumen/filter-inside.png": "../catalog-assets/previews/f1d498cc80606e6529.webp"
+      }
+    },
+    "FSC-O705": {
+      "group": "Маски",
+      "sub": "Окно 100 × 53 мм",
+      "note": "",
+      "related": [
+        "FSC-ELOUT",
+        "FSC-10558IN",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-1250d1aa8da4.png": "../catalog-assets/previews/1250d1aa8da4c88c82.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png": "../catalog-assets/previews/4b41c44128be12235d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-optic/filter-inside.png": "../catalog-assets/previews/4d6c55e63b620817b0.webp"
+      }
+    },
+    "FSC-H905": {
+      "group": "Маски",
+      "sub": "Окно 110 × 80 мм",
+      "note": "Геометрия фильтра воспроизведена по образцу. Маркировка FITSIZ подтверждена.",
+      "related": [
+        "FSC-EXOUT",
+        "FSC-10685IN",
+        "FSC-E1"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png": "../catalog-assets/previews/7793f80f5bb9562539.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-56f2f0005afe.png": "../catalog-assets/previews/56f2f0005afed7b893.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-hyper-pro/filter-inside.png": "../catalog-assets/previews/8a116ca4b514374dd7.webp"
+      }
+    },
+    "FSC-M7000": {
+      "group": "Маски",
+      "sub": "Окно 108 × 82 мм",
+      "note": "",
+      "related": [
+        "FSC-TEOUT",
+        "FSC-11489IN",
+        "FSC-E2"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-three-quarter.png": "../catalog-assets/previews/b19648fa854b69cfbf.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-inside.png": "../catalog-assets/previews/97855e5965f3f5792a.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/filter-inside.png": "../catalog-assets/previews/3ecbfb2dcaf76e42cf.webp"
+      }
+    },
+    "FSC-M8000": {
+      "group": "Маски",
+      "sub": "Центральное окно 108 × 82 мм",
+      "note": "Максимум 14 DIN подтверждён. На исходном макете под окном указано 13 DIN. Боковое окно по эскизу: 47 мм сверху, 74 и 59 мм по вертикали, 50 мм по нижней грани.",
+      "related": [
+        "FSC-PNOUT",
+        "FSC-11084IN",
+        "FSC-E2"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/helmet-three-quarter.png": "../catalog-assets/previews/8214c0f511efe5543d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/helmet-side.png": "../catalog-assets/previews/6d14b22f4cee47d40d.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/helmet-inside.png": "../catalog-assets/previews/b8d13dd65582e3b11c.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/filter-inside.png": "../catalog-assets/previews/c6cdb5c3f9697f703f.webp"
+      }
+    },
+    "FSC-ELOUT": {
+      "group": "Защитные стёкла",
+      "sub": "Наружное · 10 шт. · 115,2 × 104 мм",
+      "note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+      "related": [
+        "FSC-D009",
+        "FSC-D010",
+        "FSC-D011",
+        "FSC-B101",
+        "FSC-S100",
+        "FSC-S400",
+        "FSC-C777",
+        "FSC-C610",
+        "FSC-A710",
+        "FSC-S505",
+        "FSC-S605",
+        "FSC-L615",
+        "FSC-O705"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-elout/plate.png": "../catalog-assets/previews/f1e4ca1d3db3adef34.webp"
+      }
+    },
+    "FSC-EXOUT": {
+      "group": "Защитные стёкла",
+      "sub": "Наружное · 10 шт. · 133 × 113 мм",
+      "note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+      "related": [
+        "FSC-U810",
+        "FSC-H910",
+        "FSC-H905"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-exout/plate.png": "../catalog-assets/previews/24844f88a81a0af258.webp"
+      }
+    },
+    "FSC-TEOUT": {
+      "group": "Защитные стёкла",
+      "sub": "Наружное · 3 шт.",
+      "note": "Форма воспроизведена по исходному изображению этой модели. Размер в таблице не указан.",
+      "related": [
+        "FSC-M7000"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-teout/plate.png": "../catalog-assets/previews/19ef161502fe3c0844.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-teout/profile.png": "../catalog-assets/previews/033e2c32eae37fc7fb.webp"
+      }
+    },
+    "FSC-PNOUT": {
+      "group": "Защитные стёкла",
+      "sub": "Наружное · 3 шт.",
+      "note": "Форма воспроизведена по исходному изображению этой модели. Размер в таблице не указан.",
+      "related": [
+        "FSC-M8000"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-pnout/plate.png": "../catalog-assets/previews/41a7eafe94201e86b8.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-pnout/profile.png": "../catalog-assets/previews/a1834620d2a18227f1.webp"
+      }
+    },
+    "FSC-9642IN": {
+      "group": "Защитные стёкла",
+      "sub": "Внутреннее · 10 шт.",
+      "note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+      "related": [
+        "FSC-S100",
+        "FSC-S400"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-9642in/plate.png": "../catalog-assets/previews/0b371e56651c197bf9.webp"
+      }
+    },
+    "FSC-9651IN": {
+      "group": "Защитные стёкла",
+      "sub": "Внутреннее · 10 шт.",
+      "note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+      "related": [
+        "FSC-C777",
+        "FSC-C610"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-9651in/plate.png": "../catalog-assets/previews/061e7b34844619f11f.webp"
+      }
+    },
+    "FSC-10355IN": {
+      "group": "Защитные стёкла",
+      "sub": "Внутреннее · 10 шт.",
+      "note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+      "related": [
+        "FSC-A710"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10355in/plate.png": "../catalog-assets/previews/af345c4244584e7e8a.webp"
+      }
+    },
+    "FSC-10665IN": {
+      "group": "Защитные стёкла",
+      "sub": "Внутреннее · 10 шт.",
+      "note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+      "related": [
+        "FSC-U810"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10665in/plate.png": "../catalog-assets/previews/188bdb18fafdb76e86.webp"
+      }
+    },
+    "FSC-10685IN": {
+      "group": "Защитные стёкла",
+      "sub": "Внутреннее · 10 шт.",
+      "note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+      "related": [
+        "FSC-H910",
+        "FSC-H905"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10685in/plate.png": "../catalog-assets/previews/30ff8ee132d0b810c4.webp"
+      }
+    },
+    "FSC-9443IN": {
+      "group": "Защитные стёкла",
+      "sub": "Внутреннее · 10 шт.",
+      "note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+      "related": [
+        "FSC-S505"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-9443in/plate.png": "../catalog-assets/previews/9ded8a860b30844fe5.webp"
+      }
+    },
+    "FSC-10242IN": {
+      "group": "Защитные стёкла",
+      "sub": "Внутреннее · 10 шт.",
+      "note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+      "related": [
+        "FSC-S605"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10242in/plate.png": "../catalog-assets/previews/0a58ee6ea663a2acf4.webp"
+      }
+    },
+    "FSC-10048IN": {
+      "group": "Защитные стёкла",
+      "sub": "Внутреннее · 10 шт.",
+      "note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+      "related": [
+        "FSC-L615"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10048in/plate.png": "../catalog-assets/previews/1eac78ba24711aee54.webp"
+      }
+    },
+    "FSC-10558IN": {
+      "group": "Защитные стёкла",
+      "sub": "Внутреннее · 10 шт.",
+      "note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+      "related": [
+        "FSC-O705"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10558in/plate.png": "../catalog-assets/previews/3fcaaaf4eb1b1c8fb4.webp"
+      }
+    },
+    "FSC-11489IN": {
+      "group": "Защитные стёкла",
+      "sub": "Внутреннее · 3 шт.",
+      "note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+      "related": [
+        "FSC-M7000"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-11489in/plate.png": "../catalog-assets/previews/c3fe83b695f9541723.webp"
+      }
+    },
+    "FSC-11084IN": {
+      "group": "Защитные стёкла",
+      "sub": "Внутреннее · 3 шт.",
+      "note": "Визуализация по размеру из таблицы. Оттенок и обработка кромок ориентировочные.",
+      "related": [
+        "FSC-M8000"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-11084in/plate.png": "../catalog-assets/previews/49799762f309b635d9.webp"
+      }
+    },
+    "FSC-E1": {
+      "group": "Крепления",
+      "sub": "1 шт. в комплекте",
+      "note": "Объёмные виды подготовлены на основе исходных изображений крепления.",
+      "related": [
+        "FSC-D009",
+        "FSC-D010",
+        "FSC-D011",
+        "FSC-S100",
+        "FSC-S400",
+        "FSC-C777",
+        "FSC-C610",
+        "FSC-A710",
+        "FSC-U810",
+        "FSC-H910",
+        "FSC-S505",
+        "FSC-S605",
+        "FSC-L615",
+        "FSC-O705",
+        "FSC-H905"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e1/headgear.png": "../catalog-assets/previews/9b53f058f4afe1e263.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e1/mount.png": "../catalog-assets/previews/b07cedf13d7600dd92.webp"
+      }
+    },
+    "FSC-E2": {
+      "group": "Крепления",
+      "sub": "1 шт. в комплекте",
+      "note": "Объёмные виды подготовлены на основе исходных изображений крепления.",
+      "related": [
+        "FSC-M7000",
+        "FSC-M8000"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e2/headgear.png": "../catalog-assets/previews/babd85f91a3ddac1d0.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e2/front.png": "../catalog-assets/previews/eedf75a93d16b7a5dc.webp",
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e2/mount.png": "../catalog-assets/previews/ac2e81a4665f20b7bb.webp"
+      }
+    },
+    "FSC-H1": {
+      "group": "Крепления",
+      "sub": "1 шт. в комплекте",
+      "note": "На изображении показано крепление, установленное на каске. Артикул FSC-H1 относится к креплению.",
+      "related": [
+        "FSC-M7000",
+        "FSC-M8000"
+      ],
+      "previews": {
+        "https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-h1/installed.png": "../catalog-assets/previews/d65ee681b39af379ec.webp"
+      }
+    }
+  }
+}
