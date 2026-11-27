@@ -23,9 +23,9 @@
 ## Подключение в вебе
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Fitsiz/kit@main/design-system/fonts/fonts.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Fitsiz/kit@main/design-system/tokens/tokens.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Fitsiz/kit@main/design-system/css/fitsiz.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/fonts/fonts.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/tokens/tokens.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/css/fitsiz.css">
 
 <button class="btn btn-green">Подобрать маску</button>
 <span class="tag ok">В наличии</span>

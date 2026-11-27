@@ -13,7 +13,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "llms-full.txt")
-RAW = "https://raw.githubusercontent.com/Fitsiz/kit/main/"
+RAW = "https://raw.githubusercontent.com/FITSIZ/kit/main/"
 DOCS = ["README.md", "AGENTS.md", "design-system/AGENT.md", "brand/logos/README.md", "USAGE.md"]
 KEY_SPECS = ["Размер смотрового окна", "Степени затемнения", "Количество сенсоров", "Подходящие виды сварки",
              "Тип питания АСФ", "Корпус", "Модель оголовья", "Наружное защитное стекло, артикул",
@@ -53,7 +53,7 @@ def catalog_summary():
 def build():
     parts = ["# FITSIZ Kit — полный текст для нейросетей",
              "",
-             "> Склейка ключевых документов репозитория https://github.com/Fitsiz/kit и сводки каталога. "
+             "> Склейка ключевых документов репозитория https://github.com/FITSIZ/kit и сводки каталога. "
              "Источник правды — исходные файлы; этот файл собирает tools/build_llms.py.",
              ""]
     for d in DOCS:

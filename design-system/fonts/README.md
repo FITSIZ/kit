@@ -13,7 +13,7 @@
 ## Веб
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Fitsiz/kit@main/design-system/fonts/fonts.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/fonts/fonts.css">
 ```
 
 Или скопируйте папку `fonts/` в проект и подключите [fonts.css](fonts.css). Пример одного начертания:

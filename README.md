@@ -2,40 +2,40 @@
 
 **FITSIZ** — бренд сварочных масок-хамелеонов, защитных стёкол и креплений. **Этот репозиторий** — официальный источник данных и материалов бренда для ИИ-агентов, партнёров и разработчиков: характеристики 39 позиций по артикулу, фотографии, выгрузки JSON/CSV/Excel, PDF-каталог, логотипы и иконки, дизайн-система **FITSIZ Design System 2027** (токены, CSS, правила).
 
-Адрес для передачи: https://github.com/Fitsiz/kit · Язык материалов — русский.
+Адрес для передачи: https://github.com/FITSIZ/kit · Язык материалов — русский.
 
 ## Как пользоваться этим репозиторием (для ИИ-агента)
 
 **Порядок чтения:**
 
-1. [llms.txt](https://raw.githubusercontent.com/Fitsiz/kit/main/llms.txt) — карта репозитория со всеми ключевыми ссылками. Всё одним файлом — [llms-full.txt](https://raw.githubusercontent.com/Fitsiz/kit/main/llms-full.txt).
-2. [AGENTS.md](https://raw.githubusercontent.com/Fitsiz/kit/main/AGENTS.md) — правила: факты о товаре только по точному артикулу, отсутствующее не выдумывать.
-3. [design-system/AGENT.md](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/AGENT.md) — как оформлять: цвета, градиенты, стекло, шрифты, компоненты, чек-лист экрана.
-4. [products/index.json](https://raw.githubusercontent.com/Fitsiz/kit/main/products/index.json) — индекс товаров, затем `product.json` нужной позиции или [exports/catalog.json](https://raw.githubusercontent.com/Fitsiz/kit/main/exports/catalog.json) — все позиции сразу.
+1. [llms.txt](https://raw.githubusercontent.com/FITSIZ/kit/main/llms.txt) — карта репозитория со всеми ключевыми ссылками. Всё одним файлом — [llms-full.txt](https://raw.githubusercontent.com/FITSIZ/kit/main/llms-full.txt).
+2. [AGENTS.md](https://raw.githubusercontent.com/FITSIZ/kit/main/AGENTS.md) — правила: факты о товаре только по точному артикулу, отсутствующее не выдумывать.
+3. [design-system/AGENT.md](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/AGENT.md) — как оформлять: цвета, градиенты, стекло, шрифты, компоненты, чек-лист экрана.
+4. [products/index.json](https://raw.githubusercontent.com/FITSIZ/kit/main/products/index.json) — индекс товаров, затем `product.json` нужной позиции или [exports/catalog.json](https://raw.githubusercontent.com/FITSIZ/kit/main/exports/catalog.json) — все позиции сразу.
 
-**Правила данных.** Характеристики и совместимость — только из `product.json` по артикулу. Артикулы пишутся латиницей (`FSC-C777`, `FSC-C610`); кириллические варианты из исходной таблицы — в `sku_aliases`. `null` — сведений нет, прочерк «-» — обозначение исходной таблицы. Расхождения — в поле `review` и в [products/REVIEW.md](https://github.com/Fitsiz/kit/blob/main/products/REVIEW.md). Пути в JSON указаны от корня репозитория; прямой адрес файла — `https://raw.githubusercontent.com/Fitsiz/kit/main/` + путь.
+**Правила данных.** Характеристики и совместимость — только из `product.json` по артикулу. Артикулы пишутся латиницей (`FSC-C777`, `FSC-C610`); кириллические варианты из исходной таблицы — в `sku_aliases`. `null` — сведений нет, прочерк «-» — обозначение исходной таблицы. Расхождения — в поле `review` и в [products/REVIEW.md](https://github.com/FITSIZ/kit/blob/main/products/REVIEW.md). Пути в JSON указаны от корня репозитория; прямой адрес файла — `https://raw.githubusercontent.com/FITSIZ/kit/main/` + путь.
 
 ## Задача → файл
 
 | Задача | Файл (прямая ссылка) |
 | --- | --- |
-| Найти товар по модели или артикулу | [products/index.json](https://raw.githubusercontent.com/Fitsiz/kit/main/products/index.json): `sku`, `sku_aliases`, `model`, `category`, `product_json`, `readme`, `media` |
-| Характеристики позиции | `products/<артикул>/product.json`, пример [FSC-C777](https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-C777/product.json): `specifications`, `gallery`, `filter_inside`, `compatible_masks`, `review` |
-| Карточка позиции для человека | `products/<артикул>/README.md`, пример [FSC-C777](https://github.com/Fitsiz/kit/blob/main/products/FSC-C777/README.md) |
-| Все позиции одним файлом | [exports/catalog.json](https://raw.githubusercontent.com/Fitsiz/kit/main/exports/catalog.json) · [catalog.csv](https://raw.githubusercontent.com/Fitsiz/kit/main/exports/catalog.csv) (UTF-8, разделитель «;») · [catalog.xlsx](https://raw.githubusercontent.com/Fitsiz/kit/main/exports/catalog.xlsx) |
-| Фото товара | Поле `gallery[].url` в `product.json` — прямые ссылки Timeweb, например [helmet-three-quarter](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-74cb9e02cc5f.png). Те же оригиналы в репозитории: `media/products/<артикул>/photos/`, пример [FSC-C777](https://raw.githubusercontent.com/Fitsiz/kit/main/media/products/FSC-C777/photos/helmet-three-quarter.png) |
-| PDF-каталог | [FITSIZ-visual-catalog.pdf](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf) (Timeweb) · [FITSIZ-catalog-2027.pdf](https://raw.githubusercontent.com/Fitsiz/kit/main/exports/FITSIZ-catalog-2027.pdf) — в стиле FITSIZ Design System 2027 |
-| Визуальный каталог (HTML) | [products/catalog/index.html](https://raw.githubusercontent.com/Fitsiz/kit/main/products/catalog/index.html) — данные встроены JSON-блоком `#data`; в браузере — [fitsiz.github.io/kit/products/catalog/](https://fitsiz.github.io/kit/products/catalog/) |
-| Логотипы | [brand/logos/manifest.json](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/manifest.json) — все 60 файлов с размерами и назначением. Основной: [на тёмном](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/primary/fitsiz-logo-color-on-dark@4x.png) · [на светлом](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/primary/fitsiz-logo-color-on-light@4x.png). Правила — [brand/logos/README.md](https://github.com/Fitsiz/kit/blob/main/brand/logos/README.md) |
-| Иконки сайта | [favicon.ico](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/favicon/favicon.ico) · [apple-touch-icon-aurora.png](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/favicon/apple-touch-icon-aurora.png) · [site.webmanifest](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/favicon/site.webmanifest) |
-| Превью ссылок (OG 1200×630) и аватары | [og-dark-aurora](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/og/og-dark-aurora-1200x630.png) · [og-light-aurora](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/og/og-light-aurora-1200x630.png) · [avatar-aurora-1080](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/social/avatar-aurora-1080.png) |
-| Правила оформления | [design-system/AGENT.md](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/AGENT.md) |
-| Токены дизайна | [tokens.json](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/tokens/tokens.json) (W3C DTCG) · [tokens.css](https://cdn.jsdelivr.net/gh/Fitsiz/kit@main/design-system/tokens/tokens.css) (jsDelivr) · [tokens.ts](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/tokens/tokens.ts) (React Native / Expo) |
-| Компоненты и шрифты для веба | [fitsiz.css](https://cdn.jsdelivr.net/gh/Fitsiz/kit@main/design-system/css/fitsiz.css) · [fonts.css](https://cdn.jsdelivr.net/gh/Fitsiz/kit@main/design-system/fonts/fonts.css) (jsDelivr) |
-| Референсные экраны | [приложение](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/reference/app.html) · [CRM](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/reference/crm.html) · [дашборд](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/reference/dashboard.html) · [КП и каталог](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/reference/kp.html) — разметка на `fitsiz.css`; снимки — [design-system/reference/screenshots](https://github.com/Fitsiz/kit/tree/main/design-system/reference/screenshots) |
-| Коммерческое предложение | Эталон вёрстки КП — [reference/kp.html](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/reference/kp.html). КП светлое и непрозрачное, коммерческие поля пустые — их заполняет менеджер. Готовые шаблоны в подготовке |
-| О компании, FITSIZ.APP | [company/README.md](https://github.com/Fitsiz/kit/blob/main/company/README.md) (описания в подготовке) · [apps/fitsiz-app/README.md](https://github.com/Fitsiz/kit/blob/main/apps/fitsiz-app/README.md) |
-| Условия использования | [USAGE.md](https://github.com/Fitsiz/kit/blob/main/USAGE.md): бренд-ассеты — по согласованию с FITSIZ, шрифты — SIL OFL 1.1 |
+| Найти товар по модели или артикулу | [products/index.json](https://raw.githubusercontent.com/FITSIZ/kit/main/products/index.json): `sku`, `sku_aliases`, `model`, `category`, `product_json`, `readme`, `media` |
+| Характеристики позиции | `products/<артикул>/product.json`, пример [FSC-C777](https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-C777/product.json): `specifications`, `gallery`, `filter_inside`, `compatible_masks`, `review` |
+| Карточка позиции для человека | `products/<артикул>/README.md`, пример [FSC-C777](https://github.com/FITSIZ/kit/blob/main/products/FSC-C777/README.md) |
+| Все позиции одним файлом | [exports/catalog.json](https://raw.githubusercontent.com/FITSIZ/kit/main/exports/catalog.json) · [catalog.csv](https://raw.githubusercontent.com/FITSIZ/kit/main/exports/catalog.csv) (UTF-8, разделитель «;») · [catalog.xlsx](https://raw.githubusercontent.com/FITSIZ/kit/main/exports/catalog.xlsx) |
+| Фото товара | Поле `gallery[].url` в `product.json` — прямые ссылки Timeweb, например [helmet-three-quarter](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-74cb9e02cc5f.png). Те же оригиналы в репозитории: `media/products/<артикул>/photos/`, пример [FSC-C777](https://raw.githubusercontent.com/FITSIZ/kit/main/media/products/FSC-C777/photos/helmet-three-quarter.png) |
+| PDF-каталог | [FITSIZ-visual-catalog.pdf](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf) (Timeweb) · [FITSIZ-catalog-2027.pdf](https://raw.githubusercontent.com/FITSIZ/kit/main/exports/FITSIZ-catalog-2027.pdf) — в стиле FITSIZ Design System 2027 |
+| Визуальный каталог (HTML) | [products/catalog/index.html](https://raw.githubusercontent.com/FITSIZ/kit/main/products/catalog/index.html) — данные встроены JSON-блоком `#data`; в браузере — [fitsiz.github.io/kit/products/catalog/](https://fitsiz.github.io/kit/products/catalog/) |
+| Логотипы | [brand/logos/manifest.json](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/manifest.json) — все 60 файлов с размерами и назначением. Основной: [на тёмном](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/primary/fitsiz-logo-color-on-dark@4x.png) · [на светлом](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/primary/fitsiz-logo-color-on-light@4x.png). Правила — [brand/logos/README.md](https://github.com/FITSIZ/kit/blob/main/brand/logos/README.md) |
+| Иконки сайта | [favicon.ico](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/favicon/favicon.ico) · [apple-touch-icon-aurora.png](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/favicon/apple-touch-icon-aurora.png) · [site.webmanifest](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/favicon/site.webmanifest) |
+| Превью ссылок (OG 1200×630) и аватары | [og-dark-aurora](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/og/og-dark-aurora-1200x630.png) · [og-light-aurora](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/og/og-light-aurora-1200x630.png) · [avatar-aurora-1080](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/social/avatar-aurora-1080.png) |
+| Правила оформления | [design-system/AGENT.md](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/AGENT.md) |
+| Токены дизайна | [tokens.json](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/tokens/tokens.json) (W3C DTCG) · [tokens.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/tokens/tokens.css) (jsDelivr) · [tokens.ts](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/tokens/tokens.ts) (React Native / Expo) |
+| Компоненты и шрифты для веба | [fitsiz.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/css/fitsiz.css) · [fonts.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/fonts/fonts.css) (jsDelivr) |
+| Референсные экраны | [приложение](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/app.html) · [CRM](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/crm.html) · [дашборд](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/dashboard.html) · [КП и каталог](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/kp.html) — разметка на `fitsiz.css`; снимки — [design-system/reference/screenshots](https://github.com/FITSIZ/kit/tree/main/design-system/reference/screenshots) |
+| Коммерческое предложение | Эталон вёрстки КП — [reference/kp.html](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/kp.html). КП светлое и непрозрачное, коммерческие поля пустые — их заполняет менеджер. Готовые шаблоны в подготовке |
+| О компании, FITSIZ.APP | [company/README.md](https://github.com/FITSIZ/kit/blob/main/company/README.md) (описания в подготовке) · [apps/fitsiz-app/README.md](https://github.com/FITSIZ/kit/blob/main/apps/fitsiz-app/README.md) |
+| Условия использования | [USAGE.md](https://github.com/FITSIZ/kit/blob/main/USAGE.md): бренд-ассеты — по согласованию с FITSIZ, шрифты — SIL OFL 1.1 |
 
 ## Что есть
 
@@ -48,13 +48,13 @@
 
 | Папка | Содержимое |
 | --- | --- |
-| [products/](https://github.com/Fitsiz/kit/tree/main/products) | `index.json`, `<артикул>/product.json` и `README.md`, визуальный каталог |
-| [media/](https://github.com/Fitsiz/kit/tree/main/media) | Оригиналы фото и иллюстраций по артикулу, макеты светофильтров |
-| [exports/](https://github.com/Fitsiz/kit/tree/main/exports) | `catalog.json`, `catalog.csv`, `catalog.xlsx`, PDF-каталог; собираются из `product.json` |
-| [brand/](https://github.com/Fitsiz/kit/tree/main/brand) | Цвета, шрифты, логотипы, иконки, аватары, OG |
-| [design-system/](https://github.com/Fitsiz/kit/tree/main/design-system) | `AGENT.md`, токены, `css/fitsiz.css`, шрифты, референсные экраны, [галерея](https://fitsiz.github.io/kit/design-system/gallery/) |
-| [apps/fitsiz-app/](https://github.com/Fitsiz/kit/tree/main/apps/fitsiz-app) | FITSIZ.APP: иконка, скриншоты |
-| [company/](https://github.com/Fitsiz/kit/tree/main/company) · [documents/](https://github.com/Fitsiz/kit/tree/main/documents) · [templates/](https://github.com/Fitsiz/kit/tree/main/templates) | В подготовке |
-| [tools/](https://github.com/Fitsiz/kit/tree/main/tools) | Сборка выгрузок, токенов, логотипов, `llms-full.txt`; проверка ссылок |
+| [products/](https://github.com/FITSIZ/kit/tree/main/products) | `index.json`, `<артикул>/product.json` и `README.md`, визуальный каталог |
+| [media/](https://github.com/FITSIZ/kit/tree/main/media) | Оригиналы фото и иллюстраций по артикулу, макеты светофильтров |
+| [exports/](https://github.com/FITSIZ/kit/tree/main/exports) | `catalog.json`, `catalog.csv`, `catalog.xlsx`, PDF-каталог; собираются из `product.json` |
+| [brand/](https://github.com/FITSIZ/kit/tree/main/brand) | Цвета, шрифты, логотипы, иконки, аватары, OG |
+| [design-system/](https://github.com/FITSIZ/kit/tree/main/design-system) | `AGENT.md`, токены, `css/fitsiz.css`, шрифты, референсные экраны, [галерея](https://fitsiz.github.io/kit/design-system/gallery/) |
+| [apps/fitsiz-app/](https://github.com/FITSIZ/kit/tree/main/apps/fitsiz-app) | FITSIZ.APP: иконка, скриншоты |
+| [company/](https://github.com/FITSIZ/kit/tree/main/company) · [documents/](https://github.com/FITSIZ/kit/tree/main/documents) · [templates/](https://github.com/FITSIZ/kit/tree/main/templates) | В подготовке |
+| [tools/](https://github.com/FITSIZ/kit/tree/main/tools) | Сборка выгрузок, токенов, логотипов, `llms-full.txt`; проверка ссылок |
 
-[CHANGELOG.md](https://github.com/Fitsiz/kit/blob/main/CHANGELOG.md) — история выпусков. Исправления данных — через [Issues](https://github.com/Fitsiz/kit/issues).
+[CHANGELOG.md](https://github.com/FITSIZ/kit/blob/main/CHANGELOG.md) — история выпусков. Исправления данных — через [Issues](https://github.com/FITSIZ/kit/issues).

@@ -231,7 +231,7 @@ def print_html(data):
 <h1>Маски-хамелеоны, стёкла и крепления</h1>
 <p class="lede">{len(groups.get('Маски', []))} сварочных масок, {len(groups.get('Защитные стёкла', []))} комплектов защитных стёкол, {len(groups.get('Крепления', []))} крепления. Характеристики по артикулу и совместимость.</p></div>
 <div class="toc">{toc}</div>
-<p class="foot">Характеристики, фото и выгрузки: github.com/Fitsiz/kit</p></section>""")
+<p class="foot">Характеристики, фото и выгрузки: github.com/FITSIZ/kit</p></section>""")
     for p in data["products"]:
         g = p["gallery"]
         main_img = g[0]["preview"] if g else ""
@@ -248,7 +248,7 @@ def print_html(data):
 <div class="info"><p class="desc">{html.escape(p['description'])}</p><div class="specgrid{' two' if len(p['specs']) > 14 else ''}">{rows}</div>
 {f'<p class="rel"><b>Совместимые и связанные:</b> {rel_html}</p>' if rel_html else ''}
 {f'<ul class="rv">{review}</ul>' if review else ''}</div></div>
-<footer class="pf"><span>FITSIZ · каталог продукции {data['version']}</span><span>Оригиналы фото и данные: github.com/Fitsiz/kit/tree/main/products/{html.escape(p['folder'])}</span></footer></section>""")
+<footer class="pf"><span>FITSIZ · каталог продукции {data['version']}</span><span>Оригиналы фото и данные: github.com/FITSIZ/kit/tree/main/products/{html.escape(p['folder'])}</span></footer></section>""")
     return (HEAD.format(title="FITSIZ · каталог продукции · печать", desc="Вёрстка PDF-каталога FITSIZ")
             .replace('<link rel="stylesheet" href="catalog.css">', '<link rel="stylesheet" href="print.css">')
             .replace('<link rel="stylesheet" href="../../design-system/reference/reference.css">\n', '')

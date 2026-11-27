@@ -1,50 +1,50 @@
 # FITSIZ Kit — полный текст для нейросетей
 
-> Склейка ключевых документов репозитория https://github.com/Fitsiz/kit и сводки каталога. Источник правды — исходные файлы; этот файл собирает tools/build_llms.py.
+> Склейка ключевых документов репозитория https://github.com/FITSIZ/kit и сводки каталога. Источник правды — исходные файлы; этот файл собирает tools/build_llms.py.
 
 
 ================================================================================
-Файл: README.md · https://raw.githubusercontent.com/Fitsiz/kit/main/README.md
+Файл: README.md · https://raw.githubusercontent.com/FITSIZ/kit/main/README.md
 ================================================================================
 
 # FITSIZ Kit
 
 **FITSIZ** — бренд сварочных масок-хамелеонов, защитных стёкол и креплений. **Этот репозиторий** — официальный источник данных и материалов бренда для ИИ-агентов, партнёров и разработчиков: характеристики 39 позиций по артикулу, фотографии, выгрузки JSON/CSV/Excel, PDF-каталог, логотипы и иконки, дизайн-система **FITSIZ Design System 2027** (токены, CSS, правила).
 
-Адрес для передачи: https://github.com/Fitsiz/kit · Язык материалов — русский.
+Адрес для передачи: https://github.com/FITSIZ/kit · Язык материалов — русский.
 
 ## Как пользоваться этим репозиторием (для ИИ-агента)
 
 **Порядок чтения:**
 
-1. [llms.txt](https://raw.githubusercontent.com/Fitsiz/kit/main/llms.txt) — карта репозитория со всеми ключевыми ссылками. Всё одним файлом — [llms-full.txt](https://raw.githubusercontent.com/Fitsiz/kit/main/llms-full.txt).
-2. [AGENTS.md](https://raw.githubusercontent.com/Fitsiz/kit/main/AGENTS.md) — правила: факты о товаре только по точному артикулу, отсутствующее не выдумывать.
-3. [design-system/AGENT.md](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/AGENT.md) — как оформлять: цвета, градиенты, стекло, шрифты, компоненты, чек-лист экрана.
-4. [products/index.json](https://raw.githubusercontent.com/Fitsiz/kit/main/products/index.json) — индекс товаров, затем `product.json` нужной позиции или [exports/catalog.json](https://raw.githubusercontent.com/Fitsiz/kit/main/exports/catalog.json) — все позиции сразу.
+1. [llms.txt](https://raw.githubusercontent.com/FITSIZ/kit/main/llms.txt) — карта репозитория со всеми ключевыми ссылками. Всё одним файлом — [llms-full.txt](https://raw.githubusercontent.com/FITSIZ/kit/main/llms-full.txt).
+2. [AGENTS.md](https://raw.githubusercontent.com/FITSIZ/kit/main/AGENTS.md) — правила: факты о товаре только по точному артикулу, отсутствующее не выдумывать.
+3. [design-system/AGENT.md](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/AGENT.md) — как оформлять: цвета, градиенты, стекло, шрифты, компоненты, чек-лист экрана.
+4. [products/index.json](https://raw.githubusercontent.com/FITSIZ/kit/main/products/index.json) — индекс товаров, затем `product.json` нужной позиции или [exports/catalog.json](https://raw.githubusercontent.com/FITSIZ/kit/main/exports/catalog.json) — все позиции сразу.
 
-**Правила данных.** Характеристики и совместимость — только из `product.json` по артикулу. Артикулы пишутся латиницей (`FSC-C777`, `FSC-C610`); кириллические варианты из исходной таблицы — в `sku_aliases`. `null` — сведений нет, прочерк «-» — обозначение исходной таблицы. Расхождения — в поле `review` и в [products/REVIEW.md](https://github.com/Fitsiz/kit/blob/main/products/REVIEW.md). Пути в JSON указаны от корня репозитория; прямой адрес файла — `https://raw.githubusercontent.com/Fitsiz/kit/main/` + путь.
+**Правила данных.** Характеристики и совместимость — только из `product.json` по артикулу. Артикулы пишутся латиницей (`FSC-C777`, `FSC-C610`); кириллические варианты из исходной таблицы — в `sku_aliases`. `null` — сведений нет, прочерк «-» — обозначение исходной таблицы. Расхождения — в поле `review` и в [products/REVIEW.md](https://github.com/FITSIZ/kit/blob/main/products/REVIEW.md). Пути в JSON указаны от корня репозитория; прямой адрес файла — `https://raw.githubusercontent.com/FITSIZ/kit/main/` + путь.
 
 ## Задача → файл
 
 | Задача | Файл (прямая ссылка) |
 | --- | --- |
-| Найти товар по модели или артикулу | [products/index.json](https://raw.githubusercontent.com/Fitsiz/kit/main/products/index.json): `sku`, `sku_aliases`, `model`, `category`, `product_json`, `readme`, `media` |
-| Характеристики позиции | `products/<артикул>/product.json`, пример [FSC-C777](https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-C777/product.json): `specifications`, `gallery`, `filter_inside`, `compatible_masks`, `review` |
-| Карточка позиции для человека | `products/<артикул>/README.md`, пример [FSC-C777](https://github.com/Fitsiz/kit/blob/main/products/FSC-C777/README.md) |
-| Все позиции одним файлом | [exports/catalog.json](https://raw.githubusercontent.com/Fitsiz/kit/main/exports/catalog.json) · [catalog.csv](https://raw.githubusercontent.com/Fitsiz/kit/main/exports/catalog.csv) (UTF-8, разделитель «;») · [catalog.xlsx](https://raw.githubusercontent.com/Fitsiz/kit/main/exports/catalog.xlsx) |
-| Фото товара | Поле `gallery[].url` в `product.json` — прямые ссылки Timeweb, например [helmet-three-quarter](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-74cb9e02cc5f.png). Те же оригиналы в репозитории: `media/products/<артикул>/photos/`, пример [FSC-C777](https://raw.githubusercontent.com/Fitsiz/kit/main/media/products/FSC-C777/photos/helmet-three-quarter.png) |
-| PDF-каталог | [FITSIZ-visual-catalog.pdf](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf) (Timeweb) · [FITSIZ-catalog-2027.pdf](https://raw.githubusercontent.com/Fitsiz/kit/main/exports/FITSIZ-catalog-2027.pdf) — в стиле FITSIZ Design System 2027 |
-| Визуальный каталог (HTML) | [products/catalog/index.html](https://raw.githubusercontent.com/Fitsiz/kit/main/products/catalog/index.html) — данные встроены JSON-блоком `#data`; в браузере — [fitsiz.github.io/kit/products/catalog/](https://fitsiz.github.io/kit/products/catalog/) |
-| Логотипы | [brand/logos/manifest.json](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/manifest.json) — все 60 файлов с размерами и назначением. Основной: [на тёмном](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/primary/fitsiz-logo-color-on-dark@4x.png) · [на светлом](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/primary/fitsiz-logo-color-on-light@4x.png). Правила — [brand/logos/README.md](https://github.com/Fitsiz/kit/blob/main/brand/logos/README.md) |
-| Иконки сайта | [favicon.ico](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/favicon/favicon.ico) · [apple-touch-icon-aurora.png](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/favicon/apple-touch-icon-aurora.png) · [site.webmanifest](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/favicon/site.webmanifest) |
-| Превью ссылок (OG 1200×630) и аватары | [og-dark-aurora](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/og/og-dark-aurora-1200x630.png) · [og-light-aurora](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/og/og-light-aurora-1200x630.png) · [avatar-aurora-1080](https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/social/avatar-aurora-1080.png) |
-| Правила оформления | [design-system/AGENT.md](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/AGENT.md) |
-| Токены дизайна | [tokens.json](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/tokens/tokens.json) (W3C DTCG) · [tokens.css](https://cdn.jsdelivr.net/gh/Fitsiz/kit@main/design-system/tokens/tokens.css) (jsDelivr) · [tokens.ts](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/tokens/tokens.ts) (React Native / Expo) |
-| Компоненты и шрифты для веба | [fitsiz.css](https://cdn.jsdelivr.net/gh/Fitsiz/kit@main/design-system/css/fitsiz.css) · [fonts.css](https://cdn.jsdelivr.net/gh/Fitsiz/kit@main/design-system/fonts/fonts.css) (jsDelivr) |
-| Референсные экраны | [приложение](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/reference/app.html) · [CRM](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/reference/crm.html) · [дашборд](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/reference/dashboard.html) · [КП и каталог](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/reference/kp.html) — разметка на `fitsiz.css`; снимки — [design-system/reference/screenshots](https://github.com/Fitsiz/kit/tree/main/design-system/reference/screenshots) |
-| Коммерческое предложение | Эталон вёрстки КП — [reference/kp.html](https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/reference/kp.html). КП светлое и непрозрачное, коммерческие поля пустые — их заполняет менеджер. Готовые шаблоны в подготовке |
-| О компании, FITSIZ.APP | [company/README.md](https://github.com/Fitsiz/kit/blob/main/company/README.md) (описания в подготовке) · [apps/fitsiz-app/README.md](https://github.com/Fitsiz/kit/blob/main/apps/fitsiz-app/README.md) |
-| Условия использования | [USAGE.md](https://github.com/Fitsiz/kit/blob/main/USAGE.md): бренд-ассеты — по согласованию с FITSIZ, шрифты — SIL OFL 1.1 |
+| Найти товар по модели или артикулу | [products/index.json](https://raw.githubusercontent.com/FITSIZ/kit/main/products/index.json): `sku`, `sku_aliases`, `model`, `category`, `product_json`, `readme`, `media` |
+| Характеристики позиции | `products/<артикул>/product.json`, пример [FSC-C777](https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-C777/product.json): `specifications`, `gallery`, `filter_inside`, `compatible_masks`, `review` |
+| Карточка позиции для человека | `products/<артикул>/README.md`, пример [FSC-C777](https://github.com/FITSIZ/kit/blob/main/products/FSC-C777/README.md) |
+| Все позиции одним файлом | [exports/catalog.json](https://raw.githubusercontent.com/FITSIZ/kit/main/exports/catalog.json) · [catalog.csv](https://raw.githubusercontent.com/FITSIZ/kit/main/exports/catalog.csv) (UTF-8, разделитель «;») · [catalog.xlsx](https://raw.githubusercontent.com/FITSIZ/kit/main/exports/catalog.xlsx) |
+| Фото товара | Поле `gallery[].url` в `product.json` — прямые ссылки Timeweb, например [helmet-three-quarter](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-74cb9e02cc5f.png). Те же оригиналы в репозитории: `media/products/<артикул>/photos/`, пример [FSC-C777](https://raw.githubusercontent.com/FITSIZ/kit/main/media/products/FSC-C777/photos/helmet-three-quarter.png) |
+| PDF-каталог | [FITSIZ-visual-catalog.pdf](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf) (Timeweb) · [FITSIZ-catalog-2027.pdf](https://raw.githubusercontent.com/FITSIZ/kit/main/exports/FITSIZ-catalog-2027.pdf) — в стиле FITSIZ Design System 2027 |
+| Визуальный каталог (HTML) | [products/catalog/index.html](https://raw.githubusercontent.com/FITSIZ/kit/main/products/catalog/index.html) — данные встроены JSON-блоком `#data`; в браузере — [fitsiz.github.io/kit/products/catalog/](https://fitsiz.github.io/kit/products/catalog/) |
+| Логотипы | [brand/logos/manifest.json](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/manifest.json) — все 60 файлов с размерами и назначением. Основной: [на тёмном](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/primary/fitsiz-logo-color-on-dark@4x.png) · [на светлом](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/primary/fitsiz-logo-color-on-light@4x.png). Правила — [brand/logos/README.md](https://github.com/FITSIZ/kit/blob/main/brand/logos/README.md) |
+| Иконки сайта | [favicon.ico](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/favicon/favicon.ico) · [apple-touch-icon-aurora.png](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/favicon/apple-touch-icon-aurora.png) · [site.webmanifest](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/favicon/site.webmanifest) |
+| Превью ссылок (OG 1200×630) и аватары | [og-dark-aurora](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/og/og-dark-aurora-1200x630.png) · [og-light-aurora](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/og/og-light-aurora-1200x630.png) · [avatar-aurora-1080](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/social/avatar-aurora-1080.png) |
+| Правила оформления | [design-system/AGENT.md](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/AGENT.md) |
+| Токены дизайна | [tokens.json](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/tokens/tokens.json) (W3C DTCG) · [tokens.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/tokens/tokens.css) (jsDelivr) · [tokens.ts](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/tokens/tokens.ts) (React Native / Expo) |
+| Компоненты и шрифты для веба | [fitsiz.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/css/fitsiz.css) · [fonts.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/fonts/fonts.css) (jsDelivr) |
+| Референсные экраны | [приложение](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/app.html) · [CRM](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/crm.html) · [дашборд](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/dashboard.html) · [КП и каталог](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/kp.html) — разметка на `fitsiz.css`; снимки — [design-system/reference/screenshots](https://github.com/FITSIZ/kit/tree/main/design-system/reference/screenshots) |
+| Коммерческое предложение | Эталон вёрстки КП — [reference/kp.html](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/kp.html). КП светлое и непрозрачное, коммерческие поля пустые — их заполняет менеджер. Готовые шаблоны в подготовке |
+| О компании, FITSIZ.APP | [company/README.md](https://github.com/FITSIZ/kit/blob/main/company/README.md) (описания в подготовке) · [apps/fitsiz-app/README.md](https://github.com/FITSIZ/kit/blob/main/apps/fitsiz-app/README.md) |
+| Условия использования | [USAGE.md](https://github.com/FITSIZ/kit/blob/main/USAGE.md): бренд-ассеты — по согласованию с FITSIZ, шрифты — SIL OFL 1.1 |
 
 ## Что есть
 
@@ -57,20 +57,20 @@
 
 | Папка | Содержимое |
 | --- | --- |
-| [products/](https://github.com/Fitsiz/kit/tree/main/products) | `index.json`, `<артикул>/product.json` и `README.md`, визуальный каталог |
-| [media/](https://github.com/Fitsiz/kit/tree/main/media) | Оригиналы фото и иллюстраций по артикулу, макеты светофильтров |
-| [exports/](https://github.com/Fitsiz/kit/tree/main/exports) | `catalog.json`, `catalog.csv`, `catalog.xlsx`, PDF-каталог; собираются из `product.json` |
-| [brand/](https://github.com/Fitsiz/kit/tree/main/brand) | Цвета, шрифты, логотипы, иконки, аватары, OG |
-| [design-system/](https://github.com/Fitsiz/kit/tree/main/design-system) | `AGENT.md`, токены, `css/fitsiz.css`, шрифты, референсные экраны, [галерея](https://fitsiz.github.io/kit/design-system/gallery/) |
-| [apps/fitsiz-app/](https://github.com/Fitsiz/kit/tree/main/apps/fitsiz-app) | FITSIZ.APP: иконка, скриншоты |
-| [company/](https://github.com/Fitsiz/kit/tree/main/company) · [documents/](https://github.com/Fitsiz/kit/tree/main/documents) · [templates/](https://github.com/Fitsiz/kit/tree/main/templates) | В подготовке |
-| [tools/](https://github.com/Fitsiz/kit/tree/main/tools) | Сборка выгрузок, токенов, логотипов, `llms-full.txt`; проверка ссылок |
+| [products/](https://github.com/FITSIZ/kit/tree/main/products) | `index.json`, `<артикул>/product.json` и `README.md`, визуальный каталог |
+| [media/](https://github.com/FITSIZ/kit/tree/main/media) | Оригиналы фото и иллюстраций по артикулу, макеты светофильтров |
+| [exports/](https://github.com/FITSIZ/kit/tree/main/exports) | `catalog.json`, `catalog.csv`, `catalog.xlsx`, PDF-каталог; собираются из `product.json` |
+| [brand/](https://github.com/FITSIZ/kit/tree/main/brand) | Цвета, шрифты, логотипы, иконки, аватары, OG |
+| [design-system/](https://github.com/FITSIZ/kit/tree/main/design-system) | `AGENT.md`, токены, `css/fitsiz.css`, шрифты, референсные экраны, [галерея](https://fitsiz.github.io/kit/design-system/gallery/) |
+| [apps/fitsiz-app/](https://github.com/FITSIZ/kit/tree/main/apps/fitsiz-app) | FITSIZ.APP: иконка, скриншоты |
+| [company/](https://github.com/FITSIZ/kit/tree/main/company) · [documents/](https://github.com/FITSIZ/kit/tree/main/documents) · [templates/](https://github.com/FITSIZ/kit/tree/main/templates) | В подготовке |
+| [tools/](https://github.com/FITSIZ/kit/tree/main/tools) | Сборка выгрузок, токенов, логотипов, `llms-full.txt`; проверка ссылок |
 
-[CHANGELOG.md](https://github.com/Fitsiz/kit/blob/main/CHANGELOG.md) — история выпусков. Исправления данных — через [Issues](https://github.com/Fitsiz/kit/issues).
+[CHANGELOG.md](https://github.com/FITSIZ/kit/blob/main/CHANGELOG.md) — история выпусков. Исправления данных — через [Issues](https://github.com/FITSIZ/kit/issues).
 
 
 ================================================================================
-Файл: AGENTS.md · https://raw.githubusercontent.com/Fitsiz/kit/main/AGENTS.md
+Файл: AGENTS.md · https://raw.githubusercontent.com/FITSIZ/kit/main/AGENTS.md
 ================================================================================
 
 # FITSIZ Kit · правила работы
@@ -96,7 +96,7 @@ FITSIZ Kit — официальный публичный набор матери
 
 ## Работа с GitHub
 
-Единственный целевой аккаунт — `Fitsiz`, единственный адрес записи — `https://github.com/Fitsiz/kit`. Перед любой удалённой записью проверь действующего пользователя и фактическое назначение операции. Публикация, изменения рабочих настроек, доступа или базы, а также удаление требуют плана и явного подтверждения владельца. Секреты хранятся вне переписки и репозитория. В коммит включай только просмотренные файлы по явным путям.
+Единственный целевой аккаунт — `FITSIZ`, единственный адрес записи — `https://github.com/FITSIZ/kit`. Перед любой удалённой записью проверь действующего пользователя и фактическое назначение операции. Публикация, изменения рабочих настроек, доступа или базы, а также удаление требуют плана и явного подтверждения владельца. Секреты хранятся вне переписки и репозитория. В коммит включай только просмотренные файлы по явным путям.
 
 ## Готовый результат
 
@@ -104,7 +104,7 @@ FITSIZ Kit — официальный публичный набор матери
 
 
 ================================================================================
-Файл: design-system/AGENT.md · https://raw.githubusercontent.com/Fitsiz/kit/main/design-system/AGENT.md
+Файл: design-system/AGENT.md · https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/AGENT.md
 ================================================================================
 
 # FITSIZ Design System 2027 — описание для ИИ-агентов
@@ -401,7 +401,7 @@ FITSIZ Kit — официальный публичный набор матери
 
 
 ================================================================================
-Файл: brand/logos/README.md · https://raw.githubusercontent.com/Fitsiz/kit/main/brand/logos/README.md
+Файл: brand/logos/README.md · https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/README.md
 ================================================================================
 
 # Логотипы FITSIZ
@@ -551,7 +551,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 
 
 ================================================================================
-Файл: USAGE.md · https://raw.githubusercontent.com/Fitsiz/kit/main/USAGE.md
+Файл: USAGE.md · https://raw.githubusercontent.com/FITSIZ/kit/main/USAGE.md
 ================================================================================
 
 # Правила использования
@@ -564,7 +564,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 | Код и токены дизайн-системы: `tokens/`, `css/`, страницы галереи и референсов, скрипты `tools/` | `design-system/`, `tools/` | Лицензия владельцем пока не определена. До её публикации — использование по согласованию с FITSIZ |
 | Шрифты Russo One, Inter, JetBrains Mono | `design-system/fonts/` | [SIL Open Font License 1.1](design-system/fonts/README.md): свободное использование, встраивание и распространение вместе с текстом лицензии; файлы шрифтов нельзя продавать отдельно |
 
-Вопросы об использовании и исправления данных — через [Issues](https://github.com/Fitsiz/kit/issues).
+Вопросы об использовании и исправления данных — через [Issues](https://github.com/FITSIZ/kit/issues).
 
 ## Правила, которые действуют уже сейчас
 
@@ -575,12 +575,12 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 
 
 ================================================================================
-Сводка каталога · https://raw.githubusercontent.com/Fitsiz/kit/main/exports/catalog.json
+Сводка каталога · https://raw.githubusercontent.com/FITSIZ/kit/main/exports/catalog.json
 ================================================================================
 
 # Сводка каталога FITSIZ (exports/catalog.json, выпуск 1.0.0 от 2026-11-27)
 
-Позиций: 39. Полные данные позиции: https://raw.githubusercontent.com/Fitsiz/kit/main/products/<артикул>/product.json. Значение «-» — обозначение исходной таблицы; отсутствующие поля не указаны.
+Позиций: 39. Полные данные позиции: https://raw.githubusercontent.com/FITSIZ/kit/main/products/<артикул>/product.json. Значение «-» — обозначение исходной таблицы; отсутствующие поля не указаны.
 
 ## FSC-D009 — ELEMENT DIN 9
 - Категория: mask
@@ -596,7 +596,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Внутреннее защитное стекло, артикул: -
 - Штрихкод EAN-13: 4660059744971
 - Гарантия: 12 мес
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-D009/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-D009/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-din9/filter-inside.png
 
 ## FSC-D010 — ELEMENT DIN 10
@@ -613,7 +613,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Внутреннее защитное стекло, артикул: -
 - Штрихкод EAN-13: 4660059745008
 - Гарантия: 12 мес
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-D010/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-D010/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/filter-inside-0322fafb462d.png
 
 ## FSC-D011 — ELEMENT DIN 11
@@ -630,7 +630,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Внутреннее защитное стекло, артикул: -
 - Штрихкод EAN-13: 4660059745015
 - Гарантия: 12 мес
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-D011/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-D011/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-4c581b21134b.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-din11/filter-inside.png
 
 ## FSC-FD010 — FLIP DIN 10
@@ -646,7 +646,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Внутреннее защитное стекло, артикул: -
 - Гарантия: 12 мес
 - Примечание: Лист масок указывает оголовье E-1 для STARTER BASE и трёх FLIP. На листе расходников эти четыре модели отсутствуют в списке FSC-E1.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-FD010/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-FD010/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/angle.png; Поднятая рамка: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-din10/flip-open-angle.jpg; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/filter-inside-0322fafb462d.png
 
 ## FSC-B101 — STARTER BASE
@@ -665,7 +665,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Гарантия: 12 мес
 - Примечание: В исходной таблице EAN-13 4610220309782 совпадает у STARTER BASE и FLIP BASE. Принадлежность к конкретной модели не подтверждена.
 - Примечание: Лист масок указывает оголовье E-1 для STARTER BASE и трёх FLIP. На листе расходников эти четыре модели отсутствуют в списке FSC-E1.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-B101/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-B101/product.json
 - Фото (2): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/helmet-three-quarter.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/filter-inside.png
 
 ## FSC-FB101 — FLIP BASE
@@ -682,7 +682,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Гарантия: 12 мес
 - Примечание: В исходной таблице EAN-13 4610220309782 совпадает у STARTER BASE и FLIP BASE. Принадлежность к конкретной модели не подтверждена.
 - Примечание: Лист масок указывает оголовье E-1 для STARTER BASE и трёх FLIP. На листе расходников эти четыре модели отсутствуют в списке FSC-E1.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-FB101/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-FB101/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/angle.png; Поднятая рамка: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/flip-open-angle.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/filter-inside.png
 
 ## FSC-S100 — ELEMENT STATIC
@@ -699,7 +699,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Внутреннее защитное стекло, артикул: FSC-9642IN
 - Штрихкод EAN-13: 4660059744193
 - Гарантия: 12 мес
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-S100/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-S100/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static/helmet-three-quarter.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static/helmet-inside.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static/filter-inside.png
 
 ## FSC-S400 — ELEMENT STATIC MAX
@@ -718,7 +718,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Гарантия: 12 мес
 - Примечание: На макете есть надпись «Сменная батарея». Таблица указывает только солнечную батарею. Тип сменного элемента требует подтверждения.
 - Примечание: Краткое название и маркировка — STATIC MAX. В строке полного наименования в таблице указано ELEMENT MAX.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-S400/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-S400/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-74cb9e02cc5f.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static-max/filter-inside.png
 
 ## FSC-C777 — ELEMENT CLASSIC
@@ -738,7 +738,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Гарантия: 12 мес
 - Примечание: В листе расходников встречается обозначение CLASSIC/LITE. В списке масок отдельной позиции LITE нет. Ссылки ведут на CLASSIC.
 - Примечание: В исходной таблице буква «С» после дефиса кириллическая. Основное написание — латинское FSC-C777, кириллический вариант FSC-С777 сохранён в sku_aliases для поиска.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-C777/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-C777/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-74cb9e02cc5f.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-classic/filter-inside.png
 
 ## FSC-C610 — ELEMENT HD COLOR
@@ -757,7 +757,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Штрихкод EAN-13: 4660059744599
 - Гарантия: 12 мес
 - Примечание: В исходной таблице буква «С» после дефиса кириллическая. Основное написание — латинское FSC-C610, кириллический вариант FSC-С610 сохранён в sku_aliases для поиска.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-C610/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-C610/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-a4c6b646f45b.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-color/filter-inside.png
 
 ## FSC-A710 — ELEMENT HD ARGON
@@ -775,7 +775,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Штрихкод EAN-13: 4660059744735
 - Гарантия: 12 мес
 - Примечание: У переключателя на макете подписано 5–9, в таблице нижний диапазон указан как DIN 5–8. Для публикации диапазона требуется сверка с паспортом.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-A710/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-A710/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-1250d1aa8da4.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-argon/filter-inside.png
 
 ## FSC-FP530 — FLIP PROGRAM
@@ -790,7 +790,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Модель оголовья: E-1
 - Гарантия: 12 мес
 - Примечание: Лист масок указывает оголовье E-1 для STARTER BASE и трёх FLIP. На листе расходников эти четыре модели отсутствуют в списке FSC-E1.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-FP530/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-FP530/product.json
 - Фото (3): Маска спереди: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/front.png; Поднятая рамка: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/flip-open-angle.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/filter-inside.png
 
 ## FSC-U810 — EXPAN HD ULTRA
@@ -809,7 +809,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Гарантия: 12 мес
 - Примечание: У переключателя на макете подписано 5–9, в таблице нижний диапазон указан как DIN 5–8. Для публикации диапазона требуется сверка с паспортом.
 - Примечание: В листе масок указан FSC-EXOUT. В листе расходников HD ULTRA и HD HYPER также перечислены у FSC-ELOUT. Совместимость этих двух масок с FSC-ELOUT требует подтверждения.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-U810/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-U810/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-56f2f0005afe.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-ultra/filter-inside.png
 
 ## FSC-H910 — EXPAN HD HYPER
@@ -828,7 +828,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Гарантия: 12 мес
 - Примечание: У переключателя на макете подписано 5–9, в таблице нижний диапазон указан как DIN 5–8. Для публикации диапазона требуется сверка с паспортом.
 - Примечание: В листе масок указан FSC-EXOUT. В листе расходников HD ULTRA и HD HYPER также перечислены у FSC-ELOUT. Совместимость этих двух масок с FSC-ELOUT требует подтверждения.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-H910/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-H910/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-56f2f0005afe.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-hyper/filter-inside.png
 
 ## FSC-S505 — ELEMENT HD SOLAR
@@ -845,7 +845,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Внутреннее защитное стекло, артикул: FSC-9443IN
 - Штрихкод EAN-13: 4660059746371
 - Гарантия: 12 мес
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-S505/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-S505/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-a4c6b646f45b.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-solar/filter-inside.png
 
 ## FSC-S605 — ELEMENT HD SPECTOR
@@ -862,7 +862,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Внутреннее защитное стекло, артикул: FSC-10242IN
 - Штрихкод EAN-13: 4610220309836
 - Гарантия: 12 мес
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-S605/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-S605/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-a4c6b646f45b.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-spector/filter-inside.png
 
 ## FSC-L615 — ELEMENT HD LUMEN
@@ -879,7 +879,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Внутреннее защитное стекло, артикул: FSC-10048IN
 - Штрихкод EAN-13: 4660059744728
 - Гарантия: 12 мес
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-L615/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-L615/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-1250d1aa8da4.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-lumen/filter-inside.png
 
 ## FSC-O705 — ELEMENT HD OPTIC
@@ -897,7 +897,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Штрихкод EAN-13: 4610220309843
 - Гарантия: 12 мес
 - Примечание: Нижний диапазон у переключателя обозначен 5–9. На нижней строке маркировки и в таблице указан диапазон 5–8.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-O705/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-O705/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-1250d1aa8da4.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-4b41c44128be.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-optic/filter-inside.png
 
 ## FSC-H905 — EXPAN HD HYPER PRO
@@ -914,7 +914,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Внутреннее защитное стекло, артикул: FSC-10685IN
 - Штрихкод EAN-13: 4660059746500
 - Гарантия: 12 мес
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-H905/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-H905/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-three-quarter-7793f80f5bb9.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/shared/helmet-inside-56f2f0005afe.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-hyper-pro/filter-inside.png
 
 ## FSC-M7000 — PROGRAM MASK TECH 7000
@@ -932,7 +932,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Штрихкод EAN-13: 4610220303001
 - Гарантия: 12 мес
 - Примечание: В строке индикатора низкого заряда в таблице стоит «внутренняя цифровая». Наличие и тип индикации требуют подтверждения.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-M7000/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-M7000/product.json
 - Фото (3): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-three-quarter.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/helmet-inside.png; Светофильтр изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/filter-inside.png
 
 ## FSC-M8000 — PROGRAM MASK PANORAMIC 8000
@@ -950,7 +950,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Штрихкод EAN-13: 4610220303018
 - Гарантия: 12 мес
 - Примечание: В строке индикатора низкого заряда в таблице стоит «внутренняя цифровая». Наличие и тип индикации требуют подтверждения.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-M8000/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-M8000/product.json
 - Фото (4): Маска в три четверти: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/helmet-three-quarter.png; Боковое окно и корпус: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/helmet-side.png; Маска и оголовье изнутри: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/helmet-inside.png …
 
 ## FSC-ELOUT — Комплект внешних защитных стекол серии Element
@@ -961,7 +961,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Штрихкод EAN-13: 4610220302851
 - Совместимые маски: FSC-D009 (ELEMENT DIN 9), FSC-D010 (ELEMENT DIN 10), FSC-D011 (ELEMENT DIN 11), FSC-B101 (STARTER BASE), FSC-S100 (ELEMENT STATIC), FSC-S400 (ELEMENT STATIC MAX), FSC-C777 (ELEMENT CLASSIC), FSC-C610 (ELEMENT HD COLOR), FSC-A710 (ELEMENT HD ARGON), FSC-S505 (ELEMENT HD SOLAR), FSC-S605 (ELEMENT HD SPECTOR), FSC-L615 (ELEMENT HD LUMEN), FSC-O705 (ELEMENT HD OPTIC)
 - Примечание: В листе масок указан FSC-EXOUT. В листе расходников HD ULTRA и HD HYPER также перечислены у FSC-ELOUT. Совместимость этих двух масок с FSC-ELOUT требует подтверждения.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-ELOUT/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-ELOUT/product.json
 - Фото (1): Размер 115,2 × 104 мм: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-elout/plate.png
 
 ## FSC-EXOUT — Комплект внешних защитных стекол серии EXPAN
@@ -972,7 +972,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Штрихкод EAN-13: 4610220302868
 - Совместимые маски: FSC-U810 (EXPAN HD ULTRA), FSC-H910 (EXPAN HD HYPER), FSC-H905 (EXPAN HD HYPER PRO)
 - Примечание: В листе масок указан FSC-EXOUT. В листе расходников HD ULTRA и HD HYPER также перечислены у FSC-ELOUT. Совместимость этих двух масок с FSC-ELOUT требует подтверждения.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-EXOUT/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-EXOUT/product.json
 - Фото (1): Размер 133 × 113 мм: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-exout/plate.png
 
 ## FSC-TEOUT — Комплект внешних защитных стекол серии Tech
@@ -980,7 +980,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Описание: Комплект внешних защитных стекол серии Tech. В комплекте 3 шт.
 - Количество, шт.: 3
 - Совместимые маски: FSC-M7000 (PROGRAM MASK TECH 7000)
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-TEOUT/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-TEOUT/product.json
 - Фото (2): Наружное стекло: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-teout/plate.png; Изгиб в двух ракурсах: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-teout/profile.png
 
 ## FSC-PNOUT — Комплект внешних защитных стекол серии Panoramic
@@ -988,7 +988,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Описание: Комплект внешних защитных стекол серии Panoramic. В комплекте 3 шт.
 - Количество, шт.: 3
 - Совместимые маски: FSC-M8000 (PROGRAM MASK PANORAMIC 8000)
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-PNOUT/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-PNOUT/product.json
 - Фото (2): Наружное стекло: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-pnout/plate.png; Боковой профиль: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-pnout/profile.png
 
 ## FSC-9642IN — Комплект внутренних защитных стекол для АСФ STATIC, STATIC MAX
@@ -998,7 +998,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Количество, шт.: 10
 - Штрихкод EAN-13: 4610220302882
 - Совместимые маски: FSC-S100 (ELEMENT STATIC), FSC-S400 (ELEMENT STATIC MAX)
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-9642IN/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-9642IN/product.json
 - Фото (1): Размер 96 × 42 мм: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-9642in/plate.png
 
 ## FSC-9651IN — Комплект внутренних защитных стекол для АСФ CLASSIC, HD COLOR
@@ -1008,7 +1008,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Количество, шт.: 10
 - Штрихкод EAN-13: 4610220302899
 - Совместимые маски: FSC-C777 (ELEMENT CLASSIC), FSC-C610 (ELEMENT HD COLOR)
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-9651IN/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-9651IN/product.json
 - Фото (1): Размер 96 × 51 мм: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-9651in/plate.png
 
 ## FSC-10355IN — Комплект внутренних защитных стекол для АСФ HD ARGON
@@ -1017,7 +1017,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Размер, мм: 103х55
 - Количество, шт.: 10
 - Совместимые маски: FSC-A710 (ELEMENT HD ARGON)
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-10355IN/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-10355IN/product.json
 - Фото (1): Размер 103 × 55 мм: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10355in/plate.png
 
 ## FSC-10665IN — Комплект внутренних защитных стекол для АСФ HD ULTRA
@@ -1026,7 +1026,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Размер, мм: 106х65
 - Количество, шт.: 10
 - Совместимые маски: FSC-U810 (EXPAN HD ULTRA)
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-10665IN/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-10665IN/product.json
 - Фото (1): Размер 106 × 65 мм: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10665in/plate.png
 
 ## FSC-10685IN — Комплект внутренних защитных стёкол для АСФ HD HYPER и HD HYPER PRO
@@ -1035,7 +1035,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Размер, мм: 106х85
 - Количество, шт.: 10
 - Совместимые маски: FSC-H910 (EXPAN HD HYPER), FSC-H905 (EXPAN HD HYPER PRO)
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-10685IN/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-10685IN/product.json
 - Фото (1): Размер 106 × 85 мм: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10685in/plate.png
 
 ## FSC-9443IN — Комплект внутренних защитных стекол для АСФ HD SOLAR
@@ -1045,7 +1045,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Количество, шт.: 10
 - Штрихкод EAN-13: 4610220302875
 - Совместимые маски: FSC-S505 (ELEMENT HD SOLAR)
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-9443IN/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-9443IN/product.json
 - Фото (1): Размер 94 × 43 мм: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-9443in/plate.png
 
 ## FSC-10242IN — Комплект внутренних защитных стекол для АСФ HD SPECTOR
@@ -1055,7 +1055,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Количество, шт.: 10
 - Штрихкод EAN-13: 4610220302790
 - Совместимые маски: FSC-S605 (ELEMENT HD SPECTOR)
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-10242IN/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-10242IN/product.json
 - Фото (1): Размер 102,5 × 42,3 мм: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10242in/plate.png
 
 ## FSC-10048IN — Комплект внутренних защитных стекол для АСФ HD LUMEN
@@ -1065,7 +1065,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Количество, шт.: 10
 - Штрихкод EAN-13: 4610220302783
 - Совместимые маски: FSC-L615 (ELEMENT HD LUMEN)
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-10048IN/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-10048IN/product.json
 - Фото (1): Размер 100 × 48 мм: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10048in/plate.png
 
 ## FSC-10558IN — Комплект внутренних защитных стекол для АСФ HD OPTIC
@@ -1075,7 +1075,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Количество, шт.: 10
 - Штрихкод EAN-13: 4610220302813
 - Совместимые маски: FSC-O705 (ELEMENT HD OPTIC)
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-10558IN/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-10558IN/product.json
 - Фото (1): Размер 105,5 × 58,5 мм: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-10558in/plate.png
 
 ## FSC-11489IN — Комплект внутренних защитных стекол для АСФ PROGRAM MASK 7000
@@ -1085,7 +1085,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Количество, шт.: 3
 - Штрихкод EAN-13: 4610220302844
 - Совместимые маски: FSC-M7000 (PROGRAM MASK TECH 7000)
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-11489IN/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-11489IN/product.json
 - Фото (1): Размер 114 × 89 мм: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-11489in/plate.png
 
 ## FSC-11084IN — Комплект внутренних защитных стекол для АСФ PROGRAM MASK 8000
@@ -1095,7 +1095,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Количество, шт.: 3
 - Штрихкод EAN-13: 4610220302820
 - Совместимые маски: FSC-M8000 (PROGRAM MASK PANORAMIC 8000)
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-11084IN/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-11084IN/product.json
 - Фото (1): Размер 110 × 84 мм: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-11084in/plate.png
 
 ## FSC-E1 — Наголовное крепление для сварочных масок E-1
@@ -1104,7 +1104,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Количество, шт.: 1
 - Совместимые маски: FSC-D009 (ELEMENT DIN 9), FSC-D010 (ELEMENT DIN 10), FSC-D011 (ELEMENT DIN 11), FSC-S100 (ELEMENT STATIC), FSC-S400 (ELEMENT STATIC MAX), FSC-C777 (ELEMENT CLASSIC), FSC-C610 (ELEMENT HD COLOR), FSC-A710 (ELEMENT HD ARGON), FSC-U810 (EXPAN HD ULTRA), FSC-H910 (EXPAN HD HYPER), FSC-S505 (ELEMENT HD SOLAR), FSC-S605 (ELEMENT HD SPECTOR), FSC-L615 (ELEMENT HD LUMEN), FSC-O705 (ELEMENT HD OPTIC), FSC-H905 (EXPAN HD HYPER PRO)
 - Примечание: Лист масок указывает оголовье E-1 для STARTER BASE и трёх FLIP. На листе расходников эти четыре модели отсутствуют в списке FSC-E1.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-E1/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-E1/product.json
 - Фото (2): Общий вид: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e1/headgear.png; Детали бокового крепления: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e1/mount.png
 
 ## FSC-E2 — Наголовное крепление для сварочных масок E-2
@@ -1112,7 +1112,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Описание: Наголовное крепление для сварочных масок E-2. В комплекте 1 шт.
 - Количество, шт.: 1
 - Совместимые маски: FSC-M7000 (PROGRAM MASK TECH 7000), FSC-M8000 (PROGRAM MASK PANORAMIC 8000)
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-E2/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-E2/product.json
 - Фото (3): Общий вид: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e2/headgear.png; Оголовье спереди: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e2/front.png; Детали бокового крепления: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-e2/mount.png
 
 ## FSC-H1 — Наголовное крепление для каски UNIHEL
@@ -1121,5 +1121,5 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 - Количество, шт.: 1
 - Совместимые маски: FSC-M7000 (PROGRAM MASK TECH 7000), FSC-M8000 (PROGRAM MASK PANORAMIC 8000)
 - Примечание: На фотографии крепление показано на каске. В таблице позиция называется наголовным креплением для каски UNIHEL.
-- Данные: https://raw.githubusercontent.com/Fitsiz/kit/main/products/FSC-H1/product.json
+- Данные: https://raw.githubusercontent.com/FITSIZ/kit/main/products/FSC-H1/product.json
 - Фото (1): Крепление на каске: https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-h1/installed.png

@@ -102,7 +102,7 @@ def build():
         "schema_version": SCHEMA_VERSION,
         "product_count": len(products),
         "source": "products/<SKU>/product.json",
-        "path_base": "Корень репозитория github.com/Fitsiz/kit",
+        "path_base": "Корень репозитория github.com/FITSIZ/kit",
         "pdf_url": index.get("pdf_url"),
     }
     os.makedirs(OUT, exist_ok=True)
