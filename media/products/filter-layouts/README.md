@@ -4,7 +4,7 @@
 
 | Модель | Макет |
 | --- | --- |
-| [FLIP BASE](../../../products/FSC-FB101/README.md) | [FLIP BASE (100Е).pdf](FLIP%20BASE%20%28100%D0%95%29.pdf) |
+| [FLIP BASE](../../../products/FSC-FB101/README.md) | [FLIP BASE (100E).pdf](FLIP%20BASE%20%28100E%29.pdf) |
 | [ELEMENT STATIC](../../../products/FSC-S100/README.md) | [static.pdf](static.pdf) |
 | [ELEMENT STATIC MAX](../../../products/FSC-S400/README.md) | [static-max-inside.pdf](static-max-inside.pdf) |
 | [ELEMENT CLASSIC](../../../products/FSC-C777/README.md) | [classic.pdf](classic.pdf) |

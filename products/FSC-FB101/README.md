@@ -16,7 +16,7 @@ FSC-FB101
 
 Смотровое окно 94 × 30 мм.
 
-[Скачать PNG, 2000 × 1600](../../media/products/FSC-FB101/filters/filter-inside.png) · [Макет внутренней стороны](../../media/products/filter-layouts/FLIP%20BASE%20%28100%D0%95%29.pdf)
+[Скачать PNG, 2000 × 1600](../../media/products/FSC-FB101/filters/filter-inside.png) · [Макет внутренней стороны](../../media/products/filter-layouts/FLIP%20BASE%20%28100E%29.pdf)
 
 ## Материалы корпуса
 

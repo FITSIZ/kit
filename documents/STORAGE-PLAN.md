@@ -40,7 +40,7 @@ rclone config create timeweb s3 provider=Other endpoint=https://s3.twcstorage.ru
 | Макеты светофильтров | `brand-kit/v1/images/filter-layouts/…`, PDF — `brand-kit/v1/downloads/filter-layouts/…` |
 | Обзор светофильтров | `brand-kit/v1/images/misc/filters-overview.jpg` |
 
-Имена с пробелами, кириллицей и подчёркиваниями переведены в латиницу и дефисы с суффиксом SHA-256[:12], например `FLIP BASE (100Е).pdf` → `downloads/filter-layouts/flip-base-100e-0bb554f554a4.pdf`. Совпадений ключей нет. Проверка HEAD на все 62 целевых адреса: объектов ещё нет (хранилище отвечает 403 на отсутствующий ключ).
+Имена с пробелами, кириллицей и подчёркиваниями переведены в латиницу и дефисы с суффиксом SHA-256[:12], например `FLIP BASE (100E).pdf` → `downloads/filter-layouts/flip-base-100e-0bb554f554a4.pdf`. Совпадений ключей нет. Проверка HEAD на все 62 целевых адреса: объектов ещё нет (хранилище отвечает 403 на отсутствующий ключ).
 
 Заголовки:
 
