@@ -8,6 +8,14 @@
 
 Оптовые заказы, дилеры, сотрудничество: **[+7 (925) 673-55-59](tel:+79256735559)** · **[sales@fitsiz.ru](mailto:sales@fitsiz.ru)** · [Telegram @TPKFitsiz](https://t.me/TPKFitsiz) · [МАКС](https://max.ru/u/f9LHodD0cOJ9IkoQA3U_YuMMh1dIFKU_lTfdMiNoSCyUi5x8CAq4RVzbPtY) · [QR-коды и подробно](https://github.com/FITSIZ/kit/blob/main/company/CONTACTS.md)
 
+## Скачать весь кит одной папкой
+
+Папка «FITSIZ Kit 2027» — все материалы для партнёров и дилеров одним комплектом, открывается без входа: **[Google Диск](https://drive.google.com/drive/folders/1qS4UInijmgPjqVK7Y62ChwSRaVllOBEy?usp=sharing)** · **[Яндекс Диск](https://disk.360.yandex.ru/d/lWr8zHpk-Gy7zQ)**.
+
+Внутри: логотипы PNG и SVG, дизайн-система, каталог PDF, фото товаров в полном размере, светофильтры изнутри, материалы FITSIZ.APP, условия использования. Снимок от 28.11.2026, около 637 файлов, 239 МБ.
+
+Актуальная версия — этот репозиторий. Если папка и репозиторий расходятся, прав репозиторий.
+
 ## Как пользоваться этим репозиторием (для ИИ-агента)
 
 **Порядок чтения:**
@@ -39,6 +47,7 @@
 | Референсные экраны | [приложение](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/app.html) · [CRM](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/crm.html) · [дашборд](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/dashboard.html) · [КП и каталог](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/kp.html) — разметка на `fitsiz.css`; снимки — [design-system/reference/screenshots](https://github.com/FITSIZ/kit/tree/main/design-system/reference/screenshots) |
 | Коммерческое предложение | Эталон вёрстки КП — [reference/kp.html](https://raw.githubusercontent.com/FITSIZ/kit/main/design-system/reference/kp.html). КП светлое и непрозрачное, коммерческие поля пустые — их заполняет менеджер. Готовые шаблоны в подготовке |
 | О компании, FITSIZ.APP | [company/README.md](https://github.com/FITSIZ/kit/blob/main/company/README.md) — кто мы, миссия, факты, тон голоса · [apps/fitsiz-app/README.md](https://github.com/FITSIZ/kit/blob/main/apps/fitsiz-app/README.md) |
+| Весь кит одной папкой (офлайн, архивом) | [Google Диск](https://drive.google.com/drive/folders/1qS4UInijmgPjqVK7Y62ChwSRaVllOBEy?usp=sharing) · [Яндекс Диск](https://disk.360.yandex.ru/d/lWr8zHpk-Gy7zQ) — снимок от 28.11.2026; актуальна версия в репозитории |
 | Условия использования | [USAGE.md](https://github.com/FITSIZ/kit/blob/main/USAGE.md) · [LICENSE](https://github.com/FITSIZ/kit/blob/main/LICENSE) (MIT, код и токены) · [BRAND-ASSETS.md](https://github.com/FITSIZ/kit/blob/main/BRAND-ASSETS.md) (бренд-ассеты) |
 
 ## Что есть

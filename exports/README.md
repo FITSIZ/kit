@@ -10,6 +10,8 @@
 | [FITSIZ-catalog-2027.pdf](FITSIZ-catalog-2027.pdf) | PDF, A4 альбомный | Каталог в FITSIZ Design System 2027: обложка с оглавлением и по одной позиции на страницу. Собирается из `product.json`: `python3 tools/build_catalog.py`, затем `node tools/render_catalog_pdf.mjs` |
 | [FITSIZ-visual-catalog.pdf](FITSIZ-visual-catalog.pdf) | PDF | Визуальный каталог всех позиций. [Та же версия в Timeweb](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf) |
 
+Весь кит одной папкой: [Google Диск](https://drive.google.com/drive/folders/1qS4UInijmgPjqVK7Y62ChwSRaVllOBEy?usp=sharing) · [Яндекс Диск](https://disk.360.yandex.ru/d/lWr8zHpk-Gy7zQ) — снимок от 28.11.2026; актуальная версия — в репозитории.
+
 Источник данных — `products/<артикул>/product.json`. Выгрузки не правят вручную. Исправление вносится в `product.json`, затем выгрузки пересобираются:
 
 ```bash

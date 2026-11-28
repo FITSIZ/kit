@@ -4,6 +4,12 @@
 
 Всё ключевое одним файлом: [llms-full.txt](https://raw.githubusercontent.com/FITSIZ/kit/main/llms-full.txt).
 
+## Скачать одной папкой
+
+- [Google Диск — FITSIZ Kit 2027](https://drive.google.com/drive/folders/1qS4UInijmgPjqVK7Y62ChwSRaVllOBEy?usp=sharing): весь кит одной папкой без входа: логотипы PNG и SVG, дизайн-система, каталог PDF, фото товаров в полном размере, светофильтры изнутри, FITSIZ.APP, условия. Снимок от 28.11.2026, около 637 файлов, 239 МБ
+- [Яндекс Диск — FITSIZ Kit 2027](https://disk.360.yandex.ru/d/lWr8zHpk-Gy7zQ): та же папка
+- Актуальная версия — этот репозиторий; если папка и репозиторий расходятся, прав репозиторий. Для отдельного файла давайте прямую raw-ссылку из репозитория
+
 ## О компании
 
 - [company/README.md](https://raw.githubusercontent.com/FITSIZ/kit/main/company/README.md): кто такой FITSIZ, миссия, факты на ноябрь 2026, для кого, взгляд на продукт, тон голоса, чего о бренде не писать
