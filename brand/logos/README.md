@@ -5,7 +5,24 @@
 - [tools/build_brand_assets.py](../../tools/build_brand_assets.py) — логотипы, монограммы, иконки на чёрном и белом (Pillow).
 - [tools/render_brand_assets.mjs](../../tools/render_brand_assets.mjs) — обложки, аватары и крупные иконки на авроре и ультрафиолете (браузер, токены 2027).
 
-**Все логотипы — временный растр, ждёт вектор.** Векторных мастеров (SVG, EPS, AI) пока нет. Исходные растры крупные (до 6005 px по ширине), поэтому увеличение не понадобилось. Для печати крупного формата нужен вектор.
+**Вектор SVG — первый выбор для сайта и печати.** 12 файлов: три знака × четыре варианта. SVG получены обводкой растровых мастеров (potrace) без увеличения; цвета приведены к брендбуку — знак `#121212` (или белый), лепесток `#42BA1A`. Совпадение формы с мастером по площади (IoU) — 0,997–0,999, наибольшее отклонение контура — 1–2 px на 6000 px. Файлы масштабируются без потерь, вес 5–14 КБ. Это обводка растра, а не исходный файл дизайнера: для крупной полиграфии форму стоит сверить с брендбуком. PNG ниже собраны из растровых мастеров и подходят для мест, где SVG не принимается.
+
+## Вектор — SVG
+
+| Знак | Файл | Фон |
+| --- | --- | --- |
+| Основной знак | [fitsiz-logo-color-on-light.svg](primary/fitsiz-logo-color-on-light.svg) | светлый фон |
+| Основной знак | [fitsiz-logo-color-on-dark.svg](primary/fitsiz-logo-color-on-dark.svg) | тёмный фон, аврора |
+| Основной знак | [fitsiz-logo-mono-black.svg](primary/fitsiz-logo-mono-black.svg) | одноцветный чёрный |
+| Основной знак | [fitsiz-logo-mono-white.svg](primary/fitsiz-logo-mono-white.svg) | одноцветный белый |
+| «fitsiz company» | [fitsiz-company-color-on-light.svg](company/fitsiz-company-color-on-light.svg) | светлый фон |
+| «fitsiz company» | [fitsiz-company-color-on-dark.svg](company/fitsiz-company-color-on-dark.svg) | тёмный фон, аврора |
+| «fitsiz company» | [fitsiz-company-mono-black.svg](company/fitsiz-company-mono-black.svg) | одноцветный чёрный |
+| «fitsiz company» | [fitsiz-company-mono-white.svg](company/fitsiz-company-mono-white.svg) | одноцветный белый |
+| Монограмма FS | [fs-monogram-color-on-light.svg](monogram/fs-monogram-color-on-light.svg) | светлый фон |
+| Монограмма FS | [fs-monogram-color-on-dark.svg](monogram/fs-monogram-color-on-dark.svg) | тёмный фон, аврора |
+| Монограмма FS | [fs-monogram-mono-black.svg](monogram/fs-monogram-mono-black.svg) | одноцветный чёрный |
+| Монограмма FS | [fs-monogram-mono-white.svg](monogram/fs-monogram-mono-white.svg) | одноцветный белый |
 
 ## Правила
 
@@ -33,7 +50,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 
 ## «fitsiz company» — company/
 
-Для официальных и юридических материалов. Есть только версия для светлого фона; версия для тёмного фона появится вместе с вектором.
+Для официальных и юридических материалов. PNG есть только для светлого фона; для тёмного фона и одноцветные версии — в SVG выше.
 
 | Задача | Файл | Размер, px | Фон |
 | --- | --- | --- | --- |
@@ -127,7 +144,7 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 
 ## Мастер-растры
 
-Исходники, из которых собраны все файлы выше. До появления вектора используйте их для печати.
+Исходники, из которых собраны PNG и обведены SVG.
 
 | Файл | Размер, px |
 | --- | --- |
@@ -139,6 +156,6 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 | [fs-monogram-color-on-light-original.png](monogram/fs-monogram-color-on-light-original.png) | 2705×1834 |
 | [fs-monogram-mono-white-original.png](monogram/fs-monogram-mono-white-original.png) | 2705×1833 |
 
-Наблюдения по мастерам: чёрный цвет знака в файлах — `#000000`, в брендбуке основной чёрный — `#121212`. Зелёный лепесток в основном логотипе — `#42BA1A`, в монограмме и «fitsiz company» — `#32BD1C`. Файлы оставлены как есть; расхождение устраняется при подготовке вектора.
+Наблюдения по мастерам: чёрный цвет знака в файлах — `#000000`, в брендбуке основной чёрный — `#121212`. Зелёный лепесток в основном логотипе — `#42BA1A`, в монограмме и «fitsiz company» — `#32BD1C`. PNG-файлы оставлены как есть; в SVG цвета приведены к брендбуку.
 
 Полный перечень с размерами — [manifest.json](manifest.json). Проверка: `python3 tools/build_brand_assets.py --check`.

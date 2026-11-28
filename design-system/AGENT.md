@@ -223,7 +223,7 @@
 
 ## 9. Логотип и бренд-файлы
 
-Логотипы бери только готовые из [brand/logos](../brand/logos/README.md). Тёмный фон и аврора — `fitsiz-logo-color-on-dark`, светлый — `fitsiz-logo-color-on-light`. Не перекрашивай лепесток, не клади логотип на стекло. Обложки и превью ссылок — `og/og-*-aurora`, аватары — `social/avatar-aurora-*`.
+Логотипы бери только готовые из [brand/logos](../brand/logos/README.md). Тёмный фон и аврора — `fitsiz-logo-color-on-dark`, светлый — `fitsiz-logo-color-on-light`. Первый выбор — вектор `.svg` (масштабируется без потерь), PNG — где SVG не принимается. Не перекрашивай лепесток, не клади логотип на стекло. Обложки и превью ссылок — `og/og-*-aurora`, аватары — `social/avatar-aurora-*`.
 
 ## 10. Как применять в разных продуктах
 

@@ -331,6 +331,90 @@
     "rendered": true
   },
   {
+    "file": "primary/fitsiz-logo-color-on-light.svg",
+    "task": "Основной логотип, вектор: сайт, печать, вывески",
+    "size": "6004×1947 (вектор)",
+    "bg": "прозрачный, для светлого фона",
+    "vector": true
+  },
+  {
+    "file": "primary/fitsiz-logo-color-on-dark.svg",
+    "task": "Основной логотип, вектор: сайт, печать, вывески",
+    "size": "6004×1947 (вектор)",
+    "bg": "прозрачный, для тёмного фона",
+    "vector": true
+  },
+  {
+    "file": "primary/fitsiz-logo-mono-black.svg",
+    "task": "Основной логотип, вектор: сайт, печать, вывески",
+    "size": "6004×1947 (вектор)",
+    "bg": "прозрачный, одноцветный чёрный",
+    "vector": true
+  },
+  {
+    "file": "primary/fitsiz-logo-mono-white.svg",
+    "task": "Основной логотип, вектор: сайт, печать, вывески",
+    "size": "6004×1947 (вектор)",
+    "bg": "прозрачный, одноцветный белый",
+    "vector": true
+  },
+  {
+    "file": "company/fitsiz-company-color-on-light.svg",
+    "task": "«fitsiz company», вектор: официальные материалы, печать",
+    "size": "3881×1730 (вектор)",
+    "bg": "прозрачный, для светлого фона",
+    "vector": true
+  },
+  {
+    "file": "company/fitsiz-company-color-on-dark.svg",
+    "task": "«fitsiz company», вектор: официальные материалы, печать",
+    "size": "3881×1730 (вектор)",
+    "bg": "прозрачный, для тёмного фона",
+    "vector": true
+  },
+  {
+    "file": "company/fitsiz-company-mono-black.svg",
+    "task": "«fitsiz company», вектор: официальные материалы, печать",
+    "size": "3881×1730 (вектор)",
+    "bg": "прозрачный, одноцветный чёрный",
+    "vector": true
+  },
+  {
+    "file": "company/fitsiz-company-mono-white.svg",
+    "task": "«fitsiz company», вектор: официальные материалы, печать",
+    "size": "3881×1730 (вектор)",
+    "bg": "прозрачный, одноцветный белый",
+    "vector": true
+  },
+  {
+    "file": "monogram/fs-monogram-color-on-light.svg",
+    "task": "Монограмма FS, вектор: иконки, сувениры, тиснение",
+    "size": "2705×1834 (вектор)",
+    "bg": "прозрачный, для светлого фона",
+    "vector": true
+  },
+  {
+    "file": "monogram/fs-monogram-color-on-dark.svg",
+    "task": "Монограмма FS, вектор: иконки, сувениры, тиснение",
+    "size": "2705×1834 (вектор)",
+    "bg": "прозрачный, для тёмного фона",
+    "vector": true
+  },
+  {
+    "file": "monogram/fs-monogram-mono-black.svg",
+    "task": "Монограмма FS, вектор: иконки, сувениры, тиснение",
+    "size": "2705×1834 (вектор)",
+    "bg": "прозрачный, одноцветный чёрный",
+    "vector": true
+  },
+  {
+    "file": "monogram/fs-monogram-mono-white.svg",
+    "task": "Монограмма FS, вектор: иконки, сувениры, тиснение",
+    "size": "2705×1834 (вектор)",
+    "bg": "прозрачный, одноцветный белый",
+    "vector": true
+  },
+  {
     "file": "primary/fitsiz-logo-color-on-dark-original.png",
     "task": "Мастер-растр (исходник для печати и сборки)",
     "size": "6005×1947",

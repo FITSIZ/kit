@@ -44,8 +44,12 @@
 
 ## Бренд
 
-- [brand/logos/manifest.json](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/manifest.json): все 60 файлов логотипов, иконок, аватаров и OG с размерами и назначением
+- [brand/logos/manifest.json](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/manifest.json): все 72 файла логотипов (12 SVG и 60 PNG/ICO), иконок, аватаров и OG с размерами и назначением
 - [brand/logos/README.md](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/README.md): правила логотипа и таблица «задача → файл»
+- [fitsiz-logo-color-on-light.svg](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/primary/fitsiz-logo-color-on-light.svg): основной логотип, вектор SVG, для светлого фона (первый выбор)
+- [fitsiz-logo-color-on-dark.svg](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/primary/fitsiz-logo-color-on-dark.svg): основной логотип, вектор SVG, для тёмного фона
+- [fs-monogram-color-on-light.svg](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/monogram/fs-monogram-color-on-light.svg): монограмма FS, вектор SVG
+- [fitsiz-company-color-on-light.svg](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/company/fitsiz-company-color-on-light.svg): «fitsiz company», вектор SVG
 - [fitsiz-logo-color-on-dark@4x.png](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/primary/fitsiz-logo-color-on-dark@4x.png): основной логотип для тёмного фона, 1920 px
 - [fitsiz-logo-color-on-light@4x.png](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/primary/fitsiz-logo-color-on-light@4x.png): основной логотип для светлого фона, 1920 px
 - [og-dark-aurora-1200x630.png](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/og/og-dark-aurora-1200x630.png): превью ссылки Open Graph

@@ -15,6 +15,7 @@
 """
 import json
 import os
+import re
 import sys
 
 from PIL import Image
@@ -38,6 +39,16 @@ MASTERS = {
 
 # (файл, задача, фон) — порядок = порядок в README
 OUTPUTS = []
+
+# Векторные SVG: обводка растровых мастеров (potrace), цвета брендбука #121212 и #42BA1A,
+# совпадение с мастером по площади (IoU) ≥ 0,997. Первый выбор для сайта и печати.
+VECTORS = []
+for _d, _base, _task in (("primary", "fitsiz-logo", "Основной логотип, вектор: сайт, печать, вывески"),
+                         ("company", "fitsiz-company", "«fitsiz company», вектор: официальные материалы, печать"),
+                         ("monogram", "fs-monogram", "Монограмма FS, вектор: иконки, сувениры, тиснение")):
+    for _v, _bg in (("color-on-light", "прозрачный, для светлого фона"), ("color-on-dark", "прозрачный, для тёмного фона"),
+                    ("mono-black", "прозрачный, одноцветный чёрный"), ("mono-white", "прозрачный, одноцветный белый")):
+        VECTORS.append((f"{_d}/{_base}-{_v}.svg", _task, _bg))
 
 # Файлы из tools/render_brand_assets.mjs: (файл, задача, фон)
 RENDERED = [
@@ -172,6 +183,13 @@ def build():
         im = Image.open(p)
         OUTPUTS.append({"file": rel, "task": task, "size": f"{im.size[0]}×{im.size[1]}", "bg": bg, "rendered": True})
 
+    for rel, task, bg in VECTORS:
+        p = os.path.join(L, rel)
+        if not os.path.exists(p):
+            raise SystemExit(f"Нет {rel}")
+        vb = re.search(r'viewBox="0 0 (\d+) (\d+)"', open(p, encoding="utf-8").read())
+        OUTPUTS.append({"file": rel, "task": task, "size": f"{vb.group(1)}×{vb.group(2)} (вектор)", "bg": bg, "vector": True})
+
     for key, rel in MASTERS.items():
         im = Image.open(os.path.join(L, rel))
         OUTPUTS.append({"file": rel, "task": "Мастер-растр (исходник для печати и сборки)", "size": f"{im.size[0]}×{im.size[1]}", "bg": "прозрачный"})
@@ -191,6 +209,11 @@ def check():
         p = os.path.join(L, it["file"])
         if not os.path.exists(p):
             errors.append(f"нет файла {it['file']}")
+            continue
+        if it.get("vector"):
+            txt = open(p, encoding="utf-8").read()
+            if "<path" not in txt or "viewBox" not in txt:
+                errors.append(f"{it['file']}: не похож на SVG-логотип")
             continue
         if p.endswith(".ico"):
             sizes = sorted(Image.open(p).info.get("sizes", []))
