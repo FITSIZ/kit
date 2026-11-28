@@ -1,6 +1,6 @@
 # FITSIZ Kit
 
-> Официальный репозиторий бренда FITSIZ (сварочные маски-хамелеоны, защитные стёкла, крепления): характеристики 39 позиций по артикулу, фото, выгрузки JSON/CSV/Excel, PDF-каталог, логотипы и дизайн-система FITSIZ Design System 2027. Язык — русский. Факты о товаре берите только из products/<артикул>/product.json; оформление — только по design-system/AGENT.md и tokens.json. Артикулы пишутся латиницей (FSC-C777, FSC-C610), кириллические варианты — в sku_aliases. Прямой адрес любого файла: https://raw.githubusercontent.com/FITSIZ/kit/main/ + путь.
+> Официальный набор материалов бренда FITSIZ (сварочные маски-хамелеоны, защитные стёкла, крепления), версия 1.1.0 от 28.11.2026: характеристики 39 позиций по артикулу, фото, выгрузки JSON/CSV/Excel, PDF-каталоги, логотипы PNG и SVG, дизайн-система FITSIZ Design System 2027 (2027.1.0), контакты отдела продаж, весь кит одной папкой на Google Диске и Яндекс Диске. Точка входа — https://github.com/FITSIZ/kit. Язык — русский. Факты о товаре берите только из products/<артикул>/product.json; оформление — только по design-system/AGENT.md и tokens.json. Артикулы пишутся латиницей (FSC-C777, FSC-C610), кириллические варианты — в sku_aliases. Прямой адрес любого файла: https://raw.githubusercontent.com/FITSIZ/kit/main/ + путь.
 
 Всё ключевое одним файлом: [llms-full.txt](https://raw.githubusercontent.com/FITSIZ/kit/main/llms-full.txt).
 

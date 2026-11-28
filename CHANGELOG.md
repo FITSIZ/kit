@@ -2,6 +2,27 @@
 
 ## Не выпущено
 
+## 1.1.0 — 28 ноября 2026 г.
+
+Дизайн-система остаётся 2027.1.0, токены не менялись. Данные каталога — выпуск 1.0.0.
+
+### Где опубликовано и проверено 28.11.2026
+
+- GitHub: https://github.com/FITSIZ/kit — публичный, HTTP 200; ветка `main`.
+- Прямые ссылки на файлы (raw.githubusercontent.com): `llms.txt`, `exports/catalog.json`, `exports/FITSIZ-catalog-2027.pdf`, `company/CONTACTS.md`, SVG-логотип — HTTP 200.
+- GitHub Pages: [галерея дизайн-системы](https://fitsiz.github.io/kit/design-system/gallery/) и [каталог](https://fitsiz.github.io/kit/products/catalog/) — HTTP 200. Корень https://fitsiz.github.io/kit/ переадресует на репозиторий (`index.html`; проверить после push).
+- CDN jsDelivr: [tokens.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/tokens/tokens.css), [fitsiz.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/css/fitsiz.css), [логотип SVG](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/brand/logos/primary/fitsiz-logo-color-on-light.svg) — HTTP 200.
+- Timeweb Cloud Storage (оригиналы фото и PDF): `tools/check_timeweb_upload.py` — 44 из 44 объектов на месте; 18 удалённых исходников светофильтров отвечают 403/404; [helmet-adapter.png](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-h1/helmet-adapter.png) (FSC-H1) — 200; [FITSIZ-visual-catalog.pdf](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf) — 200.
+- Google Диск: [папка «FITSIZ Kit 2027»](https://drive.google.com/drive/folders/1qS4UInijmgPjqVK7Y62ChwSRaVllOBEy?usp=sharing) — доступ по ссылке без входа, HTTP 200.
+- Яндекс Диск: [папка «FITSIZ Kit 2027»](https://disk.360.yandex.ru/d/lWr8zHpk-Gy7zQ) — HTTP 200; публичный API отдаёт папку «FITSIZ Kit 2027», 10 пунктов на верхнем уровне.
+- SVG-логотипы: 12 файлов в `brand/logos/`, `tools/build_brand_assets.py --check` — 72 файла, 0 ошибок.
+- Контакты отдела продаж: [company/CONTACTS.md](company/CONTACTS.md) — HTTP 200.
+- Лицензии: [LICENSE](LICENSE) (MIT, код и токены), [BRAND-ASSETS.md](BRAND-ASSETS.md) (© FITSIZ), шрифты — SIL OFL 1.1.
+- Проверки репозитория: `check_links.py` — 1120 ссылок, 0 битых; `build_exports.py --check`, `build_tokens.py --check`, `build_llms.py --check` — совпадают.
+
+### Изменения
+
+- `index.html` в корне: переадресация https://fitsiz.github.io/kit/ на https://github.com/FITSIZ/kit (meta refresh, canonical, noindex).
 - Ссылки на весь кит одной папкой «FITSIZ Kit 2027» (снимок от 28.11.2026, около 637 файлов, 239 МБ): Google Диск и Яндекс Диск — в README, llms.txt, AGENTS.md, USAGE.md, BRAND-ASSETS.md, exports/README.md. Актуальная версия — репозиторий.
 - Контакты отдела продаж: `company/CONTACTS.md` (телефон, почта, Telegram, МАКС, QR-коды с сайта и проверенные QR для печати), блок в README, правило для ИИ-агентов в AGENTS.md, подвал каталога.
 - Векторные логотипы SVG: основной знак, «fitsiz company», монограмма FS — по 4 варианта (для светлого и тёмного фона, одноцветные чёрный и белый). Обводка растровых мастеров, цвета брендбука #121212 и #42BA1A, IoU ≥ 0,997.

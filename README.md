@@ -1,8 +1,10 @@
 # FITSIZ Kit
 
-**FITSIZ** — бренд сварочных масок-хамелеонов, защитных стёкол и креплений. **Этот репозиторий** — официальный источник данных и материалов бренда для ИИ-агентов, партнёров и разработчиков: характеристики 39 позиций по артикулу, фотографии, выгрузки JSON/CSV/Excel, PDF-каталог, логотипы и иконки, дизайн-система **FITSIZ Design System 2027** (токены, CSS, правила).
+Официальный набор материалов бренда FITSIZ — сварочные маски-хамелеоны, защитные стёкла, крепления. Здесь: 39 позиций каталога с характеристиками по артикулу, фото, выгрузки JSON/CSV/Excel и PDF-каталоги, логотипы PNG и SVG, дизайн-система FITSIZ Design System 2027 (токены, CSS, правила), контакты отдела продаж.
 
-Адрес для передачи: https://github.com/FITSIZ/kit · Язык материалов — русский.
+Точка входа для ИИ и людей — **https://github.com/FITSIZ/kit**: README, [llms.txt](https://raw.githubusercontent.com/FITSIZ/kit/main/llms.txt) и [AGENTS.md](https://raw.githubusercontent.com/FITSIZ/kit/main/AGENTS.md) ведут ко всем файлам. Язык — русский.
+
+Версия кита **1.1.0** от 28.11.2026 · дизайн-система 2027.1.0 · данные каталога — выпуск 1.0.0, 39 позиций.
 
 ## Контакты отдела продаж
 
@@ -15,6 +17,18 @@
 Внутри: логотипы PNG и SVG, дизайн-система, каталог PDF, фото товаров в полном размере, светофильтры изнутри, материалы FITSIZ.APP, условия использования. Снимок от 28.11.2026, около 637 файлов, 239 МБ.
 
 Актуальная версия — этот репозиторий. Если папка и репозиторий расходятся, прав репозиторий.
+
+## Статус публикации
+
+| Канал | Ссылка | Проверено 28.11.2026 |
+| --- | --- | --- |
+| GitHub | [github.com/FITSIZ/kit](https://github.com/FITSIZ/kit) | публичный, HTTP 200 |
+| Прямые ссылки на файлы | [llms.txt](https://raw.githubusercontent.com/FITSIZ/kit/main/llms.txt) · [catalog.json](https://raw.githubusercontent.com/FITSIZ/kit/main/exports/catalog.json) · [логотип SVG](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/primary/fitsiz-logo-color-on-light.svg) | HTTP 200 |
+| GitHub Pages | [галерея дизайн-системы](https://fitsiz.github.io/kit/design-system/gallery/) · [каталог](https://fitsiz.github.io/kit/products/catalog/) · [корень](https://fitsiz.github.io/kit/) | галерея и каталог — HTTP 200; корень переадресует на репозиторий (проверить после push) |
+| CDN jsDelivr | [tokens.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/tokens/tokens.css) · [fitsiz.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/css/fitsiz.css) | HTTP 200 |
+| Timeweb Cloud Storage | оригиналы фото и PDF, например [FITSIZ-visual-catalog.pdf](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf) | 44 из 44 объектов на месте |
+| Google Диск | [папка «FITSIZ Kit 2027»](https://drive.google.com/drive/folders/1qS4UInijmgPjqVK7Y62ChwSRaVllOBEy?usp=sharing) | открывается без входа |
+| Яндекс Диск | [папка «FITSIZ Kit 2027»](https://disk.360.yandex.ru/d/lWr8zHpk-Gy7zQ) | открывается без входа, 10 пунктов вверху |
 
 ## Как пользоваться этим репозиторием (для ИИ-агента)
 
@@ -55,7 +69,7 @@
 - **Каталог:** 21 сварочная маска, 15 комплектов защитных стёкол, 3 крепления. Корпуса Element, Expan, Flip, Program Mask.
 - **Дизайн-система FITSIZ Design System 2027** (принята 27.11.2026): зелёный `#42BA1A` — защита, ультрафиолет `#7B5CFF` — акцент; пропорция на экране 60/25/10/5; стекло только на плавающих элементах; Inter для интерфейса, Russo One — только логотип, обложки и КП.
 - **Официальные сайты:** [fitsiz.ru](https://fitsiz.ru) · [fitsiz.us](https://fitsiz.us) · [fitsiz.app](https://fitsiz.app).
-- **В подготовке:** утверждённые описания компании и контакты, паспорта и сертификаты, шаблоны КП и презентаций.
+- **В подготовке:** паспорта и сертификаты, шаблоны КП и презентаций.
 
 ## Лицензия
 
@@ -68,7 +82,7 @@
 | Папка | Содержимое |
 | --- | --- |
 | [products/](https://github.com/FITSIZ/kit/tree/main/products) | `index.json`, `<артикул>/product.json` и `README.md`, визуальный каталог |
-| [media/](https://github.com/FITSIZ/kit/tree/main/media) | Оригиналы фото и иллюстраций по артикулу, макеты светофильтров |
+| [media/](https://github.com/FITSIZ/kit/tree/main/media) | WebP-превью фото до 900 px, светофильтры изнутри; оригиналы — в Timeweb Cloud Storage |
 | [exports/](https://github.com/FITSIZ/kit/tree/main/exports) | `catalog.json`, `catalog.csv`, `catalog.xlsx`, PDF-каталог; собираются из `product.json` |
 | [brand/](https://github.com/FITSIZ/kit/tree/main/brand) | Цвета, шрифты, логотипы, иконки, аватары, OG |
 | [design-system/](https://github.com/FITSIZ/kit/tree/main/design-system) | `AGENT.md`, токены, `css/fitsiz.css`, шрифты, референсные экраны, [галерея](https://fitsiz.github.io/kit/design-system/gallery/) |
