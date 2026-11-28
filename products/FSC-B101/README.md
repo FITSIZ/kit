@@ -16,7 +16,7 @@ FSC-B101
 
 Смотровое окно 94 × 30 мм. На панели нанесена маркировка **АСФ STARTER BASE**. Надпись подтвердил Рустам. Форма панели воспроизведена по предоставленному образцу.
 
-[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/filter-inside.png) · [Исходное изображение образца](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/filter-layouts/asf-100e.png)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/starter-base/filter-inside.png)
 
 ## Материалы производителя
 

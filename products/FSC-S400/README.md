@@ -16,7 +16,7 @@ FSC-S400
 
 Смотровое окно 90 × 35 мм.
 
-[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static-max/filter-inside.png) · [Макет внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/filter-layouts/static-max-inside.pdf)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-static-max/filter-inside.png)
 
 ## Материалы производителя
 

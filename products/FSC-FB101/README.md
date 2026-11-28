@@ -16,7 +16,7 @@ FSC-FB101
 
 Смотровое окно 94 × 30 мм.
 
-[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/filter-inside.png) · [Макет внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/filter-layouts/flip-base-100e-0bb554f554a4.pdf)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-base/filter-inside.png)
 
 ## Материалы корпуса
 

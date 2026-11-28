@@ -16,7 +16,7 @@ FSC-M7000
 
 Смотровое окно 108 × 82 мм.
 
-[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/filter-inside.png) · [Макет внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/filter-layouts/program-mask-7000-6e9d9c62c9ce.pdf)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-7000/filter-inside.png)
 
 ## Материалы производителя
 

@@ -16,7 +16,7 @@ FSC-L615
 
 Смотровое окно 100 × 45 мм.
 
-[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-lumen/filter-inside.png) · [Макет внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/filter-layouts/whatsapp-image-2025-07-10-at-12.12.45-1-3154686df98d.jpeg)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-lumen/filter-inside.png)
 
 ## Материалы производителя
 

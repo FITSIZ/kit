@@ -16,7 +16,7 @@ FSC-H905
 
 Смотровое окно 110 × 80 мм. На панели нанесена маркировка **АСФ HD HYPER PRO**. Надпись подтвердил Рустам. Форма панели и расположение органов управления воспроизведены по предоставленному образцу.
 
-[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-hyper-pro/filter-inside.png) · [Исходное изображение образца](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/filter-layouts/asf-905.png)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/expan-hd-hyper-pro/filter-inside.png)
 
 ## Материалы производителя
 

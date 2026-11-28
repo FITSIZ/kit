@@ -16,7 +16,7 @@ FSC-FP530
 
 Смотровое окно 96 × 39 мм.
 
-[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/filter-inside.png) · [Макет внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/filter-layouts/flip-program-inside.pdf)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/flip-program/filter-inside.png)
 
 ## Материалы корпуса
 

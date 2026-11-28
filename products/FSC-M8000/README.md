@@ -18,7 +18,7 @@ FSC-M8000
 
 Рустам подтвердил для PANORAMIC 8000 максимальное затемнение 14 DIN. В таблице указан диапазон DIN 4–8 / 9–14. На исходном макете под окном напечатано 13 DIN.
 
-[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/filter-inside.png) · [Макет внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/filter-layouts/program-mask-8000-c36335d04ff2.pdf) · [Эскиз бокового окна](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/filter-layouts/eskiz-bokovogo-okna-panoramic-8000-2f3218758977.png)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/program-mask-8000/filter-inside.png) · [Эскиз бокового окна](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/filter-layouts/eskiz-bokovogo-okna-panoramic-8000-2f3218758977.png)
 
 ## Материалы производителя
 

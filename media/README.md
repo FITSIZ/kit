@@ -6,7 +6,7 @@
 - Превью: `previews/products/<артикул>/` — фото конкретной позиции, `previews/shared/` — фото, общие для нескольких позиций (имя `<вид>-<SHA-256[:12]>`, как в Timeweb).
 - Полный список перенесённых файлов с адресами, размерами и контрольными суммами — [tools/timeweb-upload-list.csv](../tools/timeweb-upload-list.csv) и [documents/STORAGE-PLAN.md](../documents/STORAGE-PLAN.md).
 
-Общие материалы: [макеты внутренних сторон светофильтров](products/filter-layouts/README.md) · [общие фото защитных стёкол](products/protective-plates/README.md) · [обзор изображений светофильтров](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/misc/filters-overview.jpg).
+Общие материалы: [светофильтры изнутри по моделям](products/filter-layouts/README.md) · [общие фото защитных стёкол](products/protective-plates/README.md) · [обзор изображений светофильтров](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/misc/filters-overview.jpg).
 
 Условия использования — в [BRAND-ASSETS.md](../BRAND-ASSETS.md).
 

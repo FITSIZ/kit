@@ -16,7 +16,7 @@ FSC-S505
 
 Смотровое окно 89 × 39 мм. На панели нанесена маркировка **АСФ HD SOLAR**. Надпись подтвердил Рустам. Форма панели и расположение органов управления воспроизведены по предоставленному образцу.
 
-[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-solar/filter-inside.png) · [Исходное изображение образца](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/filter-layouts/asf-505.png)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-solar/filter-inside.png)
 
 ## Материалы производителя
 

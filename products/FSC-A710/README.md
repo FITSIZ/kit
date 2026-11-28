@@ -16,7 +16,7 @@ FSC-A710
 
 Смотровое окно 100 × 50 мм.
 
-[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-argon/filter-inside.png) · [Макет внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/filter-layouts/hd-argon-19a9ae6142b8.pdf)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-argon/filter-inside.png)
 
 ## Материалы производителя
 

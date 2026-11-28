@@ -16,7 +16,7 @@ FSC-S605
 
 Смотровое окно 96 × 39 мм.
 
-[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-spector/filter-inside.png) · [Макет внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/filter-layouts/whatsapp-image-2025-07-10-at-12.12.45-cefd563e8a41.jpeg)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-spector/filter-inside.png)
 
 ## Материалы производителя
 

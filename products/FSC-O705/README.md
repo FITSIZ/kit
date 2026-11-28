@@ -16,7 +16,7 @@ FSC-O705
 
 Смотровое окно 100 × 53 мм.
 
-[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-optic/filter-inside.png) · [Макет внутренней стороны](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/filter-layouts/hd-optic-911fe6546f0e.pdf)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-hd-optic/filter-inside.png)
 
 ## Материалы производителя
 

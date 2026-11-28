@@ -11,7 +11,8 @@ import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-rows = list(csv.DictReader(open(os.path.join(ROOT, "tools", "timeweb-upload-list.csv"), encoding="utf-8")))
+rows = [r for r in csv.DictReader(open(os.path.join(ROOT, "tools", "timeweb-upload-list.csv"), encoding="utf-8"))
+        if r.get("status", "active") == "active"]  # строки removed-* удалены из хранилища намеренно
 
 
 def check(r):

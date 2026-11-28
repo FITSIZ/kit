@@ -4,11 +4,11 @@
 
 Для каждой из 21 маски подготовлен внутренний вид с размерами смотрового окна. Для пассивных исполнений использована общая подборка минеральных стёкол DIN 9, 10 и 11. У двух масок с DIN 10 одинаковая иллюстрация пластины.
 
-| Модель | Маркировка в каталоге | Образец для формы панели |
-| --- | --- | --- |
-| [STARTER BASE](FSC-B101/README.md) | АСФ STARTER BASE | АСФ 100Е |
-| [ELEMENT HD SOLAR](FSC-S505/README.md) | АСФ HD SOLAR | АСФ 505 ClearLens |
-| [EXPAN HD HYPER PRO](FSC-H905/README.md) | АСФ HD HYPER PRO | АСФ 905 ClearLens |
+| Модель | Маркировка в каталоге |
+| --- | --- |
+| [STARTER BASE](FSC-B101/README.md) | АСФ STARTER BASE |
+| [ELEMENT HD SOLAR](FSC-S505/README.md) | АСФ HD SOLAR |
+| [EXPAN HD HYPER PRO](FSC-H905/README.md) | АСФ HD HYPER PRO |
 
 Названия на трёх панелях подтверждены Рустамом. Геометрия и расположение регулировок воспроизведены по присланным образцам.
 

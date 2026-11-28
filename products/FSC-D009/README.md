@@ -16,7 +16,7 @@ FSC-D009
 
 Смотровое окно 110 × 90 мм. Каталожная иллюстрация по общей подборке чёрных минеральных пластин. Обозначение DIN соответствует исполнению маски.
 
-[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-din9/filter-inside.png) · [Присланный референс](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/filter-layouts/mineral-din-9-10-11.png)
+[Скачать PNG, 2000 × 1600](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/element-din9/filter-inside.png)
 
 ## Материалы производителя
 
