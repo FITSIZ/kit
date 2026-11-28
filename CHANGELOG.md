@@ -10,7 +10,7 @@
 
 - GitHub: https://github.com/FITSIZ/kit — публичный, HTTP 200; ветка `main`.
 - Прямые ссылки на файлы (raw.githubusercontent.com): `llms.txt`, `exports/catalog.json`, `exports/FITSIZ-catalog-2027.pdf`, `company/CONTACTS.md`, SVG-логотип — HTTP 200.
-- GitHub Pages: [галерея дизайн-системы](https://fitsiz.github.io/kit/design-system/gallery/) и [каталог](https://fitsiz.github.io/kit/products/catalog/) — HTTP 200. Корень https://fitsiz.github.io/kit/ переадресует на репозиторий (`index.html`; проверить после push).
+- GitHub Pages: [галерея дизайн-системы](https://fitsiz.github.io/kit/design-system/gallery/) и [каталог](https://fitsiz.github.io/kit/products/catalog/) — HTTP 200. Корень https://fitsiz.github.io/kit/ переадресует на репозиторий (`index.html`), проверено 28.11.2026.
 - CDN jsDelivr: [tokens.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/tokens/tokens.css), [fitsiz.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/css/fitsiz.css), [логотип SVG](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/brand/logos/primary/fitsiz-logo-color-on-light.svg) — HTTP 200.
 - Timeweb Cloud Storage (оригиналы фото и PDF): `tools/check_timeweb_upload.py` — 44 из 44 объектов на месте; 18 удалённых исходников светофильтров отвечают 403/404; [helmet-adapter.png](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/images/fsc-h1/helmet-adapter.png) (FSC-H1) — 200; [FITSIZ-visual-catalog.pdf](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf) — 200.
 - Google Диск: [папка «FITSIZ Kit 2027»](https://drive.google.com/drive/folders/1qS4UInijmgPjqVK7Y62ChwSRaVllOBEy?usp=sharing) — доступ по ссылке без входа, HTTP 200.

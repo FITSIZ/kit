@@ -33,7 +33,7 @@
 | --- | --- | --- |
 | GitHub | [github.com/FITSIZ/kit](https://github.com/FITSIZ/kit) | публичный, HTTP 200 |
 | Прямые ссылки на файлы | [llms.txt](https://raw.githubusercontent.com/FITSIZ/kit/main/llms.txt) · [catalog.json](https://raw.githubusercontent.com/FITSIZ/kit/main/exports/catalog.json) · [логотип SVG](https://raw.githubusercontent.com/FITSIZ/kit/main/brand/logos/primary/fitsiz-logo-color-on-light.svg) | HTTP 200 |
-| GitHub Pages | [галерея дизайн-системы](https://fitsiz.github.io/kit/design-system/gallery/) · [каталог](https://fitsiz.github.io/kit/products/catalog/) · [корень](https://fitsiz.github.io/kit/) | галерея и каталог — HTTP 200; корень переадресует на репозиторий (проверить после push) |
+| GitHub Pages | [галерея дизайн-системы](https://fitsiz.github.io/kit/design-system/gallery/) · [каталог](https://fitsiz.github.io/kit/products/catalog/) · [корень](https://fitsiz.github.io/kit/) | галерея и каталог — HTTP 200; корень переадресует на репозиторий, проверено 28.11.2026 |
 | CDN jsDelivr | [tokens.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/tokens/tokens.css) · [fitsiz.css](https://cdn.jsdelivr.net/gh/FITSIZ/kit@main/design-system/css/fitsiz.css) | HTTP 200 |
 | Timeweb Cloud Storage | оригиналы фото и PDF, например [FITSIZ-visual-catalog.pdf](https://s3.twcstorage.ru/fitsiz-storage/brand-kit/v1/downloads/FITSIZ-visual-catalog.pdf) | 44 из 44 объектов на месте |
 | Google Диск | [папка «FITSIZ Kit 2027»](https://drive.google.com/drive/folders/1qS4UInijmgPjqVK7Y62ChwSRaVllOBEy?usp=sharing) | открывается без входа |
