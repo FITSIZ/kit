@@ -74,3 +74,7 @@ FITSIZ — российский бренд сварочных масок. Мы �
 - Международный сайт: https://fitsiz.us
 - Каталог масок: https://fitsiz.ru/masks/
 - Партнёрам: https://fitsiz.ru/partners/
+
+## Контакты отдела продаж
+
+Оптовые заказы, дилеры, сотрудничество: [+7 (925) 673-55-59](tel:+79256735559) · [sales@fitsiz.ru](mailto:sales@fitsiz.ru) · [Telegram @TPKFitsiz](https://t.me/TPKFitsiz) · МАКС и QR-коды — в [CONTACTS.md](CONTACTS.md).

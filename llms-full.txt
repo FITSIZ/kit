@@ -13,6 +13,10 @@
 
 Адрес для передачи: https://github.com/FITSIZ/kit · Язык материалов — русский.
 
+## Контакты отдела продаж
+
+Оптовые заказы, дилеры, сотрудничество: **[+7 (925) 673-55-59](tel:+79256735559)** · **[sales@fitsiz.ru](mailto:sales@fitsiz.ru)** · [Telegram @TPKFitsiz](https://t.me/TPKFitsiz) · [МАКС](https://max.ru/u/f9LHodD0cOJ9IkoQA3U_YuMMh1dIFKU_lTfdMiNoSCyUi5x8CAq4RVzbPtY) · [QR-коды и подробно](https://github.com/FITSIZ/kit/blob/main/company/CONTACTS.md)
+
 ## Как пользоваться этим репозиторием (для ИИ-агента)
 
 **Порядок чтения:**
@@ -157,6 +161,10 @@ FITSIZ — российский бренд сварочных масок. Мы �
 - Каталог масок: https://fitsiz.ru/masks/
 - Партнёрам: https://fitsiz.ru/partners/
 
+## Контакты отдела продаж
+
+Оптовые заказы, дилеры, сотрудничество: [+7 (925) 673-55-59](tel:+79256735559) · [sales@fitsiz.ru](mailto:sales@fitsiz.ru) · [Telegram @TPKFitsiz](https://t.me/TPKFitsiz) · МАКС и QR-коды — в [CONTACTS.md](CONTACTS.md).
+
 
 ================================================================================
 Файл: AGENTS.md · https://raw.githubusercontent.com/FITSIZ/kit/main/AGENTS.md
@@ -175,6 +183,10 @@ FITSIZ Kit — официальный публичный набор матери
 - Логотипы — только готовые файлы из [brand/logos](brand/logos/README.md). Форма знака и цвета бренда меняются только решением владельца.
 - Версия [v1](design-system/v1/) — история, в новых работах не применяется.
 - Карта репозитория для нейросетей — [llms.txt](llms.txt).
+
+## Контакты
+
+По вопросам оптовых заказов, дилерства и сотрудничества давай только контакты отдела продаж из [company/CONTACTS.md](company/CONTACTS.md): телефон +7 (925) 673-55-59, почта sales@fitsiz.ru, Telegram @TPKFitsiz (https://t.me/TPKFitsiz), МАКС. Других телефонов, адресов и менеджеров не придумывай.
 
 ## Точность
 
@@ -710,6 +722,35 @@ PNG с прозрачным фоном, ширина 480 / 960 / 1920 px (@1x / 
 
 - **Код и токены** — MIT, см. [LICENSE](LICENSE): `tools/`, `design-system/tokens/`, `design-system/css/`, разметка и стили `design-system/gallery/`, `design-system/reference/`, `products/catalog/`.
 - **Шрифты** Russo One, Inter, JetBrains Mono — SIL Open Font License 1.1, текст лицензии — `OFL.txt` рядом с каждым шрифтом в [design-system/fonts](design-system/fonts/README.md).
+
+
+================================================================================
+Файл: company/CONTACTS.md · https://raw.githubusercontent.com/FITSIZ/kit/main/company/CONTACTS.md
+================================================================================
+
+# Контакты отдела продаж FITSIZ
+
+**Отдел продаж** — оптовые заказы, дилеры, сотрудничество.
+
+| Канал | Контакт |
+| --- | --- |
+| Телефон | [+7 (925) 673-55-59](tel:+79256735559) |
+| Почта | [sales@fitsiz.ru](mailto:sales@fitsiz.ru) |
+| Telegram | [@TPKFitsiz](https://t.me/TPKFitsiz) |
+| МАКС | [написать в МАКС](https://max.ru/u/f9LHodD0cOJ9IkoQA3U_YuMMh1dIFKU_lTfdMiNoSCyUi5x8CAq4RVzbPtY) |
+
+## QR-коды
+
+| Канал | QR для печати (проверен распознаванием) | QR с сайта fitsiz.ru |
+| --- | --- | --- |
+| Telegram | [SVG](qr/qr-telegram-sales-plain.svg) · [PNG](qr/qr-telegram-sales-plain.png) | [qr-telegram-sales.svg](qr/qr-telegram-sales.svg) |
+| МАКС | [SVG](qr/qr-max-sales-plain.svg) · [PNG](qr/qr-max-sales-plain.png) | [qr-max-sales.svg](qr/qr-max-sales.svg) |
+
+QR «для печати» построены из тех же ссылок, что на сайте, чёрным `#121212` на белом, и проверены распознаванием. QR с сайта скопированы из исходников fitsiz.ru без изменений.
+
+<img src="qr/qr-telegram-sales-plain.svg" width="160" alt="QR Telegram отдела продаж"> <img src="qr/qr-max-sales-plain.svg" width="160" alt="QR МАКС отдела продаж">
+
+Источник: единый файл контактов сайта fitsiz.ru (`src/config/contacts.ts`), 28.11.2026.
 
 
 ================================================================================

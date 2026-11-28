@@ -4,6 +4,10 @@
 
 Адрес для передачи: https://github.com/FITSIZ/kit · Язык материалов — русский.
 
+## Контакты отдела продаж
+
+Оптовые заказы, дилеры, сотрудничество: **[+7 (925) 673-55-59](tel:+79256735559)** · **[sales@fitsiz.ru](mailto:sales@fitsiz.ru)** · [Telegram @TPKFitsiz](https://t.me/TPKFitsiz) · [МАКС](https://max.ru/u/f9LHodD0cOJ9IkoQA3U_YuMMh1dIFKU_lTfdMiNoSCyUi5x8CAq4RVzbPtY) · [QR-коды и подробно](https://github.com/FITSIZ/kit/blob/main/company/CONTACTS.md)
+
 ## Как пользоваться этим репозиторием (для ИИ-агента)
 
 **Порядок чтения:**
